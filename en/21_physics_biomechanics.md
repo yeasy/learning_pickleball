@@ -151,8 +151,8 @@ The sweet spot is the location on the paddle that produces the best striking eff
 
 3. **Optimal energy transfer**
    - Energy loss is minimized when striking at the sweet spot
-   - Approximately 70-80% of impact energy is transferred to the ball, with 20-30% consumed in paddle deformation and vibration
-   - Off-center striking may reverse this ratio
+   - In collision mechanics, only about e² of the kinetic energy of the ball-paddle relative motion survives the impact (e is the coefficient of restitution); with the PBCoR limit of 0.43 cited below, that is at most about 0.43² ≈ 18%, and the rest is mostly dissipated in deforming the ball and paddle face
+   - Off-center striking loses additional energy to paddle vibration and twist
 
 4. **Most stable trajectory**
    - Sweet spot striking produces minimal paddle twist

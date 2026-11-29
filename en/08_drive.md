@@ -41,7 +41,7 @@ The most common in-game dilemma is "should I drive or drop?" This quick-referenc
 | Leading in score | Favor steady drops | Minimize errors — let the opponent make mistakes |
 | Trailing in score | Mix in more drives | You need to change the pace and create scoring opportunities |
 
-Core principle: **Ball high → drive. Ball low → drop.** When in doubt, the drop is usually the safer choice.
+Core principle (doubles): **Ball high → drive. Ball low → drop.** When in doubt, the drop is usually the safer choice. The singles third shot does not follow this rule; it relies mainly on drives and moving the opponent, see [Chapter 17](17_single_strategy.md).
 
 ## 8.3 Master Drive
 

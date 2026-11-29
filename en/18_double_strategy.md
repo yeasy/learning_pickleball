@@ -1,6 +1,6 @@
 # Chapter 18 Doubles Game Strategies
 
-> **Recommended Level**: 5.5+ · The decisive differentiator at advanced levels — systematic study of teamwork and tactics
+> **Recommended Level**: 3.0+ · Start building a tactical system at 3.0-3.5; also the decisive differentiator at advanced levels — systematic study of teamwork and tactics
 
 Doubles is the most common game format in pickleball, and its key is efficient collaboration between both partners.
 

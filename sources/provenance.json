@@ -111,6 +111,18 @@
         "cn/02_learning_pathways.md",
         "en/02_learning_pathways.md"
       ]
+    },
+    {
+      "id": "acsm_2011_exercise_position_stand",
+      "title": "ACSM Position Stand: Quantity and Quality of Exercise for Developing and Maintaining Cardiorespiratory, Musculoskeletal, and Neuromotor Fitness in Apparently Healthy Adults (Garber et al., Med Sci Sports Exerc 2011;43(7):1334-59, doi:10.1249/MSS.0b013e318213fefb)",
+      "publisher": "American College of Sports Medicine",
+      "authority": "official",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/",
+      "verified_at": "2026-11-29",
+      "used_in": [
+        "cn/04_fitness.md",
+        "en/04_fitness.md"
+      ]
     }
   ]
 }

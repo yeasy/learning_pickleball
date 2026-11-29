@@ -43,26 +43,26 @@ Pickleball paddle weight typically ranges from 200-270 grams (7-9.5 ounces).
 
 #### Thickness
 
-USA Pickleball does not set a paddle-thickness limit, but retail paddles typically range from 10-19mm. Thickness affects paddle rigidity and sweet spot size.
+USA Pickleball does not set a paddle-thickness limit; retail paddles commonly come in 13mm, 14mm, and 16mm options. Thickness affects paddle rigidity and sweet spot size.
 
 **Thickness Impact:**
-- **Thin Paddle (10-13mm)**
+- **Thin Paddle (e.g., 13mm)**
   - Advantages: More precise sweet spot, clearer feedback, direct feel
   - Disadvantages: Harder to generate power, requires better technique
   - Best for: Players with decent skill and technique foundation
 
-- **Medium Thickness (13-15mm)**
+- **Medium Thickness (e.g., 14mm)**
   - Advantages: Good balance, relatively large sweet spot, control and power combined
   - Disadvantages: No particularly outstanding characteristics
   - Best for: Most players
 
-- **Thick Paddle (15-19mm)**
+- **Thick Paddle (e.g., 16mm)**
   - Advantages: Large sweet spot, easy power generation, good forgiveness, ideal for beginners
   - Disadvantages: Softer feel may reduce shot precision
   - Best for: Beginners, players seeking forgiveness
 
 **Selection Recommendations:**
-1. Beginners should choose thicker paddles (15mm+) for larger sweet spots
+1. Beginners should choose thicker paddles (e.g., 16mm) for larger sweet spots
 2. Intermediate and advanced players can choose medium thickness based on preference
 3. If you prioritize precision, try thinner paddles
 
@@ -159,15 +159,15 @@ Standard length is 4.5-5.5 inches. Although rules allow longer grips, standard l
 
 | Skill Level | Budget | Recommended Core | Recommended Surface | Recommended Weight | Recommended Thickness | Notes |
 |-------------|--------|------------------|---------------------|-------------------|----------------------|-------|
-| **Beginner** | Low | Polymer | Fiberglass | Light (7-7.5 oz) | Thick (15-16mm) | Prioritize forgiveness and ease |
-| | Medium | Polymer | Carbon | Light to Medium (7.5-8 oz) | Medium Thick (14-16mm) | Balance performance and ease |
-| | High | Polymer (Thermoformed) | Carbon | Light to Medium (7.5-8 oz) | Medium Thick (14-16mm) | Thermoforming improves consistency |
-| **Intermediate** | Low | Polymer | Carbon | Medium (7.8-8.2 oz) | Medium (14-16mm) | Best value option |
-| | Medium | Polymer (Thermoformed) | Carbon | Medium (7.8-8.4 oz) | Medium (14-16mm) | Mainstream competitive setup |
-| | High | Foam Core (Gen-4) | Carbon or Raw Carbon | Medium (7.8-8.4 oz) | Medium (14-16mm) | Latest tech, large sweet spot + high consistency |
-| **Advanced** | Low | Polymer (Thermoformed) | Carbon | Medium (7.8-8.4 oz) | Medium (14-16mm) | Thermoforming is baseline |
-| | Medium | Foam Core (Gen-4) | Carbon or Raw Carbon | Medium (7.8-8.4 oz) | Medium (14-16mm) | Competitive-grade performance |
-| | High | Foam Core (Gen-4) | Raw Carbon | Medium (7.8-8.4 oz) | Medium (14-16mm) | Top-tier setup, verify PBCoR certification |
+| **Beginner** | Low | Polymer | Fiberglass | Light (7-7.5 oz) | Thick (16mm) | Prioritize forgiveness and ease |
+| | Medium | Polymer | Carbon | Light to Medium (7.5-8 oz) | Medium or Thick (14/16mm) | Balance performance and ease |
+| | High | Polymer (Thermoformed) | Carbon | Light to Medium (7.5-8 oz) | Medium or Thick (14/16mm) | Thermoforming improves consistency |
+| **Intermediate** | Low | Polymer | Carbon | Medium (7.8-8.2 oz) | Medium or Thick (14/16mm) | Best value option |
+| | Medium | Polymer (Thermoformed) | Carbon | Medium (7.8-8.4 oz) | Medium or Thick (14/16mm) | Mainstream competitive setup |
+| | High | Foam Core (Gen-4) | Carbon or Raw Carbon | Medium (7.8-8.4 oz) | Medium or Thick (14/16mm) | Latest tech, large sweet spot + high consistency |
+| **Advanced** | Low | Polymer (Thermoformed) | Carbon | Medium (7.8-8.4 oz) | Medium or Thick (14/16mm) | Thermoforming is baseline |
+| | Medium | Foam Core (Gen-4) | Carbon or Raw Carbon | Medium (7.8-8.4 oz) | Medium or Thick (14/16mm) | Competitive-grade performance |
+| | High | Foam Core (Gen-4) | Raw Carbon | Medium (7.8-8.4 oz) | Medium or Thick (14/16mm) | Top-tier setup, verify PBCoR certification |
 
 ### Popular Brands and Value Analysis
 

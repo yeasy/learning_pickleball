@@ -1,6 +1,6 @@
 # Chapter 17 Singles Game Strategies
 
-> **Recommended Level**: 5.5+ · The decisive differentiator at advanced levels — overall strategy and mentality
+> **Recommended Level**: 3.0+ · Start building a tactical system at 3.0-3.5; also the decisive differentiator at advanced levels — overall strategy and mentality
 
 The singles game of pickleball requires the highest comprehensive ability.
 
@@ -32,7 +32,7 @@ A tries to let B run by driving the ball or dropping the ball.
 
 Suppose B successfully blocks the ball in front of the net, pushes the ball to A's backcourt or mobilizes A's angle near the net.
 
-At this moment, A and B enter the mutual position mobilizing phase. If one player has a gap, or the return quality is not good, it will be attacked and enter the stage of offense and defense. Unlike doubles, players in the backcourt often do not have to use the drop technique to return to the net, but can flexibly choose driving, dropping, or lobbing to force the opponent to run.
+At this moment, A and B enter the mutual position mobilizing phase. If one player has a gap, or the return quality is not good, it will be attacked and enter the stage of offense and defense. Unlike doubles, players in the backcourt often do not have to use the drop technique to return to the net, but can flexibly combine drives and lobs to force the opponent to run.
 
 In singles, the player needs to cover the whole court, it is generally necessary to find offensive opportunities by mobilizing the opponent's position, or to suppress the opponent to the backcourt.
 
@@ -64,21 +64,21 @@ Singles serving carries more tactical significance than doubles, directly affect
 
 ## 17.4 Third Shot Decision (Multi-Dimensional Framework)
 
-The third shot in singles is the most critical turning point. The decision has to account for three dimensions of the incoming ball at once: **height, depth, and speed**.
+The third shot in singles is the most critical turning point. The decision has to account for three dimensions of the incoming ball at once: **height, depth, and speed**. The doubles rule "ball high → drive, ball low → drop" does not apply here: the singles third shot relies mainly on drives and moving the opponent, and the drop is only an occasional change of pace.
 
 ### Third Shot Decision Framework
 
 | Incoming Height | Incoming Depth | Incoming Speed | Suggested Third Shot | Reason |
 |---------|---------|---------|-----------|------|
 | Above the waist | Short (inside mid-court) | Fast | Drive attack | The opponent has handed you a clear attacking chance; go for the point |
-| Above the waist | Medium depth | Medium | Drop shot | A safe transition, setting up your approach or continued maneuvering |
+| Above the waist | Medium depth | Medium | Deep drive | Pins the opponent at the baseline, setting up your approach or continued maneuvering |
 | At or below the waist | Any depth | Any speed | Lob or flat drive | Buys you time to approach the net or reset your position |
 | Above head height | Deep (baseline) | Fast | Retreat and lob | Avoids being pinned down and creates a backhand attacking chance |
 | Any height | Wide angle | Any speed | Return to the center | Limits the opponent's angles and shrinks the court you must defend |
 
 ### Applying Each Technique in Singles
 
-* **Drop**: For a stable transition — the ball should land 1-2 feet from the net, forcing the opponent forward;
+* **Drop**: Used less often as a singles third shot, mainly as an occasional change of pace — the ball should land 1-2 feet from the net, forcing the opponent forward;
 * **Drive**: For attacking chances — hit hard on a flat trajectory, targeting the opponent's feet or the baseline corners;
 * **Lob**: For when you are pinned down and need breathing room, or defending an opponent's net attack — make sure it has a high arc and lands deep.
 

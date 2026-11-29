@@ -8,7 +8,7 @@ Therefore, both amateurs and professional athletes should pay attention to warm-
 
 ## 4.1 Warm Up
 
-The purpose of a warm-up is to bring heart rate, body temperature, and sport-specific movement gradually toward the demands of play. It cannot guarantee that an injury will not occur. Spend 5-10 minutes moving from low-intensity aerobic activity to controlled dynamic movements, then perform a few low-speed swings and court movements.
+The purpose of a warm-up is to bring heart rate, body temperature, and sport-specific movement gradually toward the demands of play. It cannot guarantee that an injury will not occur. Before casual play, spend 5-10 minutes moving from low-intensity aerobic activity to controlled dynamic movements, then perform a few low-speed swings and court movements. Before a structured training session or a match, use the full 10-15 minute program in 4.6.
 
 ![Warm-up Stretch](../_images/warmup-stretch.png)
 
@@ -211,7 +211,7 @@ The knee bears much of the body's weight while requiring frequent directional ch
 
 ### Pre-Exercise Warm-up (Dynamic Stretching)
 
-The goal of dynamic warm-up is to elevate core body temperature, activate muscles, improve neuromuscular coordination and joint range of motion, and prepare the body for high-intensity exercise. Research shows that a scientific warm-up can significantly reduce injury risk.
+The goal of dynamic warm-up is to elevate core body temperature, activate muscles, improve neuromuscular coordination and joint range of motion, and prepare the body for high-intensity exercise. A warm-up may help reduce injury risk, but it cannot guarantee that an injury will not occur.
 
 **Key Principles of Scientific Warm-up:**
 
@@ -220,9 +220,9 @@ The goal of dynamic warm-up is to elevate core body temperature, activate muscle
 3. **Specificity Principle**: Warm-up movements should resemble the primary activities, activating similar neuromuscular pathways
 4. **Timing Principle**: Begin exercise immediately after warm-up, typically within 5 minutes
 
-**Recommended Warm-up Program (10-15 minutes total):**
+**Recommended Warm-up Program (before a structured training session or a match, 10-15 minutes total):**
 
-Phase One: General Aerobic Warm-up (3-5 minutes)
+Phase One: General Aerobic Warm-up (2-3 minutes)
 - Light jogging or brisk walking on the spot, gradually raising heart rate
 - Simple jumping or jump rope to activate lower limb muscles (only after meeting the high-impact prerequisites in 4.3)
 
@@ -232,7 +232,7 @@ Phase Two: Joint Mobilization (3-4 minutes)
 - Hip circles: 10 clockwise, 10 counterclockwise
 - Knee rotations: In place, lifting knees high with rotation movements
 
-Phase Three: Dynamic Stretching (4-6 minutes)
+Phase Three: Dynamic Stretching (3-5 minutes)
 - Forward leg stretches: 10-12 per leg, keeping knees slightly bent
 - Side leg stretches: 10-12 per side, maintaining upright posture
 - Walking lunges: 10-12 per side, keeping knee no lower than ground level
@@ -253,20 +253,20 @@ The goal of static stretching is to release muscle tension, restore joint range 
 
 1. **Timing Principle**: Perform after adequate cool-down when heart rate has returned near resting level
 2. **Gentleness Principle**: Stretch until feeling gentle muscle tension, but without pain
-3. **Duration Principle**: Hold each stretch for 30-60 seconds, repeating 2-3 times
+3. **Duration Principle**: Accumulate about 60 seconds per stretch, split into 2-3 holds (see the [ACSM position stand](https://pubmed.ncbi.nlm.nih.gov/21694556/))
 4. **Completeness Principle**: Stretch all major muscle groups used during exercise
 
 **Recommended Post-Exercise Stretching Program (15-20 minutes total):**
 
-- **Gastrocnemius Stretch** (back of calf): Lunge position with back heel on ground, body leaning forward. Hold 45 seconds per side, 2 sets.
-- **Soleus Stretch** (deep calf): Squat position with heel planted, front leg knee bent. Hold 45 seconds per side, 2 sets.
-- **Quadriceps Stretch** (front thigh): Standing, pulling heel toward buttocks, keeping knee aligned. Hold 45 seconds per side, 2 sets.
-- **Hamstring Stretch** (back thigh): Seated or standing forward fold, feeling posterior thigh stretch. Hold 60 seconds, 2 sets.
-- **Gluteus Maximus Stretch**: Seated, one leg crossed over the other, trunk leaning forward. Hold 45 seconds per side, 2 sets.
-- **Hip Flexor Stretch** (front hip): Lunge position with back knee down, hips shifted forward. Hold 45 seconds per side, 2 sets.
-- **Chest Stretch**: Hands clasped behind back or holding towel ends, smoothly raising arms. Hold 45 seconds, 2 sets.
-- **Shoulder Stretch**: One arm crossing body, other hand gently pressing elbow, stretching outer shoulder. Hold 45 seconds per side, 2 sets.
-- **Spinal Rotation Stretch**: Lying on back, one leg crossed over to opposite side, gently rotating to stretch spine and glutes. Hold 45 seconds per side, 2 sets.
+- **Gastrocnemius Stretch** (back of calf): Lunge position with back heel on ground, body leaning forward. Hold 30 seconds per side, 2 sets.
+- **Soleus Stretch** (deep calf): Squat position with heel planted, front leg knee bent. Hold 30 seconds per side, 2 sets.
+- **Quadriceps Stretch** (front thigh): Standing, pulling heel toward buttocks, keeping knee aligned. Hold 30 seconds per side, 2 sets.
+- **Hamstring Stretch** (back thigh): Seated or standing forward fold, feeling posterior thigh stretch. Hold 30 seconds, 2 sets.
+- **Gluteus Maximus Stretch**: Seated, one leg crossed over the other, trunk leaning forward. Hold 30 seconds per side, 2 sets.
+- **Hip Flexor Stretch** (front hip): Lunge position with back knee down, hips shifted forward. Hold 30 seconds per side, 2 sets.
+- **Chest Stretch**: Hands clasped behind back or holding towel ends, smoothly raising arms. Hold 30 seconds, 2 sets.
+- **Shoulder Stretch**: One arm crossing body, other hand gently pressing elbow, stretching outer shoulder. Hold 30 seconds per side, 2 sets.
+- **Spinal Rotation Stretch**: Lying on back, one leg crossed over to opposite side, gently rotating to stretch spine and glutes. Hold 30 seconds per side, 2 sets.
 
 ## 4.7 Age-Specific Protection Recommendations
 
