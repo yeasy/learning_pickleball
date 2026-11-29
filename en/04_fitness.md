@@ -81,28 +81,28 @@ Source: [Newcastle Hospitals NHS Foundation Trust: starting exercise and stop si
 
 Different skill levels require different training priorities. The frequencies below are planning ranges, not medical prescriptions; total duration must follow the player's baseline, response, and recovery.
 
-### Beginner (2.5-3.0 Level)
+### Beginner (2.0-2.5 Level)
 
 * **Weekly Training**: 2-4 sessions, 30-60 minutes each; start shorter after a long period of inactivity
 * **Key Focus**: Serve consistency, return of serve, basic footwork
 * **Training Ratio**: Technical practice 70%, Match play 30%
 * **Special Note**: Establish controlled movement habits and keep at least one full recovery day
 
-### Intermediate (3.5-4.0 Level)
+### Intermediate (3.0-3.5 Level)
 
 * **Weekly Training**: 3-5 sessions, extending only when symptoms do not worsen
 * **Key Focus**: Drop shots, dinks, volleys, spin control
 * **Training Ratio**: Technical practice 50%, Tactical drills 30%, Matches 20%
 * **Special Note**: Separate demanding days with easier practice or recovery
 
-### Advanced (4.5-5.0 Level)
+### Advanced (4.0-4.5 Level)
 
 * **Weekly Training**: 4-6 sessions with high-, moderate-, and low-intensity days plus recovery
 * **Key Focus**: Advanced techniques (ATP, Erne), match strategy, mental training
 * **Training Ratio**: Technical refinement 30%, Tactical drills 40%, Match simulation 30%
 * **Special Note**: Adjust load to the competition calendar and individual response
 
-### Professional/Elite (5.5+ Level)
+### Professional/Elite (5.0+ Level)
 
 * **Weekly Training**: Individualized around the competition calendar by coaching, conditioning, and medical staff; no universal hourly prescription
 * **Key Focus**: Technical fine-tuning, fitness, match analysis, mental conditioning
@@ -211,7 +211,7 @@ The knee bears much of the body's weight while requiring frequent directional ch
 
 ### Pre-Exercise Warm-up (Dynamic Stretching)
 
-The goal of dynamic warm-up is to elevate core body temperature, activate muscles, improve neuromuscular coordination and joint range of motion, and prepare the body for high-intensity exercise. Research shows that scientific dynamic warm-up can reduce injury risk by 15-20%.
+The goal of dynamic warm-up is to elevate core body temperature, activate muscles, improve neuromuscular coordination and joint range of motion, and prepare the body for high-intensity exercise. Research shows that a scientific warm-up can significantly reduce injury risk.
 
 **Key Principles of Scientific Warm-up:**
 
@@ -224,7 +224,7 @@ The goal of dynamic warm-up is to elevate core body temperature, activate muscle
 
 Phase One: General Aerobic Warm-up (3-5 minutes)
 - Light jogging or brisk walking on the spot, gradually raising heart rate
-- Simple jumping or jump rope to activate lower limb muscles
+- Simple jumping or jump rope to activate lower limb muscles (only after meeting the high-impact prerequisites in 4.3)
 
 Phase Two: Joint Mobilization (3-4 minutes)
 - Shoulder circles: 10 forward, 10 backward
@@ -247,7 +247,7 @@ Phase Four: Sport-Specific Movements (2-3 minutes)
 
 ### Post-Exercise Stretching (Static Stretching)
 
-The goal of static stretching is to release muscle tension, restore joint range of motion, promote blood circulation, and facilitate waste metabolism. Performing 15-30 minutes of static stretching after exercise can significantly reduce delayed-onset muscle soreness.
+The goal of static stretching is to release muscle tension, restore joint range of motion, promote blood circulation, and facilitate waste metabolism. Static stretching after exercise can help maintain flexibility, but it is not a guarantee against delayed-onset muscle soreness.
 
 **Key Principles of Scientific Stretching:**
 

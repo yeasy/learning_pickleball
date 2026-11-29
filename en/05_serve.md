@@ -34,7 +34,7 @@ In doubles, usually serve long balls to the middle between opponents to force th
 
 ### Serve Stance and Body Posture
 
-Keep your back foot near the baseline, angle your body about 45° to the baseline, place your front foot roughly 30 cm behind the baseline, and point your front shoulder toward the target area.
+Place your front foot roughly 30 cm behind the baseline with your back foot behind it, angle your body about 45° to the baseline, and point your front shoulder toward the target area.
 
 ### Power Generation
 
@@ -72,7 +72,7 @@ The return can use a hitting action, or a slicing action. When you want to have 
 
 * **Swinging too soon**: Set your feet before releasing the ball. On a volley serve, time your swing to meet the ball in front of you before it bounces. On a drop serve, let the ball fall freely and play it after the bounce.
 
-* **Standing too close to the line**: A tight stance makes it easy to touch the baseline/court or step outside the correct serving area at contact. Correction: keep the back foot near the line and leave about 30 cm between the front foot and the line.
+* **Standing too close to the line**: A tight stance makes it easy to touch the baseline/court or step outside the correct serving area at contact. Correction: leave about 30 cm between the front foot and the line.
 
 * **Serving into the net or long**: This usually comes from poor power control or paddle angle. Correction: start with a conservative deep target, then move the landing point closer to the baseline as consistency improves.
 

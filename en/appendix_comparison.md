@@ -20,7 +20,7 @@ Many players have backgrounds in other racquet sports (tennis, badminton, table 
 |--------|--------|-----------|--------|
 | **Court Size** | 78×27 ft | 44×20 ft | Pickleball requires higher movement efficiency and easier court coverage |
 | **Ball Characteristics** | Heavy (58.5g), high bounce | Light (22-26g), low bounce | Pickleball is easier to control but requires higher paddle head control |
-| **No-Volley Zone** | None | 7 ft on each side of net | Pickleball adds tactical complexity and restricts net play |
+| **Non-Volley Zone** | None | 7 ft on each side of net | Pickleball adds tactical complexity and restricts net play |
 | **Serving** | Overhand, power-focused | Volley serves must be low and upward; drop serves have fewer stroke restrictions | Tennis players must rebuild their serving motion |
 | **Shot Speed** | Fast (groundstrokes 60–90, serves 120–160+ mph) | Slow (typically 30-50 mph, up to 60 mph on high-level drives) | Pickleball requires better paddle control rather than power |
 | **Match Pace** | Fast, fewer points | Relatively slower, longer rallies | Pickleball tests endurance and consistency |
@@ -47,13 +47,13 @@ Tennis emphasizes power and speed, while pickleball emphasizes control and consi
 - Practice wall practice: Practice hitting against a wall at 50% power to feel the ease of controlled striking
 - Play social matches: Focus on enjoying the process and experiencing control rather than winning
 
-**Challenge 3: Difficulty Adapting to the No-Volley Zone Restriction**
+**Challenge 3: Difficulty Adapting to the Non-Volley Zone Restriction**
 
-In tennis, players can rush to the net anytime. In pickleball, the no-volley zone (kitchen) restriction means players cannot volley in this area.
+In tennis, players can rush to the net anytime. In pickleball, the non-volley zone (kitchen) restriction means players cannot volley in this area.
 
 **Conversion Strategy:**
 - Learn "drop shot culture": In pickleball, net play is about executing controlled drops rather than attacking overheads
-- Practice "kitchen boundary awareness": When moving at the net, constantly maintain awareness of the no-volley zone
+- Practice "kitchen boundary awareness": When moving at the net, constantly maintain awareness of the non-volley zone
 - Understand the tactics: Reaching the non-volley-zone line (kitchen line) is actually the **most offensive position**, not a defensive one. You simply cannot *volley* inside the kitchen, so the immediate net game is a patient **soft game** (dinks and resets) that pressures the opponent into a pop-up, which you then attack with a speed-up or put-away — i.e., "control first, then attack." See Chapter 14.
 
 **Challenge 4: Footwork Efficiency Adjustment**
@@ -99,7 +99,7 @@ Tennis players transitioning to pickleball have several advantages:
 | **Swing Amplitude** | Large, especially for attacks | Medium to small | Pickleball requires more refined control rather than large movements |
 | **Net Height** | High (5 ft / 152 cm at center) | Low (34 in / 86 cm at center) | Net-clearance strategy and ball arc differ entirely |
 | **Emphasis** | Power and high-point striking | Control and consistency | Pickleball matches are longer, requiring better endurance |
-| **No-Volley Zone** | None | Present (kitchen) | Pickleball adds tactical complexity |
+| **Non-Volley Zone** | None | Present (kitchen) | Pickleball adds tactical complexity |
 | **Paddle Weight** | Light (75-95g) | Heavier (210-270g) | Pickleball requires better wrist stability |
 | **Movement Pattern** | Large strides, more vertical movement | Small strides, more horizontal movement | Different muscle group demands for legs |
 
@@ -125,11 +125,11 @@ A common misconception is that badminton power comes from a "wrist snap." Biomec
 
 **Challenge 3: Body Position Adjustment**
 
-Badminton players are accustomed to starting from the backcourt and gradually advancing to the net. In pickleball, the no-volley zone restriction requires more precise position control.
+Badminton players are accustomed to starting from the backcourt and gradually advancing to the net. In pickleball, the non-volley zone restriction requires more precise position control.
 
 **Conversion Strategy:**
-- Learn the no-volley zone rules: This is the core rule of pickleball and must be fully understood
-- Specialized net movement training: Particularly the ability to "stop at the edge of the no-volley zone"
+- Learn the non-volley zone rules: This is the core rule of pickleball and must be fully understood
+- Specialized net movement training: Particularly the ability to "stop at the edge of the non-volley zone"
 - Play social matches: Get accustomed to this limitation through actual play
 
 ### Leveraging Badminton Player Advantages
@@ -211,7 +211,7 @@ In table tennis, footwork is typically small steps with in-place rotation. In pi
 
 ## A5.4 Pickleball vs Padel: Translating Wall Play into Early Court Reading
 
-Padel and pickleball both reward doubles positioning, low serves, patient point construction, and net pressure, but the playing environments are fundamentally different. Padel is played on an enclosed 20×10m court where the ball can remain live after bouncing and contacting the wall; pickleball is played on an open 44×20ft court where the no-volley zone limits net aggression. A padel player does not mainly need more touch; they need earlier decisions because there is no wall to buy time.
+Padel and pickleball both reward doubles positioning, low serves, patient point construction, and net pressure, but the playing environments are fundamentally different. Padel is played on an enclosed 20×10m court where the ball can remain live after bouncing and contacting the wall; pickleball is played on an open 44×20ft court where the non-volley zone limits net aggression. A padel player does not mainly need more touch; they need earlier decisions because there is no wall to buy time.
 
 ### Transferable Strengths for Padel Players
 
@@ -224,7 +224,7 @@ Padel and pickleball both reward doubles positioning, low serves, patient point 
 
 - **Do not wait for the wall**: Pickleball gives you no rebound surface to extend the rally, so resets must happen before the ball's first landing window disappears.
 - **Shorten backswing and follow-through**: Padel allows a fuller swing; pickleball's close net exchanges demand compact actions, a stable paddle face, and faster recovery.
-- **Rethink net aggression**: Padel net pressure is more direct; pickleball net play must respect the no-volley-zone boundary, so not every high ball is a volley opportunity.
+- **Rethink net aggression**: Padel net pressure is more direct; pickleball net play must respect the non-volley-zone boundary, so not every high ball is a volley opportunity.
 
 ## A5.5 General Advice for Converting from Other Racquet Sports
 
@@ -233,7 +233,7 @@ Regardless of your racquet sports background, the following general advice can h
 ### Week 1-4: Learning New Rules and Basic Movements
 
 **Focus:**
-- Fully understand pickleball rules, especially the no-volley zone (kitchen) rule
+- Fully understand pickleball rules, especially the non-volley zone (kitchen) rule
 - Learn basic movements that differ from your previous sport (serving style, grip)
 - Don't try to "improve" pickleball using techniques from your previous sport
 

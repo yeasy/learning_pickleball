@@ -33,7 +33,7 @@ Pay attention that when adding spin to the ball, because part of the energy turn
 Spin on a pickleball is not generated simply by brushing the ball across the paddle surface, but by striking different parts of the ball while rotating the paddle face to wrap around it. Prioritize a solid hit first, then wrap and push through the ball—remember to **"hit first, brush second"**.
 
 * **Generating topspin**: Contact the lower-middle part of the ball (just below the equator) and brush upward so the ball rolls forward rapidly.
-* **Generating backspin**: Contact the upper-middle part of the ball (just above the equator) and brush downward so the ball spins backward rapidly.
+* **Generating backspin**: Contact the lower-middle part of the ball (just below the equator) and brush forward and downward so the ball spins backward rapidly.
 * **Generating sidespin**: Contact the side of the ball (left or right) and brush toward that side so the ball curves in the spin direction.
 
 In general, **a paddle with a textured surface increases friction against the ball**, helping generate more spin. See [Appendix VI: Equipment Selection Guide](appendix_equipment.md) for details on raw carbon paddle surfaces.
@@ -91,7 +91,7 @@ You can build spin control and spin recognition with the following progressive d
 
 **Intermediate (Practical Application)**:
 
-* Spin serves: contact different zones (lower-middle, upper-middle, side) to serve different spins and observe the post-bounce trajectory;
+* Spin serves: vary the contact zone and brush direction (lower-middle brushing up, lower-middle brushing forward and down, side) to serve different spins and observe the post-bounce trajectory;
 * Spin dinks: vary contact points during dinking drills to feel how each contact alters spin and arc.
 
 **Advanced (Match Drills)**:

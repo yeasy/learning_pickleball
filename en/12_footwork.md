@@ -61,7 +61,7 @@ Key point: Do not hit the ball while moving. If the opponent returns early, it i
 
 After every shot, you must quickly recover to a sensible defensive position on the court. The target recovery position depends on the current situation:
 
-* **Doubles at the net**: Recover to near the NVZ line, parallel with your partner, about one paddle-width apart.
+* **Doubles at the net**: Recover to near the NVZ line, parallel with your partner, each covering half the court.
 * **Doubles at the baseline**: Recover to the center of the baseline on your side, ready to cover the diagonal.
 * **Singles**: Recover to the center of the court, slightly offset toward the direction of your last shot, covering both sides.
 
@@ -77,7 +77,7 @@ Singles and doubles have significantly different footwork demands:
 | **Primary footwork** | Cross steps + stride steps | Adjustment steps + split steps |
 | **Movement direction** | Front-to-back mainly, side-to-side secondary | Side-to-side mainly, front-to-back secondary |
 | **Fitness demands** | Very high, continuous running | Moderate, center-of-gravity control is more important |
-| **When to approach net** | Must actively create opportunities | Must approach after the third shot |
+| **When to approach net** | Must actively create opportunities | Approach after a good third shot |
 
 In singles, a player needs to cover the full court width of approximately 6 meters (20 feet), making long-distance movement ability and quick direction changes critical. In doubles, each player only covers about 3 meters (10 feet), and the key is reaction speed and agile short-distance adjustments.
 

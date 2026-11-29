@@ -417,7 +417,7 @@ While not absolutely necessary, the following accessories can improve comfort an
 
 4. **Replace Grip:**
    - Replace when grip becomes hard or worn
-   - Usually replace every 3-6 months depending on frequency of use
+   - Usually replace the overgrip every 2-4 weeks and the base grip every 3-6 months, depending on frequency of use
 
 ### Shoe Maintenance
 

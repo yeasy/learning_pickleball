@@ -247,7 +247,7 @@ The serve is the only strike completely controlled by the server, making it key 
 
 1. **Stance and preparation**
    - Side-facing stance to maximize rotational amplitude
-   - Shoulders parallel to the baseline, hips slightly rotated toward the net
+   - Body angled about 45° to the baseline, front shoulder pointing toward the target, hips slightly rotated toward the net
 
 2. **Upward swing**
    - Parabolic motion from bottom to top

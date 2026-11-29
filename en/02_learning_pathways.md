@@ -109,7 +109,7 @@ Players at the 2.0-2.5 level are just entering pickleball and may come from vari
    - Focus is understanding rules and match flow, not winning points
 
 **Weekly Training Schedule:**
-- Monday, Wednesday, Friday, Sunday: 1 hour training (including technique practice and rallying)
+- Monday, Wednesday, Friday: 1 hour training (including technique practice and rallying)
 - Tuesday, Thursday: 45 minutes self-practice against wall
 - Weekend: 1.5-2 hours competitive or friendly practice
 
@@ -265,7 +265,7 @@ Players at the 3.0-3.5 level have mastered basic techniques but may have shortco
    - Goal: Volley success rate 80%+, able to place the ball anywhere in opponent's court
 
 3. **Topspin and Backspin Mastery** (see [Chapter 13](13_spin.md))
-   - Serve spin: Daily 20 topspin serves and 20 backspin serves
+   - Serve spin: Daily 20 topspin serves and 20 flat serves
    - Spin in rallies: Intentionally add spin during multi-ball practice
    - Goal: Understand how different spins affect ball trajectory; able to produce simple spin variations
 
@@ -294,7 +294,7 @@ Players at the 3.0-3.5 level have mastered basic techniques but may have shortco
    - Learn to exploit opponent weaknesses through controlling match rhythm
 
 **Weekly Training Schedule:**
-- Monday, Wednesday, Friday, Sunday: 1.5-2 hours training or competitive play (50% rallying, 30% matches, 20% multi-ball)
+- Monday, Wednesday, Friday: 1.5-2 hours training or competitive play (50% rallying, 30% matches, 20% multi-ball)
 - Tuesday, Thursday: 1-1.5 hours technical/tactical training
 - Weekend: 2-2.5 hours competitive matches
 
@@ -503,7 +503,7 @@ Assuming an important tournament is coming up, here is a sample weekly plan:
 - If tournament: Compete in tournament
 - If no tournament: 2-3 hours competitive rallying or friendly matches
 
-**Weekly Total: 10-11 hours**
+**Weekly Total: 11.5-12.5 hours (when there is no weekend tournament)**
 
 ### Specialized Development: Building Personal Strengths
 
