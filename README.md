@@ -25,6 +25,8 @@
 - GitBook · [中文版首页](https://yeasy.gitbook.io/learning_pickleball) / [English edition home](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en)
 - 中匹在线 · [中文版](https://pickleballcn.com/books/learning-pickleball/)
 
+- 主线 PDF 预览 / Preview PDFs · [中文与英文 / Chinese and English](https://github.com/yeasy/learning_pickleball/releases/tag/preview-pdf)
+
 </details>
 
 ## 授权与版权 / License and authorization

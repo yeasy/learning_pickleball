@@ -63,13 +63,14 @@ jobs:
           mdpress() { local a; for a in 1 2 3; do command mdpress "$@" && return 0;
             echo "::warning::mdpress attempt $a failed; retrying in 10s"; sleep 10; done; return 1; }
           mkdir -p dist
+          python3 tools/prepare_pdf_sources.py "$RUNNER_TEMP/pickleball-pdf"
           (
-            cd cn
-            mdpress build --format pdf --output ../dist/learning_pickleball-cn.pdf
+            cd "$RUNNER_TEMP/pickleball-pdf/cn"
+            mdpress build --format pdf --output "$GITHUB_WORKSPACE/dist/learning_pickleball-cn.pdf"
           )
           (
-            cd en
-            mdpress build --format pdf --output ../dist/learning_pickleball-en.pdf
+            cd "$RUNNER_TEMP/pickleball-pdf/en"
+            mdpress build --format pdf --output "$GITHUB_WORKSPACE/dist/learning_pickleball-en.pdf"
           )
 
       - name: Write release notes
