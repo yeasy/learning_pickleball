@@ -21,7 +21,7 @@ Players should actively participate in the competition with a civilized attitude
 The basic courtesy rules include:
 
 * No matter the skill level, respect the opponents, partners and referees, and participate in the game;
-* When serving the ball, report the score aloud. If you have any objection to the score reported by the opponent, you should return the ball and raise your hand;
+* When serving the ball, report the score aloud. To question the called score, stop play and ask before the return of serve is hit (stopping a rally over a correct score call is a fault);
 * Obey the referee's judgment, and the receiver shall make the line call in the absence of a referee;
 * When the ball is on your side, you should pick up the ball in time, and if the next ball is served by the opponent, you will take the initiative to give the ball to the opponent;
 * When the ball enters other people's field, you should shout to remind, and do not enter other people's field without authorization;

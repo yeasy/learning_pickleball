@@ -73,7 +73,7 @@ Core and surface materials determine paddle feel, durability, and performance.
 **Core Materials:**
 
 1. **Polymer (Soft Composite)**
-   - Material: Soft composite foam structure
+   - Material: Soft polymer honeycomb structure
    - Characteristics: Soft, forgiving, good vibration dampening
    - Advantages: Easy to learn, reduces arm vibration
    - Disadvantages: May feel "soft," moderate durability
@@ -89,8 +89,8 @@ Core and surface materials determine paddle feel, durability, and performance.
    - Best for: Players who prefer a firm, crisp feel
    - Note: Nomex cores were more common in early paddles; most current competitive paddles use polymer or foam cores
 
-3. **Hybrid (Polymer + Nomex)**
-   - Characteristics: Combines advantages of both, mid-layer may use different materials
+3. **Hybrid Core**
+   - Characteristics: Combines the advantages of different materials, such as polymer layers of different density, or polymer plus carbon-fiber sheets
    - Advantages: Balances comfort and performance
    - Disadvantages: Higher price
    - Price: High
@@ -362,13 +362,13 @@ While not absolutely necessary, the following accessories can improve comfort an
 
 ### Beginner Total Budget
 
-**Low Budget ($200-300)**
+**Low Budget ($170-260)**
 - Paddle: $50-80 (entry-level)
 - Shoes: $70-100 (basic athletic shoes)
 - Ball: $30-40 (one can of indoor balls)
 - Other: $20-40 (towel, water bottle, etc.)
 
-**Medium Budget ($400-600)**
+**Medium Budget ($360-530)**
 - Paddle: $100-150 (mid-quality)
 - Shoes: $100-150 (quality shoes)
 - Ball: $60-80 (2-3 cans)
@@ -376,13 +376,13 @@ While not absolutely necessary, the following accessories can improve comfort an
 
 ### Intermediate Player Total Budget
 
-**Low Budget ($400-600)**
+**Low Budget ($400-550)**
 - Paddle: $150-200 (quality, experienced)
 - Shoes: $100-150 (athletic shoes)
 - Ball: $80-100 (multiple cans, indoor and outdoor)
 - Accessories: $70-100 (grip tape, supports)
 
-**High Budget ($800-1200)**
+**High Budget ($700-1050)**
 - Paddle: $250-350 (competitive-grade)
 - Shoes: $150-200 (high-quality athletic shoes)
 - Ball: $150-200 (multiple competitive-grade balls)

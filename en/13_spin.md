@@ -75,10 +75,10 @@ The simplest rule is to **match the spin creator's stroke in reverse**: strike t
 
 | Error | Cause | Correction |
 |---|---|---|
-| Topspin return goes into the net | Paddle face and spacing are not matched to the bounce | Prepare earlier, adjust spacing, and test a slightly different face angle |
-| Backspin return floats long | Face is too open or contact is too high | Reduce lift and contact in a stable zone in front |
-| Sidespin pulls the return away | Spin direction was read late | Read the bounce and move to create room before contact |
-| Placement varies against spin | Swing pace changes with every ball | Slow the drill and build a repeatable tempo before adding speed |
+| Topspin return always flies high and long | Face is too open and not held down | Close the face by 5-10 degrees, tilted downward; stand one step closer |
+| Backspin return always goes into the net | Face is too vertical or contact is too high | Open the face upward (10-15 degrees) and brush up fully |
+| Cannot control the direction of sidespin balls | Poor positioning, reacting passively | Identify the sidespin direction early and adjust your position against it |
+| Hard to control placement of spinning balls | Stroke tempo does not match the spin | Slow down or speed up the stroke to find a stable tempo |
 
 ## 13.6 Training Methods
 

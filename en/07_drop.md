@@ -14,7 +14,7 @@ It can be simply understood that Drop ball is the Dink ball from the middle or b
 
 Similarly, the Drops can also be divided into three types in terms of direction: **Straight drop**, **Cross-court (diagonal) drop**, and **Middle drop**:
 
-* **Straight Drop**: The straight drop has a shorter trajectory and is usually easier to achieve, but it is prone to a higher or farther trajectory. At the same time, the ball lands quicker to leave a shorter time window to go to the net;
+* **Straight Drop**: The straight drop travels a shorter path and leaves a smaller margin for error. A ball slightly too high will be volleyed by the opponent, so it demands precise contact and a stable trajectory;
 * **Cross-court Drop**: A cross-court drop is when the ball is dropped into the opposing opponent's area. The distance is longer, the ball lands later, and you have more time to go to the net.
 * **Middle Drop**: The middle ball refers to placing the ball in the space between the two opponents, which is often used in doubles. Since both of them can catch the ball, it will cause some trouble to make decision immediately.
 

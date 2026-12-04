@@ -10,7 +10,7 @@ It not only requires the player's running ability and hitting skills, but also d
 
 ## How Singles Fundamentally Differs from Doubles
 
-* **Full-court coverage**: A singles player defends the entire 20×44 ft court, while each doubles player only covers half of it, which sharply increases both the distance and the frequency of movement in singles;
+* **Full-court coverage**: A singles player defends their whole 20×22 ft side of the court alone, while doubles partners share it, which sharply increases both the distance and the frequency of movement in singles;
 * **Physical cost**: Singles demands frequent long-distance movement and rapid direction changes, so it is far more taxing than doubles;
 * **Net-attack strategy**: In doubles the net is the primary battleground, but in singles there is no rush to approach — you rely more on backcourt shots and on moving your opponent around.
 

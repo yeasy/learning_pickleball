@@ -33,7 +33,7 @@ Many players have backgrounds in other racquet sports (tennis, badminton, table 
 Tennis players are accustomed to overhand serving, which does not transfer directly to pickleball. A pickleball volley serve requires an upward arm motion, contact below the waist, and the paddle head below the wrist; a drop serve lets the ball bounce naturally first and is not bound by those volley-serve height and swing-direction restrictions.
 
 **Conversion Strategy:**
-- Weeks 1-2: Focus on underhand serving practice, 20-30 minutes daily
+- Expect a basic grasp in 2-4 weeks and stable muscle memory in 4-6 weeks, with 20-30 minutes of focused practice daily
 - Focus: Feel the low elbow position and the arm path moving upward and forward
 - Mental adjustment: Understand that underhand serving is central to pickleball rules, not a workaround
 - Recommendation: Find a pickleball-experienced coach to guide your serving technique
@@ -62,7 +62,7 @@ Tennis requires large running movements on a big court. Pickleball requires fast
 
 **Conversion Strategy:**
 - Practice "split-step": Tennis players already use it, but pickleball's smaller court and faster net exchanges require a more compact rhythm before nearly every shot
-- Practice lateral sliding: Rarely used in tennis, but lateral sliding at the net is fundamental in pickleball
+- Adjust the lateral shuffle: Tennis shuffles are longer; at the pickleball net use shorter, quicker side steps and stay lower
 - Reduce stride length, increase step frequency: Use quick small steps rather than large strides
 
 ### Leveraging Tennis Player Advantages

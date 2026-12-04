@@ -120,7 +120,7 @@ According to the rules, players must stand in their designated half during serve
 
 ### Advantages of Stacking
 
-*   **Maximize Forehand Coverage**: Both players' forehands face the middle, strengthening middle-court protection;
+*   **Maximize Forehand Coverage**: A left-right pairing can keep both forehands in the middle; two right-handers can keep a chosen player's forehand there, strengthening middle-court protection;
 *   **Fixed Responsibilities**: Players always cover the same areas, improving coordination;
 *   **Play to Strengths**: Allows the stronger player to cover more territory.
 

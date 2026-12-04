@@ -111,7 +111,7 @@ Specifically:
    - Pickleball: commonly around 15-30 rotations/second in practical play
    - Tennis and table tennis: often higher, with large differences by shot type, equipment, and measurement method
 
-2. **Ball Speed**: The ratio of ball speed to spin speed (called "Spin-to-Speed Ratio") determines the relative effect of spin
+2. **Ball Speed**: The ratio of spin speed to ball speed (called "Spin-to-Speed Ratio") determines the relative effect of spin
    - At the same spin rate, slower ball speed means greater relative impact of spin
    - This explains why spin's effect diminishes during fast rallies
 
@@ -274,7 +274,7 @@ The dink is a key forecourt technique requiring precise control rather than powe
    - This means less muscle involvement, relying primarily on fine control from the arm and wrist
 
 2. **Low striking speed**
-   - Low-speed striking reduces the relative impact of spin (increasing the spin-to-speed ratio)
+   - Low-speed striking increases the relative impact of spin (increasing the spin-to-speed ratio)
    - This means the dink can produce relatively strong spin effects
 
 3. **Critical importance of striking point**
