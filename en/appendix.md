@@ -96,7 +96,7 @@ As pickleball evolves, rules continue to be refined. The first group below lists
 
 * [USA Pickleball Rules](https://usapickleball.org/rules/);
 * [2026 USA Pickleball Rulebook Change Document](https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf);
-* [Book rules and equipment provenance](../sources/provenance.json);
+* [Book rules and equipment provenance](https://github.com/yeasy/learning_pickleball/blob/main/sources/provenance.json);
 * [USA Pickleball Association](https://usapickleball.org);
 * [International Padel Federation: Rules of Padel](https://www.padelfip.com/wp-content/uploads/2025/12/FIP_Rules-of-Padel.pdf);
 * [BWF: Laws of Badminton](https://corporate.bwfbadminton.com/statutes/);

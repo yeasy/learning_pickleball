@@ -90,7 +90,7 @@ class BilingualParityTests(unittest.TestCase):
             })
             self.assertRegex(entry["verified_at"], r"^\d{4}-\d{2}-\d{2}$")
         for appendix in (ROOT / "cn/appendix.md", ROOT / "en/appendix.md"):
-            self.assertIn("../sources/provenance.json", appendix.read_text(encoding="utf-8"))
+            self.assertIn("https://github.com/yeasy/learning_pickleball/blob/main/sources/provenance.json", appendix.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
