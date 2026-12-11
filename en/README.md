@@ -2,7 +2,7 @@
 
 Learn the rules, practice your first shots, and develop singles and doubles tactics.
 
-**[Read Chapter 1 · Background Knowledge on GitBook](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en/01_background)**
+**[Read online](https://baohua.ai/books/learning_pickleball/en/index.html)** · [Read on GitBook](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en/01_background)
 
 [English contents (GitHub)](https://github.com/yeasy/learning_pickleball/blob/main/en/SUMMARY.md) · [PDF editions (GitHub Releases)](https://github.com/yeasy/learning_pickleball/releases/latest) · [中文版](https://yeasy.gitbook.io/learning_pickleball)
 

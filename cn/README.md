@@ -2,7 +2,7 @@
 
 从基本规则和击球练习入门，逐步学习单打与双打策略。
 
-**[在 GitBook 阅读第 1 章 · 背景知识](https://yeasy.gitbook.io/learning_pickleball/01_background)**
+**[在线阅读](https://baohua.ai/books/learning_pickleball/cn/index.html)** · [GitBook 阅读](https://yeasy.gitbook.io/learning_pickleball/01_background)
 
 [中文版目录（GitHub）](https://github.com/yeasy/learning_pickleball/blob/main/cn/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/learning_pickleball/releases/latest) · [English edition](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en)
 

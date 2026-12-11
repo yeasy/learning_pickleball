@@ -2,7 +2,7 @@
 
 匹克球规则、技术与战术。 Rules, skills, and tactics.
 
-**[中文第一章](https://yeasy.gitbook.io/learning_pickleball/01_background)** · **[Chapter 1 in English](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en/01_background)**（GitBook）
+**[在线阅读 / Read online](https://baohua.ai/books/learning_pickleball/)** · [GitBook 中文](https://yeasy.gitbook.io/learning_pickleball/01_background) · [GitBook English](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en/01_background)
 
 [中文导读](cn/README.md) · [English introduction](en/README.md) · [全书目录 / Contents](https://github.com/yeasy/learning_pickleball/blob/main/SUMMARY.md) · [正式 PDF / PDF editions](https://github.com/yeasy/learning_pickleball/releases/latest)
 
