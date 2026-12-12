@@ -23,9 +23,7 @@
 
 - 过去 4 周基本没有运动：先用 15-30 分钟的低强度课程建立习惯，再逐步延长。
 - 已稳定运动：可从与过去一般训练相近的时长开始，每次只增加时长、频率或强度中的一项。
-- 有慢性病、近期伤病、长期未运动，或不确定哪类活动适合自己：在提高训练量前先向医疗专业人员咨询。
-
-参考：[CDC：开始身体活动](https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html)。
+- 有慢性病、近期伤病、长期未运动，或不确定哪类活动适合自己：按照 [CDC 的运动入门建议](https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html)，先向医疗专业人员咨询，再提高训练量。
 
 ## 2.1 匹克球等级系统
 

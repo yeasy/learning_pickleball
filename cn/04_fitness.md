@@ -81,11 +81,9 @@
 
 ### 立即停止并寻求帮助
 
-- 出现胸痛或胸部压迫感、严重或无法解释的呼吸困难、头晕或晕厥时，立即停止，并按当地急救指引寻求紧急帮助。
+- 出现胸痛或胸部压迫感、严重或无法解释的呼吸困难、头晕或晕厥等[英国 NHS 列出的运动警示信号](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/)时，立即停止，并按当地急救指引寻求紧急帮助。
 - 出现突发锐痛、新发明显肿胀或发红、无法负重、关节明显不稳或畸形时，立即停止本次训练并尽快接受医疗评估。
 - 普通用力感不等于必须“硬扛”疼痛。不确定时先停止、记录症状；若症状持续、恶化或反复出现，向医疗专业人员咨询。
-
-参考：[NHS 基金会医院：开始运动与停止信号](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/)。
 
 ## 4.4 分级训练建议
 
@@ -263,7 +261,7 @@
 
 1. **时机原则**：在充分冷却后进行，心率降至接近静息水平
 2. **温和原则**：拉伸至感受到肌肉的温和牵拉，但不应有疼痛感
-3. **持时原则**：每个拉伸动作累计约 60 秒，可分 2-3 次完成（参考 [ACSM 立场声明](https://pubmed.ncbi.nlm.nih.gov/21694556/)）
+3. **持时原则**：按 [ACSM 的拉伸建议](https://pubmed.ncbi.nlm.nih.gov/21694556/)，每个拉伸动作累计约 60 秒，可分 2-3 次完成
 4. **完整原则**：拉伸所有在运动中使用过的主要肌肉群
 
 **运动后推荐拉伸程序（总时长 15-20 分钟）：**

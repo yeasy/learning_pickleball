@@ -23,9 +23,7 @@ The level table describes skill, not the training load your body is ready to tol
 
 - Little or no activity in the past 4 weeks: begin with 15-30 minutes of low-intensity activity and build duration gradually.
 - Consistent recent activity: begin near your usual duration and change only one variable at a time - duration, frequency, or intensity.
-- Chronic condition, recent injury or illness, a long period of inactivity, or uncertainty about suitable activity: ask a health professional before increasing training load.
-
-Source: [CDC: Steps for Getting Started With Physical Activity](https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html).
+- Chronic condition, recent injury or illness, a long period of inactivity, or uncertainty about suitable activity: follow the [CDC’s guidance on starting physical activity](https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html) and ask a health professional before increasing your training load.
 
 ## 2.1 Pickleball Rating System
 

@@ -54,7 +54,7 @@ In tennis, players can rush to the net anytime. In pickleball, the non-volley zo
 **Conversion Strategy:**
 - Learn "drop shot culture": In pickleball, net play is about executing controlled drops rather than attacking overheads
 - Practice "kitchen boundary awareness": When moving at the net, constantly maintain awareness of the non-volley zone
-- Understand the tactics: Reaching the non-volley-zone line (kitchen line) is actually the **most offensive position**, not a defensive one. You simply cannot *volley* inside the kitchen, so the immediate net game is a patient **soft game** (dinks and resets) that pressures the opponent into a pop-up, which you then attack with a speed-up or put-away — i.e., "control first, then attack." See Chapter 14.
+- Understand the tactics: Reaching the non-volley-zone line (kitchen line) is actually the **most offensive position**, not a defensive one. You simply cannot *volley* inside the kitchen, so the [net game](14_net_battle.md) is a patient **soft game** (dinks and resets) that pressures the opponent into a pop-up, which you then attack with a speed-up or put-away — i.e., "control first, then attack."
 
 **Challenge 4: Footwork Efficiency Adjustment**
 
@@ -120,7 +120,7 @@ A common misconception is that badminton power comes from a "wrist snap." Biomec
 
 **Conversion Strategy:**
 - Wrist stability exercises: Do grip strength training and wrist strengthening exercises
-- Change grip: Use a more stable continental (neutral) grip rather than a badminton-style grip (continental at the net; you may rotate slightly toward an eastern grip for forehand topspin drives — see Chapter 3)
+- Change grip: Use a more stable [continental (neutral) grip](03_hold_paddle.md) rather than a badminton-style grip (continental at the net; you may rotate slightly toward an eastern grip for forehand topspin drives)
 - Feel paddle face stability: In multi-ball practice, emphasize stable paddle face control rather than wrist flexibility
 
 **Challenge 3: Body Position Adjustment**
@@ -161,7 +161,7 @@ Badminton players are accustomed to starting from the backcourt and gradually ad
 |--------|-----------|-----------|--------|
 | **Hitting Distance** | Very close (0-3 ft) | Medium (10-40 ft) | Pickleball requires larger swing amplitude and more body involvement |
 | **Wrist Function** | Extremely important | Moderately important | Pickleball relies more on body involvement than wrist |
-| **Spin Intensity** | High — from high-friction rubber plus very high racket speed | Moderate, relying more on swing path, brushing contact, and paddle-face angle | Pickleball is bound by equipment standards capping paddle spin performance, so spin magnitude is smaller and rarely point-ending on its own (see Chapter 13) |
+| **Spin Intensity** | High — from high-friction rubber plus very high racket speed | Moderate, relying more on swing path, brushing contact, and paddle-face angle | Pickleball is bound by equipment standards capping paddle spin performance, so [spin magnitude](13_spin.md) is smaller and rarely point-ending on its own |
 | **Power Source** | Wrist and forearm | Legs and torso | Table tennis players must learn to use body power |
 | **Footwork** | Small steps, in-place rotation | Larger steps, lateral movement | Pickleball requires different footwork patterns |
 | **Paddle Characteristics** | Light paddle (~200g), rubber-coated | Heavier paddle (210-270g), smooth surface | Completely different grip and hitting feel |

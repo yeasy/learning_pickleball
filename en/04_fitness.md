@@ -71,11 +71,9 @@ Hops, jump lunges, fast shuttle runs, and all-out changes of direction are not d
 
 ### Stop Immediately and Seek Help
 
-- Stop immediately for chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
+- Stop immediately for [warning signs listed by Newcastle Hospitals NHS Foundation Trust](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/) such as chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
 - Stop the session and seek prompt medical assessment for sudden sharp pain, new marked swelling or redness, inability to bear weight, obvious joint instability, or deformity.
 - Normal effort is not a reason to push through pain. When uncertain, stop and record the symptoms; consult a health professional if they persist, worsen, or recur.
-
-Source: [Newcastle Hospitals NHS Foundation Trust: starting exercise and stop signals](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/).
 
 ## 4.4 Level-Based Training Recommendations
 
@@ -253,7 +251,7 @@ The goal of static stretching is to release muscle tension, restore joint range 
 
 1. **Timing Principle**: Perform after adequate cool-down when heart rate has returned near resting level
 2. **Gentleness Principle**: Stretch until feeling gentle muscle tension, but without pain
-3. **Duration Principle**: Accumulate about 60 seconds per stretch, split into 2-3 holds (see the [ACSM position stand](https://pubmed.ncbi.nlm.nih.gov/21694556/))
+3. **Duration Principle**: Aim for [about 60 seconds per stretch](https://pubmed.ncbi.nlm.nih.gov/21694556/) as recommended by the ACSM. You can split this into 2-3 holds.
 4. **Completeness Principle**: Stretch all major muscle groups used during exercise
 
 **Recommended Post-Exercise Stretching Program (15-20 minutes total):**
