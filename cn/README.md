@@ -6,7 +6,7 @@
 
 [中文版目录（GitHub）](https://github.com/yeasy/learning_pickleball/blob/main/cn/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/learning_pickleball/releases/latest) · [English edition](https://yeasy.gitbook.io/learning_pickleball/learning_pickleball_en)
 
-<img src="../_images/cover.jpg" width="210" alt="学打匹克球封面">
+<img src="../_images/cover-cn.png" width="210" alt="学打匹克球封面">
 
 ## 简介
 

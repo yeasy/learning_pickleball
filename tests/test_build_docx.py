@@ -137,6 +137,12 @@ class DocxBuildTests(unittest.TestCase):
                     self.assertEqual(title, core.findtext(DC + "title"))
                     media = [name for name in names if name.startswith("word/media/")]
                     self.assertGreater(len(media), 1, "cover and chapter images must be embedded")
+                    if language == "cn":
+                        cover = (ROOT / "_images/cover-cn.png").read_bytes()
+                        self.assertTrue(
+                            any(archive.read(name) == cover for name in media),
+                            "Embed the same Chinese cover used by the book homepage",
+                        )
 
             replay = output / "replay"
             replay_result = subprocess.run(

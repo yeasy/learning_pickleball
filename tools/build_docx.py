@@ -97,18 +97,16 @@ def normalize_markdown(source: Path) -> str:
     return text.strip() + "\n"
 
 
-def crop_cover(language: str, output: Path) -> None:
+def edition_cover(language: str, temp: Path) -> Path:
+    if language == "cn":
+        return ROOT / "_images/cover-cn.png"
+    output = temp / "cover-en.png"
     source = ROOT / "_images/cover.jpg"
     with Image.open(source) as image:
-        midpoint = image.width // 2
-        box = (0, 0, midpoint, image.height) if language == "cn" else (
-            midpoint,
-            0,
-            image.width,
-            image.height,
-        )
+        box = (image.width // 2, 0, image.width, image.height)
         cover = image.crop(box).convert("RGB")
         cover.save(output, format="PNG", optimize=False, compress_level=9)
+    return output
 
 
 def _fixed_datetime() -> datetime:
@@ -248,7 +246,7 @@ def add_front_matter(
     front = []
     cover_paragraph = document.add_paragraph()
     cover_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    cover_paragraph.add_run().add_picture(str(cover), width=Mm(150))
+    cover_paragraph.add_run().add_picture(str(cover), width=Mm(138 if language == "cn" else 150))
     front.append(cover_paragraph._p)
     page_break = document.add_paragraph()
     page_break.add_run().add_break(WD_BREAK.PAGE)
@@ -296,8 +294,7 @@ def build_language(language: str, output_dir: Path, pandoc: str) -> Path:
         combined.write_text("\n\n".join(normalize_markdown(path) for path in sources), encoding="utf-8")
         reference = temp / "reference.docx"
         create_reference_doc(language, reference)
-        cover = temp / f"cover-{language}.png"
-        crop_cover(language, cover)
+        cover = edition_cover(language, temp)
         body_docx = temp / "body.docx"
         command = [
             pandoc,
