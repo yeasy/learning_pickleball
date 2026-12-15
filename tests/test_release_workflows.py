@@ -17,6 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW_DIR = ROOT / ".github/workflows"
 WORKFLOWS = sorted((*WORKFLOW_DIR.glob("*.yml"), *WORKFLOW_DIR.glob("*.yaml")))
 DOWNLOAD_ARTIFACT_SHA = "9000827ccba6bdab643e8b6fd33ac0654aef8333"
+AUTOMERGE_WORKFLOW = "dependabot-automerge.yml"
+# Shared by the book repositories, and pinned to a commit that has no release.
+AUTOMERGE_ACTION = "yeasy/AgentGo/.github/actions/dependency-automerge"
 TEST_REPOSITORY = "owner/repo"
 TEST_SHA = "a" * 40
 GET_REF_COMMAND = [
@@ -202,7 +205,8 @@ class ReleaseWorkflowTests(unittest.TestCase):
             for action, ref, comment in matches:
                 with self.subTest(workflow=workflow.name, action=action):
                     self.assertRegex(ref, r"^[0-9a-f]{40}$")
-                    self.assertRegex(comment, r"^v\d")
+                    if (workflow.name, action) != (AUTOMERGE_WORKFLOW, AUTOMERGE_ACTION):
+                        self.assertRegex(comment, r"^v\d")
 
     def test_checkout_never_persists_credentials(self) -> None:
         for workflow in WORKFLOWS:
@@ -452,9 +456,29 @@ class ReleaseWorkflowTests(unittest.TestCase):
     def test_permissions_are_scoped_and_errors_are_not_suppressed(self) -> None:
         for workflow in WORKFLOWS:
             text = workflow.read_text(encoding="utf-8")
-            for forbidden in ("actions: write", "packages: write", "id-token: write"):
-                self.assertNotIn(forbidden, text, workflow)
+            forbidden = ["packages: write", "id-token: write"]
+            # A merge made with GITHUB_TOKEN starts no workflow, so this one
+            # has to start the PDF preview itself.
+            if workflow.name != AUTOMERGE_WORKFLOW:
+                forbidden.append("actions: write")
+            for permission in forbidden:
+                self.assertNotIn(permission, text, workflow)
             self.assertNotIn("continue-on-error", text, workflow)
+
+    def test_automerge_runs_only_the_shared_action_after_successful_checks(self) -> None:
+        text = (WORKFLOW_DIR / AUTOMERGE_WORKFLOW).read_text(encoding="utf-8")
+        self.assertIn("\npermissions: {}\n", text)
+        self.assertEqual(re.findall(r"uses:\s*([^\s@]+)@", text), [AUTOMERGE_ACTION])
+        self.assertNotRegex(text, r"(?m)^\s*(?:-\s+)?run:")
+        self.assertIn("github.event.workflow_run.event == 'pull_request'", text)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", text)
+        checks = re.search(r"required-checks: '([^']+)'", text)
+        self.assertEqual(
+            json.loads(checks.group(1)),
+            ["check-commit-identity", "Validate and build publications"],
+        )
+        workflows = re.search(r"post-merge-workflows: '([^']+)'", text)
+        self.assertEqual(json.loads(workflows.group(1)), ["preview-pdf.yml"])
 
 
 if __name__ == "__main__":
