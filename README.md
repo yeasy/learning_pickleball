@@ -6,7 +6,8 @@
 
 [中文导读](cn/README.md) · [English introduction](en/README.md) · [全书目录 / Contents](https://github.com/yeasy/learning_pickleball/blob/main/SUMMARY.md) · [正式 PDF / PDF editions](https://github.com/yeasy/learning_pickleball/releases/latest)
 
-<img src="_images/cover-cn.png" width="210" alt="学打匹克球封面">
+<a href="cn/README.md"><img src="_images/cover-cn.png" width="210" alt="学打匹克球封面"></a>
+<a href="en/README.md"><img src="en/cover.png" width="210" alt="Learning Pickleball cover"></a>
 
 ## 关于本书
 

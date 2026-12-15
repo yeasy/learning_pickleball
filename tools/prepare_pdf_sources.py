@@ -14,6 +14,8 @@ def prepare(source: Path, destination: Path) -> None:
         for shared in ("_images", "sources"):
             shutil.copytree(source / shared, staged / shared)
         shutil.copyfile(edition / "book.json", staged / "book.json")
+        if language == "en":
+            shutil.copyfile(edition / "cover.png", staged / "cover.png")
         for chapter in edition.glob("*.md"):
             text = chapter.read_text(encoding="utf-8")
             for shared in ("_images", "sources"):

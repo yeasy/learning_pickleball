@@ -13,6 +13,10 @@ class EditionImageTests(unittest.TestCase):
             staged = Path(directory)
             prepare(source, staged)
             for language in ("cn", "en"):
+                cover = "_images/cover-cn.png" if language == "cn" else "cover.png"
+                readme = (staged / language / "README.md").read_text(encoding="utf-8")
+                self.assertIn(f'src="{cover}"', readme)
+                self.assertTrue((staged / language / cover).is_file(), cover)
                 image_count = 0
                 for original in (source / language).glob("*.md"):
                     references = re.findall(

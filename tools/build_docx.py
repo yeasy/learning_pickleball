@@ -14,7 +14,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 try:
-    from PIL import Image
     from docx import Document
     from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
     from docx.oxml import OxmlElement
@@ -95,18 +94,6 @@ def normalize_markdown(source: Path) -> str:
     text = re.sub(r"!\[([^]]*)\]\(([^)]+)\)", replace_markdown_image, text)
     text = re.sub(r'<img\s+[^>]*src="([^"]+)"[^>]*>', replace_html_image, text)
     return text.strip() + "\n"
-
-
-def edition_cover(language: str, temp: Path) -> Path:
-    if language == "cn":
-        return ROOT / "_images/cover-cn.png"
-    output = temp / "cover-en.png"
-    source = ROOT / "_images/cover.jpg"
-    with Image.open(source) as image:
-        box = (image.width // 2, 0, image.width, image.height)
-        cover = image.crop(box).convert("RGB")
-        cover.save(output, format="PNG", optimize=False, compress_level=9)
-    return output
 
 
 def _fixed_datetime() -> datetime:
@@ -246,7 +233,7 @@ def add_front_matter(
     front = []
     cover_paragraph = document.add_paragraph()
     cover_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    cover_paragraph.add_run().add_picture(str(cover), width=Mm(138 if language == "cn" else 150))
+    cover_paragraph.add_run().add_picture(str(cover), width=Mm(138))
     front.append(cover_paragraph._p)
     page_break = document.add_paragraph()
     page_break.add_run().add_break(WD_BREAK.PAGE)
@@ -294,7 +281,7 @@ def build_language(language: str, output_dir: Path, pandoc: str) -> Path:
         combined.write_text("\n\n".join(normalize_markdown(path) for path in sources), encoding="utf-8")
         reference = temp / "reference.docx"
         create_reference_doc(language, reference)
-        cover = edition_cover(language, temp)
+        cover = ROOT / ("_images/cover-cn.png" if language == "cn" else "en/cover.png")
         body_docx = temp / "body.docx"
         command = [
             pandoc,

@@ -11,7 +11,7 @@
 
 - `tools/build_docx.py`：解析 SUMMARY、按顺序合并 Markdown、规范化图片路径、调用 Pandoc，注入封面/版权页、物化 28 项目录并设置文档元数据。
 - `tools/docx/build_reference_doc.py`：用 `python-docx` 从代码生成中、英文样式模板，不需要提交二进制 reference DOCX。
-- 中文版使用仓库首页的 `_images/cover-cn.png`，英文版取 `_images/cover.jpg` 的右半幅。
+- 中英文版分别使用 `_images/cover-cn.png` 和 `en/cover.png`，与各自的阅读首页一致。
 - `requirements-docx.txt`：锁定直接 Python 依赖；Pandoc 是唯一系统级构建依赖。
 
 ## 使用
@@ -33,7 +33,7 @@ python3 tools/build_docx.py --lang en --output-dir /tmp/learning-pickleball-docx
 ## 可重现性
 
 - 条目和章节顺序只由对应 `SUMMARY.md` 决定。
-- 样式模板、封面裁切和前置页都由受版本控制的代码生成。
+- 样式模板和前置页都由受版本控制的代码生成。
 - 文档核心时间使用 `SOURCE_DATE_EPOCH`；未设置时使用固定值，避免元数据随运行时间漂移。
 - 保存后按成员名重写 OOXML ZIP，统一成员时间、压缩方式、平台/权限字段、扩展字段与注释，避免 ZIP 容器元数据破坏字节级复现。
 - 输出先在临时目录完成，再原子替换目标；旧产物不会成为新产物的输入。
