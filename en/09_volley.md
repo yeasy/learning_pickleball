@@ -42,7 +42,7 @@ Types of volleys based on location:
 *   **Low Body Line**: For recreational play, keep "jam" volleys low: aim near the feet or backhand hip, and avoid the head, neck, shoulder, or any airborne player.
 *   **The Middle**: In doubles, confusion often occurs down the center line.
 
-![Volley Target Areas](../_images/volley-target.png)
+![Volley Target Areas](../_images/volley-target-en.svg)
 
 **Note**: Avoid aiming too close to the sidelines unless you have a clear opening, as the margin for error is small.
 

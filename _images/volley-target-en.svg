@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="850" viewBox="0 0 760 850" role="img" aria-labelledby="title desc">
+  <title id="title">Volley placement</title>
+  <desc id="desc">The shaded areas mark the open corners, the middle, the low body line and the deep court. The two dots represent opponents.</desc>
+  <rect width="760" height="850" rx="18" fill="#eff6f5"/>
+  <g transform="translate(56 51)">
+    <rect width="340" height="748" fill="#245b8e"/>
+    <path d="M0 255H340V493H0Z" fill="#177362"/>
+    <path d="M0 493H340V748H0Z" fill="#103c68"/>
+    <path fill="#ffcb81" d="M0 0H114L0 139ZM340 0H226L340 139ZM0 748H114L0 609ZM340 748H226L340 609Z"/>
+    <rect x="143" width="54" height="374" fill="#f9df53"/>
+    <ellipse cx="247" cy="263" rx="40" ry="92" fill="#d14f42"/>
+    <path d="M0 0H340V748H0ZM170 0V255M0 255H340M0 493H340M170 493V748" fill="none" stroke="white" stroke-width="4"/>
+    <g fill="#0d2439" stroke="white" stroke-width="3">
+      <circle cx="93" cy="147" r="13"/><circle cx="247" cy="147" r="13"/>
+    </g>
+    <path d="M-18 374H358" stroke="#0a253f" stroke-width="11"/>
+    <path d="M-18 374H358" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="26" fill="#123754">
+    <rect x="446" y="83" width="27" height="27" rx="4" fill="#ffcb81"/><text x="489" y="106">Open corners</text>
+    <rect x="446" y="150" width="27" height="27" rx="4" fill="#f9df53"/><text x="489" y="173">Middle</text>
+    <circle cx="459" cy="230" r="13" fill="#0d2439"/><text x="489" y="239">Opponents</text>
+    <rect x="446" y="284" width="27" height="27" rx="4" fill="#d14f42"/><text x="489" y="307">Low body line</text>
+    <text x="446" y="434">Net</text>
+    <rect x="446" y="594" width="27" height="27" rx="4" fill="#103c68"/><text x="489" y="617">Deep court</text>
+    <rect x="446" y="742" width="27" height="27" rx="4" fill="#ffcb81"/><text x="489" y="765">Open corners</text>
+  </g>
+</svg>

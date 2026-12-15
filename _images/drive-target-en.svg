@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="840" viewBox="0 0 760 840" role="img" aria-labelledby="title desc">
+  <title id="title">Drive positions and targets</title>
+  <desc id="desc">Three drives from near the net, midcourt and the backcourt travel to different depths on the opposite side of the court.</desc>
+  <defs>
+    <marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#ffdd61"/></marker>
+  </defs>
+  <rect width="760" height="840" rx="18" fill="#eff6f5"/>
+  <g stroke="white" stroke-width="5">
+    <path fill="#245b8e" d="M55 46H395V794H55Z"/>
+    <path d="M225 46V794"/>
+    <path fill="#177362" d="M55 301H395V539H55Z"/>
+  </g>
+  <g stroke="#ffdd61" stroke-width="6" fill="none" marker-end="url(#tip)">
+    <path d="M133 562V182"/><path d="M225 656V138"/><path d="M317 750V94"/>
+  </g>
+  <g stroke="#124864" stroke-width="2" stroke-dasharray="6 5" fill="none">
+    <path d="M133 562H424M225 656H424M317 750H424"/>
+  </g>
+  <g fill="#ffdd61" stroke="#173c5b" stroke-width="2">
+    <circle cx="133" cy="562" r="11"/><circle cx="225" cy="656" r="11"/><circle cx="317" cy="750" r="11"/>
+  </g>
+  <path d="M36 420H414" stroke="#0a253f" stroke-width="10"/>
+  <path d="M36 420H414" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+  <g fill="#123754" font-family="Arial, sans-serif" font-size="26">
+    <path d="M407 303H423V390H407M407 450H423V537H407" stroke="#177362" stroke-width="3" fill="none"/>
+    <text x="446" y="355">Non-volley zone</text><text x="446" y="429">Net</text><text x="446" y="501">Non-volley zone</text>
+    <g font-weight="bold">
+      <text x="446" y="570">Near-net drive</text><text x="446" y="664">Midcourt drive</text><text x="446" y="758">Backcourt drive</text>
+    </g>
+  </g>
+</svg>

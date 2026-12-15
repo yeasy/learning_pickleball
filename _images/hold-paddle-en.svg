@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc">
+  <title id="title">Four pickleball grips</title>
+  <desc id="desc">The V between the thumb and index finger points to bevels 1 through 4 for the continental, eastern, semi-western and western grips.</desc>
+  <rect width="760" height="510" rx="18" fill="#f4f8fb"/>
+  <g font-family="Arial, sans-serif" font-size="26" fill="#143453">
+    <g stroke="#153c61" stroke-width="4" stroke-linejoin="round">
+      <path d="M159 112H287L374 199V327L287 414H159L72 327V199Z" fill="white"/>
+      <path d="M159 112H287L374 199V327L287 414" fill="none" stroke="#008473" stroke-width="8"/>
+    </g>
+    <g text-anchor="middle" font-size="33" font-weight="bold">
+      <g fill="#007264">
+        <text x="223" y="159">1</text><text x="302" y="193">2</text>
+        <text x="337" y="275">3</text><text x="302" y="357">4</text>
+      </g>
+      <text x="223" y="389">5</text><text x="143" y="357">6</text>
+      <text x="109" y="275">7</text><text x="143" y="193">8</text>
+    </g>
+    <g stroke="#008473" stroke-width="3" fill="none">
+      <path d="M223 111V65M330 155H445M374 263H445M330 371H445"/>
+    </g>
+    <g fill="#008473">
+      <circle cx="223" cy="112" r="7"/><circle cx="330" cy="155" r="7"/>
+      <circle cx="374" cy="263" r="7"/><circle cx="330" cy="371" r="7"/>
+    </g>
+    <g font-weight="bold">
+      <text x="223" y="48" text-anchor="middle">Continental</text>
+      <text x="461" y="164">Eastern</text><text x="461" y="272">Semi-western</text><text x="461" y="380">Western</text>
+    </g>
+    <text x="380" y="473" text-anchor="middle" font-size="22">Align the V between thumb and index finger with the marked bevel.</text>
+  </g>
+</svg>

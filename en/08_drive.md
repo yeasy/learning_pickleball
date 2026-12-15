@@ -16,7 +16,7 @@ Similar to serving, you kick the ground, rotate the waist, swing the upper arm, 
 
 Based on where you hit the ball, the Drive can be roughly divided into the **Back-court Drive**, the **Middle-court Drive**, and the **Near-net Drive**.
 
-![Drive Target Areas](../_images/drive-target.png)
+![Drive Target Areas](../_images/drive-target-en.svg)
 
 * **Back-court Drive**: The back-court Drive is to hit the ball from the back court, usually for transition to prepare the next shot or let the opponents run. Pay attention do not let the ball pass the net very high, in case the opponent can block easily.
 * **Middle-court Drive**: The middle-court Drive is an attack or transition by hitting when the opponent returns the ball to the midfield and it bounces high. The general target is the opposing near-net area or midfield.

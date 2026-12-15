@@ -10,7 +10,7 @@ Using a wrong way of holding paddle or generating force will restrict the improv
 
 The paddle handle has eight flat sides, called bevels. In the diagram, find the V between your thumb and index finger and note which numbered bevel it points toward. The four grips shown are **continental** (neutral), **eastern**, **semi-western**, and **western**.
 
-![Common Paddle Holding Styles](../_images/hold-paddle.png)
+![Common Paddle Holding Styles](../_images/hold-paddle-en.svg)
 
 The characteristics of the various styles are summarized as follows:
 
