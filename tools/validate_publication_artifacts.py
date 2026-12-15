@@ -61,6 +61,26 @@ def _run(command: list[str], artifact: Path) -> str:
     return result.stdout
 
 
+def _has_cover_image(path: Path, info: str) -> bool:
+    size = re.search(r"(?m)^Page size:\s+([\d.]+) x ([\d.]+) pts", info)
+    if not size:
+        return False
+    width, height = map(float, size.groups())
+    images = _run(["pdfimages", "-f", "1", "-l", "1", "-list", str(path)], path)
+    for row in images.splitlines():
+        fields = row.split()
+        if len(fields) < 14 or fields[2] != "image":
+            continue
+        # Poppler reports pixel dimensions and placement resolution in pixels per inch.
+        xppi, yppi = map(int, fields[12:14])
+        if xppi > 0 and yppi > 0 and (
+            int(fields[3]) * 72 / xppi >= width * 0.95
+            and int(fields[4]) * 72 / yppi >= height * 0.95
+        ):
+            return True
+    return False
+
+
 def validate_pdfs(dist: Path) -> list[Path]:
     validated = []
     for language, expected_title in PDF_TITLES.items():
@@ -79,7 +99,18 @@ def validate_pdfs(dist: Path) -> list[Path]:
             ["pdftotext", "-f", "1", "-l", "1", str(path), "-"],
             path,
         )
-        if _normalized(expected_title).casefold() not in _normalized(first_page).casefold():
+        if not first_page.strip():
+            # Full-page artwork has no text layer. Check the title in both the
+            # document metadata and the visible table of contents.
+            title = re.search(r"(?m)^Title:[ \t]*(.+)$", info)
+            toc = _run(["pdftotext", "-f", "2", "-l", "2", str(path), "-"], path)
+            if not (
+                _has_cover_image(path, info)
+                and title and _normalized(title.group(1)) == expected_title
+                and expected_title in _normalized(toc)
+            ):
+                raise ArtifactError(f"{path.name} requires a cover image and matching title {expected_title!r}")
+        elif _normalized(expected_title).casefold() not in _normalized(first_page).casefold():
             raise ArtifactError(
                 f"{path.name} first page does not contain expected title {expected_title!r}"
             )

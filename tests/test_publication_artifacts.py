@@ -48,8 +48,9 @@ class PublicationArtifactTests(unittest.TestCase):
         _write_executable(
             fake_bin / "pdfinfo",
             """#!/usr/bin/env python3
-import sys
-print("Pages: 1")
+import os
+print("Title:", os.environ.get("FAKE_TITLE", "Learning Pickleball"))
+print("Pages: 2")
 print("Page size: 612 x 792 pts")
 raise SystemExit(0)
 """,
@@ -61,13 +62,23 @@ import os
 import sys
 from pathlib import Path
 name = Path(sys.argv[-2]).name
-if name.endswith("-cn.pdf"):
+if sys.argv[2] == "2":
+    print(os.environ.get("FAKE_TOC", "Contents\\nLearning Pickleball"))
+elif name.endswith("-cn.pdf"):
     print(os.environ.get("FAKE_CN_PDF_TEXT", "学打匹克球\\n作者 yeasy"))
 elif name.endswith("-en.pdf"):
     print(os.environ.get("FAKE_EN_PDF_TEXT", "Learning Pickleball\\nAuthor yeasy"))
 else:
     print("unknown PDF", file=sys.stderr)
     raise SystemExit(3)
+""",
+        )
+        _write_executable(
+            fake_bin / "pdfimages",
+            """#!/usr/bin/env python3
+import os
+if not os.getenv("NO_COVER"):
+    print("1 0 image 1224 1584 rgb 3 8 image no 5 0 144 144 120K 5%")
 """,
         )
         self.env = os.environ.copy()
@@ -119,6 +130,16 @@ else:
         self.assertNotEqual(0, result.returncode)
         self.assertIn("Learning Pickleball", result.stderr)
         self.assertIn("first page", result.stderr)
+
+    def test_image_cover_requires_artwork_and_matching_metadata_and_contents(self) -> None:
+        env = self.env | {"FAKE_EN_PDF_TEXT": ""}
+        result = self._run(env=env)
+        self.assertEqual(0, result.returncode, result.stderr)
+        for override in ({"NO_COVER": "1"}, {"FAKE_TITLE": "学打匹克球"}, {"FAKE_TOC": "目录"}):
+            with self.subTest(override=override):
+                result = self._run(env=env | override)
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn("Learning Pickleball", result.stderr)
 
     def test_wrong_html_title_fails(self) -> None:
         html = self.dist / "learning-pickleball-v1.html"
