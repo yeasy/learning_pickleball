@@ -12,12 +12,12 @@ The foundation of all paddle movement is the effective transfer of body power to
 
 1. **Foundation Stage (Ground Reaction Force)**
    - Initial force is generated through leg drive into the ground
-   - The contact area and pressure between the feet and ground determine the magnitude of foundation force
+   - The harder you push into the ground, the greater the reaction force it returns
    - Physics principle: According to Newton's third law, action and reaction forces are equal in magnitude and opposite in direction
 
 2. **Transfer Stage (Rotational Movement)**
    - Leg force is transmitted through spinal rotation to the trunk
-   - Waist and trunk rotation are the source of most of the force
+   - Waist and trunk rotation carry the energy produced by the legs further up the chain
    - Physics principle: Relationship between angular velocity (ω) and linear velocity (v), where v = ω × r, with r being the distance from the rotation axis to the paddle
    - Theoretically, increasing the rotation radius (a longer swing arc) can increase striking speed, but this requires greater muscular control
 
@@ -27,7 +27,7 @@ The foundation of all paddle movement is the effective transfer of body power to
    - Final wrist acceleration (used only for certain striking techniques)
 
 4. **Impact Stage (Paddle-Ball Contact)**
-   - Contact between paddle and ball is extremely brief (approximately 0.002-0.004 seconds)
+   - Contact between paddle and ball is extremely brief, [about 4 milliseconds](https://www.scientificamerican.com/article/pickleball-physics-explained-from-balls-and-paddles-to-shots/)
    - During this brief moment, maximum force transfer and control must be achieved
 
 **Scientific methods for increasing striking power:**
@@ -35,11 +35,10 @@ The foundation of all paddle movement is the effective transfer of body power to
 - **Increase the length of the kinetic chain**: Use larger swing amplitude and longer movement paths
 - **Increase speed at each stage**: Accelerate from the legs upward, with each segment passing speed progressively
 - **Improve synchronization**: Ensure all parts accelerate in coordination, avoiding slowdowns that reduce overall speed
-- **Extend contact time**: Although physical contact time is fixed, through advance preparation and correct striking position, the paddle can more fully "accompany" the ball
 
 **Common mistakes:**
 
-- Using only arm power to strike: Results in losing 80% of potential power, and is especially likely to cause elbow and shoulder injuries
+- Using only arm power to strike: The legs and trunk add no speed, so the arm carries a greater load to make up for it, and the elbow and shoulder are more prone to overuse injuries
 - Breaking the force chain: Excessive effort at one stage without timely follow-through at the next, causing power loss
 - Disconnection from body center: Over-reliance on outer muscles, weakening the power source and increasing injury risk
 
@@ -66,13 +65,13 @@ What actually makes the ball fast is **paddle-head speed at contact** — the sa
 
 ### Momentum and Energy Transfer
 
-When a paddle at speed v strikes a ball of mass m, the momentum transferred is p = m × v. If the contact time between paddle and ball is Δt, then the striking force is F = Δp / Δt.
+A ball of mass m moving at speed v has momentum p = m × v. A strike changes its velocity by Δv and its momentum by Δp = m × Δv. If the contact time between paddle and ball is Δt, the average striking force is F = Δp / Δt.
 
 **Applications in pickleball:**
 
 1. **The importance of speed**
-   - For the same muscle effort, faster swing speed produces greater impact force
-   - This explains why "quick striking" is more effective than "hard striking"
+   - Ball speed off the paddle depends mainly on paddle-head speed at contact, the speed of the incoming ball, and the contact point
+   - Tensing the muscles without a faster paddle head does not produce a faster ball. That is why "quick striking" is more effective than "hard striking"
 
 2. **The science of optimal striking point**
    - The sweet spot sends the ball out fast not because head speed peaks there — by v = ω × r, the very tip of the paddle is moving fastest
@@ -108,7 +107,7 @@ Specifically:
 **The intensity of the Magnus Effect depends on:**
 
 1. **Spin Rate**: The faster the spin, the stronger the effect
-   - Pickleball: commonly around 15-30 rotations/second in practical play
+   - Pickleball: [typically](https://pickleballscience.org/how-is-topspin-generated/) about 1,000-2,000 RPM (17-33 rotations/second)
    - Tennis and table tennis: often higher, with large differences by shot type, equipment, and measurement method
 
 2. **Ball Speed**: The ratio of spin speed to ball speed (called "Spin-to-Speed Ratio") determines the relative effect of spin
@@ -125,13 +124,12 @@ Compared to tennis and table tennis, pickleball's spin characteristics are as fo
 
 | Feature | Pickleball | Tennis | Table Tennis |
 |---------|-----------|--------|--------------|
-| Representative spin rate | 15-30 rotations/sec | Higher; shot-dependent | Much higher; shot-dependent |
-| Ball speed | 48-97 km/h (30-60 mph) | 129-225+ km/h (80-140+ mph) | 64-129 km/h (40-80 mph) |
+| Representative spin rate | 17-33 rotations/sec | Higher; shot-dependent | Much higher; shot-dependent |
 | Spin-to-speed ratio | Moderate | Lower | Higher |
 | Effect on flight trajectory | Moderate | Lower (at high speed) | Significant |
 | Effect on post-bounce motion | Significant | Significant | Extreme |
 
-The distinctive characteristic of pickleball is: **the effect on post-bounce motion is more significant than the effect on flight trajectory**. This means the "sliding" effect of backspin and the "acceleration" effect of topspin are most pronounced after the bounce.
+When reading spin in pickleball, **watch both the flight and the bounce**. Topspin sinks faster in the air and kicks forward after the bounce. Backspin floats in the air, then slows down and stays low after the bounce.
 
 ## 21.3 The Optimal Striking Point
 
@@ -144,10 +142,9 @@ The sweet spot is the location on the paddle that produces the best striking eff
    - But the sweet spot sits near the paddle's vibration node and center of percussion, so an impact there excites almost no paddle vibration and almost no twist about the long axis
    - So a tip impact, despite being faster, bleeds much of that energy into twist and vibration, giving both lower ball speed and worse placement consistency
 
-2. **Minimal stress and vibration**
-   - The sweet spot is where paddle stress distribution is most uniform
-   - When striking at the sweet spot, force is effectively transferred to the ball without causing excessive paddle deformation and vibration
-   - Off-center striking causes localized excessive stress on the paddle, generating more vibration and damaging both paddle and arm
+2. **Minimal vibration**
+   - When striking at the sweet spot, more of the energy goes into the ball instead of exciting paddle vibration
+   - Off-center striking produces more vibration and twist, which feels harsh and puts more load on the arm
 
 3. **Optimal energy transfer**
    - Energy loss is minimized when striking at the sweet spot
@@ -160,13 +157,14 @@ The sweet spot is the location on the paddle that produces the best striking eff
 
 ### Sweet Spot Size
 
-Different paddle materials and designs have different sweet spot sizes:
+Different paddle materials and designs have different sweet spot sizes, and paddle thickness makes a significant difference:
 
-- **Modern paddles** (thermoformed + carbon fiber): Relatively large sweet spot, approximately 4-5 square inches
-- **Traditional wood or aluminum paddles**: Smaller sweet spot, approximately 2-3 square inches
+- **Modern paddles** (thermoformed + carbon fiber): Relatively large sweet spot
+- **Traditional wood or aluminum paddles**: Smaller sweet spot
 - **Beginner paddles** (thicker foam or soft core): Relatively large sweet spot, easier to learn with
+- **Thick vs. thin paddles**: The sweet spot of a thick paddle (16mm) is usually larger than that of a thin paddle (13mm), so solid contact is easier
 
-The sweet spot usually sits in the middle-to-upper part of the hitting face, near the paddle's balance point — the region where the vibration node and the center of percussion roughly overlap.
+The sweet spot usually sits in the middle-to-upper part of the hitting face, near the vibration node and the center of percussion. It is not the paddle's balance point, which is the center of mass of the whole paddle and lies closer to the handle.
 
 ### Paddle/Ball Restitution Limits
 
@@ -185,8 +183,9 @@ In pickleball, most of reaction speed comes from optimal body positioning and in
 **Scientific initiation mechanics:**
 
 1. **Split Step**
-   - Just before the opponent strikes, perform a small jump (approximately 3-6 inches high)
-   - Physics principle: The jump lifts the body off the ground, eliminating gravitational resistance and preparing for rapid movement in any direction
+   - Just before the opponent strikes, hop lightly with both feet, barely leaving the ground, and land around the moment of contact
+   - Physics principle: In the air you have nothing to push against and cannot change direction, and gravity never goes away. The benefit comes on landing. The feet press into the ground, the leg muscles stretch and then contract, and the ground reaction force rises, so you can push off as soon as you read the direction
+   - Jumping too high delays the landing and slows your start
    - Upon landing, the body maintains a lowered center of gravity with bent knees, in a "ready" position
 
 2. **Center of Gravity Position**
@@ -205,7 +204,7 @@ Efficient movement requires not only quick initiation but also the ability to ef
 **Biomechanics of deceleration:**
 
 1. **Increase braking time**
-   - By increasing the number of braking steps (small strides), extend deceleration time and reduce deceleration per unit time
+   - By increasing the number of braking steps (small strides), extend deceleration time and reduce the rate of deceleration
    - This reduces impact force on joints and muscles, protecting knees and ankles
 
 2. **Contact technique**
@@ -231,7 +230,7 @@ Balance in pickleball is crucial for effective striking, since any instability c
 2. **Center of Gravity Height**
    - The lower the center of gravity, the more stable
    - However, too low a center of gravity limits movement agility
-   - Optimal height: Knees slightly bent, placing center of gravity between knee and hip level
+   - Suitable height: Knees slightly bent, with the center of gravity lower than when standing upright but still able to push off at any moment
 
 3. **Visual Focus**
    - Eyes should focus on the ball or opponent, not the ground or paddle
@@ -307,35 +306,29 @@ The volley is striking before the ball bounces, a key offensive technique.
 The energy cost of different techniques and movements varies greatly. Understanding these differences helps players maintain fitness during long matches.
 
 1. **Basal Metabolic Rate (BMR)**
-   - Energy consumption at rest, approximately 70-100 watts
+   - Energy the body uses at rest to keep itself running
 
 2. **Exercise Metabolic Rate (EMR)**
-   - Different intensities of exercise have different metabolic rates:
-     - Low-intensity movement: 200-300 watts
-     - Moderate-intensity movement and striking: 300-500 watts
-     - High-intensity sprinting and power striking: 500-1000+ watts
+   - The higher the intensity, the faster you use energy. Slow movement costs least, continuous movement and striking cost more, and sprints and power shots cost most
 
 3. **Pickleball-specific energy characteristics**
-   - Pickleball matches average moderate intensity with significant intervals
-   - This "intermittent moderate-intensity" characteristic makes pickleball's energy demands more manageable than pure endurance sports (like long-distance running), but more likely to activate anaerobic energy systems than steady-paced sports (like rowing)
+   - Pickleball is an intermittent sport. Rallies involve short starts, changes of direction, and bursts of power, with recovery between rallies
+   - Short bursts rely more on anaerobic energy, while recovery between rallies and stamina over a match rely on aerobic fitness, so train both
 
 ### Technical Efficiency Metrics
 
 Key indicators for assessing technical efficiency:
 
 1. **Strike accuracy rate**
-   - Definition: Successful shots / total strikes
-   - High efficiency: 70% or above
+   - Definition: Shots that hit the target area / total strikes
 
 2. **Unforced error rate**
    - Definition: Lost points due to technical errors / total lost points
-   - Low error rate indicating excellence: 30% or below
 
 3. **Scoring efficiency**
    - Definition: Points scored / total striking rallies
-   - High efficiency: 30% or above
 
-By targeting these metrics for improvement through training, players can significantly elevate their match level while reducing injury risk.
+These metrics depend on your opponents and on how you count, so there is no universal passing mark. Record your own numbers the same way each time and compare them with previous weeks to see whether training is working.
 
 ## 21.7 Summary
 

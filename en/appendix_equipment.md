@@ -43,13 +43,13 @@ Pickleball paddle weight typically ranges from 200-270 grams (7-9.5 ounces).
 
 #### Thickness
 
-USA Pickleball does not set a paddle-thickness limit; retail paddles commonly come in 13mm, 14mm, and 16mm options. Thickness affects paddle rigidity and sweet spot size.
+USA Pickleball does not set a paddle-thickness limit; retail paddles commonly come in 13mm, 14mm, and 16mm options. Thickness affects paddle rigidity and sweet spot size. [Wilson](https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-pickleball-paddle) and [Pickleball Central](https://pickleballcentral.com/blog/explained-core-thicknesses/) agree on the general pattern: thin cores favor power and ball speed, while thick cores favor control, stability, and forgiveness. Weight, face, and core material also affect power, so two paddles of the same thickness can play quite differently.
 
 **Thickness Impact:**
 - **Thin Paddle (e.g., 13mm)**
-  - Advantages: More precise sweet spot, clearer feedback, direct feel
-  - Disadvantages: Harder to generate power, requires better technique
-  - Best for: Players with decent skill and technique foundation
+  - Advantages: More power, faster ball speed, direct feel
+  - Disadvantages: Smaller sweet spot, less forgiving on off-center hits, soft shots are harder to control
+  - Best for: Players with reliable control and an attacking style
 
 - **Medium Thickness (e.g., 14mm)**
   - Advantages: Good balance, relatively large sweet spot, control and power combined
@@ -57,14 +57,14 @@ USA Pickleball does not set a paddle-thickness limit; retail paddles commonly co
   - Best for: Most players
 
 - **Thick Paddle (e.g., 16mm)**
-  - Advantages: Large sweet spot, easy power generation, good forgiveness, ideal for beginners
-  - Disadvantages: Softer feel may reduce shot precision
-  - Best for: Beginners, players seeking forgiveness
+  - Advantages: Large sweet spot, good forgiveness, strong control and stability
+  - Disadvantages: Softer feel, ball speed usually lower than with a thin paddle
+  - Best for: Beginners, players seeking control and forgiveness
 
 **Selection Recommendations:**
 1. Beginners should choose thicker paddles (e.g., 16mm) for larger sweet spots
 2. Intermediate and advanced players can choose medium thickness based on preference
-3. If you prioritize precision, try thinner paddles
+3. If your control is reliable and you want more power and ball speed, try thinner paddles
 
 #### Material: Core and Surface
 
@@ -150,7 +150,11 @@ Grip size and shape affect comfort and control.
 - Large (4.25-4.5 inches): Larger hands, male players
 
 **Selection Method:**
-When holding the paddle, there should be approximately half an inch (1.3 cm) of space between your index and ring finger.
+1. Measure your hand. Open your dominant hand with the fingers together and straight. Of the three main creases across the palm, start at the middle one and measure along the ring finger to its tip. That length is a suitable grip circumference. [Selkirk](https://www.selkirk.com/blogs/pickleball-education/how-do-i-know-my-pickleball-grip-size) gives a range of 4 to 5 inches.
+2. Between two sizes, choose the smaller one. An overgrip can thicken a handle, but a thick handle is hard to slim down.
+3. If you have the paddle in hand, check the fit. Wrap your fingers around the handle and slide the index finger of your other hand into the gap between your fingertips and palm. A snug fit is right. If the finger does not fit, the grip is too small. If there is clearly room to spare, it is too big.
+
+Step 3 is a [tennis method](https://www.lta.org.uk/play/tennis-equipment-guide/understanding-tennis-racket-grip-sizes-and-overgrips). Selkirk advises against relying on it alone for pickleball grips, so go by the hand measurement and treat the fit check as a cross-reference.
 
 **Grip Length:**
 Standard length is 4.5-5.5 inches. Although rules allow longer grips, standard length is usually optimal.

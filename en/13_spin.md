@@ -40,7 +40,7 @@ In general, **a paddle with a textured surface increases friction against the ba
 
 ### Spin Data and Impact
 
-The spin of the pickleball typically ranges from 15 to 30 revolutions per second in practical play. Tennis and table tennis can generate substantially higher spin, but exact numbers vary by shot type, equipment, and measurement method. With the popularity of Raw Carbon surface paddles, professional players using textured paddles can generate stronger spins, with some top players' topspin balls exceeding 30 rps. The flight of the ball is relatively slow. Spin has limited effect on the ball's flight path compared with its effect after the bounce: topspin can kick forward, backspin can skid or slow, and sidespin can shift laterally. The graph below compares spin and flight-speed ranges for popular ball games.
+The spin of the pickleball typically ranges from 17 to 33 revolutions per second in practical play. Tennis and table tennis can generate substantially higher spin, but exact numbers vary by shot type, equipment, and measurement method. With the popularity of Raw Carbon surface paddles, professional players using textured paddles can generate stronger spins, with some top players' topspin balls exceeding 30 rps. The flight of the ball is relatively slow. Spin has limited effect on the ball's flight path compared with its effect after the bounce: topspin can kick forward, backspin can skid or slow, and sidespin can shift laterally. The graph below compares spin and flight-speed ranges for popular ball games.
 
 ![The Fastest Spin and Flight Speed of Popular Ball Sports](../_images/spin-speed.png)
 
