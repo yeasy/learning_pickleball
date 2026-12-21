@@ -56,7 +56,7 @@ The paddle of the Pickleball is like a large table tennis paddle without rubber,
 
 The pickleball court measures 44x20 feet and the net is 34 inches high in the middle and 36 inches high at the sidelines. Official guidance separates the court lines from the surrounding playing surface: 30x60 feet is the minimum playing surface, while 34x64 feet is recommended for new construction and tournament play. The line width is 2 inches. Indoor ceiling clearance depends on the venue and tournament specification rather than a universal court-line rule.
 
-The ground area within 7 feet (approximately 2.13 meters) on both sides of the net is called the "Non-Volley Zone (NVZ)" or "Kitchen". Players may enter the NVZ to play a ball that has bounced. The restriction applies to volleying: a player, or anything in contact with the player, may not contact the NVZ during the act of volleying, and after entering the NVZ both feet must re-establish completely outside the zone before the player volleys.
+The non-volley zone (NVZ), or kitchen, extends 7 feet (2.13 meters) from the net on each side and includes its boundary lines. You may enter it to play a ball that has bounced. If you touch the zone, both feet must touch the court completely outside it before you volley again. You may volley a ball above the zone, but neither you nor anything touching you may touch the zone during the volley or because of your momentum. See [Section 16.1](16_erne.md).
 
 A pickleball court is the same size as a badminton court. Therefore, it is very convenient to raise the net to play badminton and lower it to play pickleball in the same field.
 

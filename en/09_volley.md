@@ -18,7 +18,7 @@ Types of volleys based on location:
     *   **Dink Volley**: Softly tossing a ball out of the air back into the kitchen.
     *   **Overhead Smash**: Crushing a high ball (lob/pop-up) downward for a winner.
 
-**Important**: You cannot step inside the Non-Volley Zone (Kitchen) while volleying or let your momentum carry you into it after the shot.
+**Non-volley zone**. After touching the zone or its lines, plant both feet fully outside it before volleying. Keep clear of the zone during the volley and until you regain your balance.
 
 ## 9.2 When to Volley
 
