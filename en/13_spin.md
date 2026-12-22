@@ -11,7 +11,7 @@ Used well, spin gives you better control over the ball's flight path and landing
 There are three main types of spin:
 
 * **Topspin**: The ball rolls forward. It dips faster in flight, lands shorter than a ball without spin, and kicks forward after the bounce.
-* **Backspin**: The ball rolls backward. It flies flatter and usually lands a little deeper than a ball without spin, but this float is weaker than the dip from topspin. It moves forward slowly after the bounce, or even backward.
+* **Backspin**: The ball rolls backward. It flies flatter and usually lands a little deeper than a ball without spin, but this float is weaker than the dip from topspin. After the bounce, the ball moves forward slowly, or even backward.
 * **Sidespin**: The ball rotates around a vertical axis and curves to one side. From the hitter's view, brushing the back of the ball from left to right makes it curve left; brushing from right to left makes it curve right.
 
 ## 13.2 When to Use Spin

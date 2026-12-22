@@ -38,7 +38,7 @@ When a dink runs long or sits up, volley to attack it.
 
 Get into position first: read the ball and move into its path early. Contact is farther in front than on a groundstroke. If the opponents lob deep, turn sideways and move back quickly (see [Section 11.5](11_lob.md)).
 
-Keep the paddle up and steady, and meet the ball with a square face whenever possible.
+Keep the paddle up and steady, and keep the face square to your target at contact whenever possible.
 
 **Technique**:
 

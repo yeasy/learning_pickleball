@@ -229,7 +229,7 @@ AI pose-analysis tools can help you spot rhythm and balance problems, but they c
 
 **Answer**:
 
-* **Paddle**: Keep it in a cover, out of direct sun, and do not leave it in a hot car for long. Wipe the face with a slightly damp cloth. A face with holes, cracks, delamination, or dents that break the surface does not meet the rules (3.D.3), so replace the paddle. Replace the overgrip when it becomes slippery or worn.
+* **Paddle**: Keep it in a cover, out of direct sun, and do not leave it in a hot car for long. Wipe the face with a slightly damp cloth. A face with holes, cracks, delamination, or dents that break the paddle's skin or thickness does not meet the rules (3.D.3), so replace the paddle. Replace the overgrip when it becomes slippery or worn.
 * **Shoes**: Replace them when the soles are worn smooth or lateral support weakens. Air-dry them after play. Do not wear indoor shoes outside, or you will carry grit onto the court.
 * **Balls**: The rules require an approved ball but do not separate indoor balls from outdoor ones (3.C). The two types differ in hardness, number of holes, and flight, so choose by venue. Replace cracked or misshapen balls. Balls are harder and crack more easily in the cold.
 

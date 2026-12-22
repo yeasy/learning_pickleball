@@ -18,7 +18,7 @@ This table is based on the [USA Pickleball skill levels](https://usapickleball.o
 
 * Respect your opponents, partner, and officials, and take every game seriously;
 * Call the score clearly before you serve. To question it, stop play and ask before the return of serve is hit. If the score was correct, the player who stopped play commits a fault (6.F);
-* When there is a referee, accept the ruling. Unless there are line judges, the players on the side where the ball lands make the line call, even in a refereed match. If they did not see the ball clearly or are not sure, the ball is in (8.A, 8.E, 8.F, 19.B);
+* When there is a referee, accept the ruling. Unless there are line judges, the players on the side where the ball lands make the line call, even in a refereed match. If they did not see the ball clearly or are not sure, the ball is in. In a refereed match, the referee calls short serves (8.A, 8.E, 8.F, 19.A.1, 19.B);
 * Pick up balls that stop on your side, and send the ball to your opponents if they serve next;
 * If your ball rolls onto another court, call out a warning. Do not walk onto that court without permission;
 * If a stray ball or something else interferes with play, call it before the ball is dead and replay the rally (9.C.2);
@@ -76,7 +76,7 @@ The 2027 rulebook was published on December 18, 2026, and [takes effect on Janua
 
 1.  **Coaching between rallies** (20.G): Coaching used to be limited to time-outs and the breaks between games. It is now also allowed after a rally ends and before the next score call starts, if it does not delay play and the coach stays off the court.
 2.  **A late serve is no longer an immediate fault** (6.D, 22.B.10): You must still serve within 10 seconds of the score call. In a refereed match, the first violation brings a verbal warning and a new score call, and later ones bring a technical warning.
-3.  **Position, server, and receiver errors must be raised in time** (5.C.1, 5.C.1.d): There used to be no time limit. You must now stop play before the return of serve is hit, and stopping it later is a fault against you. If positions were correct but the wrong player returned the serve, you may still call that fault after the rally, until the next score call starts (5.C.1.c). The same limit applies when no score was called (6.G).
+3.  **Position, server, and receiver errors must be raised in time** (5.C.1, 5.C.1.d): There used to be no time limit. You must now stop play before the return of serve is hit, and stopping it later is a fault against you. The same limit applies when no score was called (6.G). If positions were correct but the wrong player returned the serve, you may still call that fault after the rally, until the next score call starts (5.C.1.c).
 4.  **Earlier deadline for calls and appeals** (8.J, 9.B.3.a, 19.D.1): You could once ask for the opponents' opinion on a line call, call a fault on them, or appeal a line call until the next serve was hit. The deadline is now the start of the next score call.
 5.  **No blowing or waving at the ball** (10.C.6): This rule is new. Within the non-volley zone or its imaginary extension beyond the sidelines, it is a fault to blow toward the ball or wave a paddle, hat, or anything else at it.
 6.  **You may pick up your partner's paddle** (12.A, 12.A.1): Holding two paddles during a rally used to be a fault. You may now pick up a paddle your partner dropped and hand it back, but you may not hit the ball while holding both.
