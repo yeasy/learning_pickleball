@@ -2,7 +2,7 @@
 
 初学者先买合适的球拍和球场鞋，再考虑其他装备。文中价格为美国市场的美元标价，促销价常低于标价，型号和价格以购买时为准。
 
-> **重要提示**：参赛只能使用 USA Pickleball 获批的球拍和球。比赛中被发现使用清单外的球拍，该场判负（规则 18.A.2）；赛前被发现的，须换用合规球拍，原球拍由赛事总监保管（规则 16.R）。购买或参赛前，请核对[官方规则](https://usapickleball.org/rules/)、[器材标准](https://equipment.usapickleball.org/docs/Equipment-Standards-Manual.pdf)、[获批球拍清单](https://equipment.usapickleball.org/paddle-list/)和[获批用球清单](https://equipment.usapickleball.org/ball-list/)。
+> **重要提示**：参加 USA Pickleball 认可的赛事，只能使用其获批的球拍和球；其他赛事以赛事规程为准。比赛中被发现使用清单外的球拍，该场判负（规则 18.A.2）；赛前被发现的，须换用合规球拍，原球拍由赛事总监保管（规则 16.R）。购买或参赛前，请核对[官方规则](https://usapickleball.org/rules/)、[器材标准](https://equipment.usapickleball.org/docs/Equipment-Standards-Manual.pdf)、[获批球拍清单](https://equipment.usapickleball.org/paddle-list/)和[获批用球清单](https://equipment.usapickleball.org/ball-list/)。
 >
 > 近年器材认证重点包括：
 > - **PBCoR 测试**（球拍/球恢复系数测试）：限制球拍的弹性，防止球速过快。上限自 2024 年 11 月 1 日起为 0.44，自 2025 年 11 月 1 日起为 0.43。
@@ -29,7 +29,7 @@
 
 #### 厚度（Thickness）
 
-规则也不限制球拍厚度，市售球拍常见 13mm、14mm、16mm 等档位。[Wilson](https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-pickleball-paddle) 和 [Pickleball Central](https://pickleballcentral.com/blog/explained-core-thicknesses/) 的说法一致：薄芯偏力量和出球速度，厚芯偏控制、稳定和容错。实际力量还受重量、拍面和核心材料影响，同样厚度的两支拍也可能差别明显。
+规则也不限制球拍厚度，市售球拍常见 13mm、14mm、16mm 等档位。[Wilson](https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-pickleball-paddle) 和 [Pickleball Central](https://pickleballcentral.com/blog/explained-core-thicknesses/) 的说法一致：薄芯偏力量和出球速度，厚芯偏控制、稳定和容错。不过，[一项对 82 支球拍的测试](https://twu.tennis-warehouse.com/learning_center/pickleball/paddlematerial.php)发现，厚度与出球力量只有较弱的关系，影响更大的是球拍的重量及其分布，同样厚度的两支拍也可能差别明显。以下按常见说法概括，选购时仍应试打。
 
 - **13mm 档**：出球快，甜区较小，软球更难控制，适合控制稳定、偏进攻的球员
 - **14mm 档**：力量与控制较均衡，适合大多数球员
@@ -113,7 +113,7 @@
 - **Franklin X-40**：2024 年起为 APP Tour 官方用球，使用广泛
 - **Onix Dura Fast 40**：经典室外用球，4 个装约 $10-13；清单上登记在 Pickleball Inc. 名下
 
-并非所有在售球都已获批。Selkirk 获批的是 Pro S1，官网现售的 S2 Pro 未列入清单；PPA Tour 使用的 LT Pro 48 有 48 个孔，也不在清单中。参加 USA Pickleball 认可的赛事，应使用赛事指定用球。
+并非所有在售球都已获批。例如，Selkirk 的 Pro S1 已获批，官网现售的 S2 Pro 却未列入清单；PPA Tour 使用的 LT Pro 48 有 48 个孔，也不在清单中。参加 USA Pickleball 认可的赛事，应使用赛事指定用球。
 
 ### 如何选择球
 

@@ -33,7 +33,7 @@ For a backhand, you can use a continental grip with your thumb on bevel 7 (the w
 
 ## 3.2 Hit the Ball
 
-As you wait for the ball, face it and hold the paddle in front of your chest, with the tip pointing straight ahead or slightly toward your backhand side. The holes in a pickleball make spin less effective than in tennis or table tennis, but you can still create spin with the paddle angle and a brushing motion, so keep your contact point and paddle angle consistent.
+As you wait for the ball, face it and hold the paddle in front of your chest, with the tip pointing straight ahead or slightly toward your backhand side. The holes in a pickleball make spin less effective than in tennis or table tennis, but you can still create spin with the paddle angle and a brushing motion. Keep your contact point and paddle angle consistent.
 
 Try to hit the ball with the sweet spot, which gives a more reliable direction and wastes less power. On drives and attacking volleys, firm your grip at contact so the face does not wobble. On dinks and resets, stay relaxed to absorb the ball's pace. After contact, keep the paddle moving toward your target instead of stopping abruptly.
 

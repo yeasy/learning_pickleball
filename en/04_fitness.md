@@ -81,7 +81,7 @@ Hops, jump lunges, fast shuttle runs, and all-out changes of direction are not d
 
 - Stop immediately for [warning signs](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/) such as chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
 - Dizziness, nausea, heavy sweating, or cramps in hot conditions may be heat exhaustion. Stop playing, move to a cool place, drink fluids, and cool the skin. Call emergency services if there is [no improvement after 30 minutes](https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/), or for confusion, a seizure, or loss of consciousness.
-- Stop the session and seek prompt medical assessment for sudden sharp pain, new marked swelling or redness, inability to bear weight, obvious joint instability, or deformity.
+- Stop the session and seek prompt medical assessment for sudden sharp pain, new marked swelling or redness, or obvious joint instability. Go to the emergency department for deformity or inability to bear weight (see Section 4.9).
 - Feeling tired after effort is normal, but do not push through pain. When uncertain, stop and record the symptoms; consult a health professional if they persist, worsen, or recur.
 
 ## 4.4 Level-Based Training Recommendations
@@ -139,7 +139,7 @@ Tennis elbow affects the extensor tendons on the outside of the elbow, and golfe
 - Increase practice volume gradually, and do not use the wrist in place of trunk rotation
 - Do forearm strength work 2-3 times a week, such as wrist curls, wrist extensions, and forearm rotations
 
-If the elbow already hurts, first cut back on the movements that trigger the pain. [Exercise therapy works better overall](https://doi.org/10.1136/bjsports-2020-102525) than passive treatment, though the difference is small. See a doctor if rest and self-care for [at least 2 weeks](https://www.nhs.uk/conditions/tennis-elbow/) do not help.
+If the elbow already hurts, first cut back on the movements that trigger the pain. For tennis elbow, [a review](https://doi.org/10.1136/bjsports-2020-102525) found exercise therapy slightly better than passive treatment, though the evidence is of low certainty. See a doctor if rest and self-care for [at least 2 weeks](https://www.nhs.uk/conditions/tennis-elbow/) do not help.
 
 ### Achilles Tendinopathy and Rupture
 
@@ -197,7 +197,7 @@ Phase 2: Joint mobility (3-4 minutes)
 
 Phase 3: Dynamic stretching (3-5 minutes)
 - Forward-backward and side-to-side leg swings: hold a support, 10-12 of each per leg
-- Walking lunges: 10-12 steps per side, lowering the back knee without touching the ground
+- Walking lunges: 10-12 steps per side, lowering the back knee without touching the ground; beginners should do small lunges while holding a support
 - Walking high knees: 10-12 steps per side, raising the knees gradually higher
 - Y, T, and W arm raises: stand or bend forward, and move the shoulder blades
 
@@ -279,13 +279,13 @@ Start moving the joint as soon as pain allows, so that it does not stiffen.
 
 Restore range of motion first, then add light resistance, and finally running and changes of direction. Progress by symptoms, not by a fixed number of days, and step back if pain or swelling increases. Heat can ease stiffness: apply it for 15-20 minutes at a time and take care not to burn the skin.
 
-Most sprains and strains feel better after about 2 weeks, but strenuous exercise such as running may have to wait up to about 8 weeks.
+Most sprains and strains feel better after about 2 weeks, but strenuous exercise such as running may have to wait up to about 8 weeks. Severe ones can take months.
 
 ### Nutrition, Hydration, and Sleep
 
 - **Protein**: For people who train regularly, [1.4-2.0 g per kg of body weight per day](https://doi.org/10.1186/s12970-017-0177-8) is usually enough, spread across meals. Anyone with kidney disease should ask a doctor first
 - **Carbohydrate**: Only when two draining sessions are less than 4 hours apart do you need to refuel quickly, at [1.2 g per kg of body weight per hour](https://doi.org/10.1186/s12970-017-0189-4). Recreational players can simply eat normally through the day and need not worry about a "golden window"
-- **Fluids**: Drink small amounts often during play. Avoid [losing more than 2% of your body weight](https://doi.org/10.1249/mss.0b013e31802ca597), and do not drink so much that you gain weight. After heavy sweating, drink [somewhat more than the weight you lost](https://doi.org/10.1097/00005768-199610000-00009) and replace sodium through meals or a drink that contains it
+- **Fluids**: Drink small amounts often during play. Avoid [losing more than 2% of your body weight](https://doi.org/10.1249/mss.0b013e31802ca597), and do not drink so much that you gain weight. After heavy sweating, drink [more than the weight you lost](https://doi.org/10.1097/00005768-199610000-00009) and replace sodium through meals or a drink that contains it
 - **Antioxidant supplements**: A [Cochrane review](https://doi.org/10.1002/14651858.CD009789.pub2) found no meaningful reduction in muscle soreness; get antioxidants from fruit and vegetables instead
 - **Sleep**: Adults need [at least 7 hours a night](https://doi.org/10.5665/sleep.4716). Finish vigorous exercise [at least 1 hour before bed](https://doi.org/10.1007/s40279-018-1015-0), and have your last cup of coffee [about 9 hours before bed](https://doi.org/10.1016/j.smrv.2023.101764) or earlier
 

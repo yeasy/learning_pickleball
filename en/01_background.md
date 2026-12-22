@@ -42,7 +42,7 @@ A pickleball paddle looks like an oversized table tennis paddle without rubber, 
 
 A pickleball court is 44 feet long and 20 feet wide (about 13.41 × 6.10 m), the same size as a doubles badminton court, with lines 2 inches (5.08 cm) wide. The net is 34 inches (about 86.36 cm) high at the center and 36 inches (about 91.44 cm) high at the sidelines. Including the area around the court, the playing surface must be at least 30 × 60 feet; 34 × 64 feet is recommended for new construction and tournaments.
 
-The non-volley zone (NVZ), or kitchen, extends 7 feet (2.13 meters) from the net on each side and includes its boundary lines. You may enter it to play a ball that has bounced. If you touch the zone, both feet must touch the court completely outside it before you volley again. You may volley a ball above the zone, but during the volley and the momentum that follows, neither you nor anything in contact with you while volleying, including your partner, may touch the zone. See [Section 16.1](16_erne.md).
+The non-volley zone (NVZ), or kitchen, extends 7 feet (2.13 meters) from the net on each side and includes its boundary lines. You may enter it at any time except when volleying; while in it, let the ball bounce before you hit it. If you touch the zone, both feet must touch the court completely outside it before you volley again. You may volley a ball above the zone, but during the volley and the momentum that follows, neither you nor anything in contact with you while volleying, including your partner, may touch the zone. See [Section 16.1](16_erne.md).
 
 ![Pickleball Court](../_images/pickleball-court-en.svg)
 
@@ -66,7 +66,7 @@ The example below starts at a score of 4 with A1 serving and shows what changes 
 
 ## 1.4 Pickleball Features
 
-Pickleball can be played as singles or doubles, indoors or out. In doubles, each player covers only half the court, so it demands less running and jumping than tennis or badminton. The ball is light and not very bouncy, and the paddle has a large hitting area, so beginners can soon keep a rally going.
+Pickleball can be played as singles or doubles, indoors or out. In doubles, each player covers only half of their own side, so it demands less running and jumping than tennis or badminton. The ball is light and not very bouncy, and the paddle has a large hitting area, so beginners can soon keep a rally going.
 
 ![How Playing Level Changes with Age in Four Sports (Schematic)](../_images/sport-lifecycle-en.svg)
 

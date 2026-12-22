@@ -22,27 +22,27 @@
 <text x="627.6" y="236.0" font-size="12" text-anchor="middle" fill="#525252">Backcourt</text>
 <line x1="20.0" y1="256.0" x2="700.0" y2="256.0" stroke="#DDE1E6" stroke-width="1" />
 <circle cx="120.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
-<line x1="64.8" y1="347.8" x2="121.3" y2="377.8" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
-<path d="M69.3 364.9L106.4 384.6" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M113.5 388.4L106.5 380.1L102.8 387.2Z" fill="#0F62FE"/>
+<line x1="65.6" y1="331.4" x2="110.8" y2="376.6" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M64.8 349.1L94.5 378.8" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100.2 384.4L96.0 374.5L90.3 380.2Z" fill="#0F62FE"/>
 <path d="M140.1 312.2L151.3 295.6" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <path d="M155.8 288.9L146.9 295.0L153.5 299.5Z" fill="#525252"/>
 <text x="28.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#0F62FE">High: brush the bottom</text>
 <text x="28.0" y="436.0" font-size="12" text-anchor="start" fill="#525252">Strong backspin, high and slow.</text>
 <text x="28.0" y="454.0" font-size="12" text-anchor="start" fill="#525252">Land it in the non-volley zone.</text>
 <circle cx="352.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
-<line x1="298.2" y1="328.6" x2="341.0" y2="376.1" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
-<path d="M296.6 346.2L324.7 377.4" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M330.0 383.3L326.3 373.2L320.3 378.6Z" fill="#007D79"/>
+<line x1="301.3" y1="319.4" x2="335.2" y2="373.7" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M296.7 336.5L318.9 372.1" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M323.2 378.9L321.3 368.3L314.5 372.5Z" fill="#007D79"/>
 <path d="M381.1 320.8L397.3 309.1" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <path d="M403.8 304.4L393.3 307.0L398.0 313.5Z" fill="#525252"/>
 <text x="260.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#007D79">Medium: brush lower middle</text>
 <text x="260.0" y="436.0" font-size="12" text-anchor="start" fill="#525252">Balanced spin and pace, most used.</text>
 <text x="260.0" y="454.0" font-size="12" text-anchor="start" fill="#525252">Non-volley zone or open space.</text>
 <circle cx="584.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
-<line x1="542.8" y1="304.9" x2="558.3" y2="367.0" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
-<path d="M533.1 319.7L543.2 360.4" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M545.2 368.2L546.6 357.5L538.9 359.4Z" fill="#8A3FFC"/>
+<line x1="539.1" y1="309.4" x2="561.0" y2="369.5" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M531.0 325.1L545.4 364.6" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M548.1 372.1L548.5 361.3L540.9 364.1Z" fill="#8A3FFC"/>
 <path d="M619.1 333.9L638.6 329.4" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <path d="M646.4 327.6L635.7 326.0L637.5 333.8Z" fill="#525252"/>
 <text x="492.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#8A3FFC">Flat: brush the middle</text>

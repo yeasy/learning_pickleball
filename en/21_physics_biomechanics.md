@@ -100,7 +100,7 @@ A spinning ball drags along the air near its surface, which deflects the wake be
 **The strength of the Magnus effect depends on:**
 
 1. **Spin Rate**: The faster the spin, the stronger the effect
-   - Pickleball: [typically](https://pickleballscience.org/how-is-topspin-generated/) about 1,000-2,000 RPM (17-33 rotations/second)
+   - Pickleball: [roughly estimated from online videos](https://pickleballscience.org/how-is-topspin-generated/) at about 1,000-2,000 RPM (17-33 rotations/second)
    - Tennis and table tennis: usually higher, with large differences by shot type, equipment, and measurement method
 
 2. **Ball Speed**: The ratio of the ball's surface speed to its travel speed, called the spin parameter, determines the relative effect of spin
@@ -113,7 +113,7 @@ A spinning ball drags along the air near its surface, which deflects the wake be
 
 ### Unique Characteristics of Pickleball Spin
 
-Pickleball spin rates are usually lower than those in tennis and table tennis, and spin affects the flight less. Based on [lift coefficients derived from measured trajectories](https://arxiv.org/abs/2501.00163), the Magnus force on a ball traveling at 22 m/s and spinning at 2,000 RPM is estimated at about one third of the ball's weight.
+Pickleball spin rates are usually lower than those in tennis and table tennis, and spin affects the flight less. Extrapolating from [lift coefficients derived from measured trajectories](https://arxiv.org/abs/2501.00163), the Magnus force on a ball traveling at 22 m/s and spinning at 2,000 RPM is roughly 35-40% of the ball's weight.
 
 When reading spin, **watch both the flight and the bounce**. Topspin sinks quickly, then keeps its speed and runs forward after the bounce. Backspin floats, then slows down and stays low. For how to hit spin shots, see [Chapter 13](13_spin.md).
 
@@ -143,7 +143,7 @@ Sweet spot size depends on the paddle's materials, construction, and thickness:
 
 - **Modern paddles** (thermoformed + carbon fiber): Relatively large sweet spot
 - **Traditional wood or aluminum paddles**: Smaller sweet spot
-- **Beginner paddles** (thicker foam or soft core): Relatively large sweet spot, easier to learn with
+- **Beginner paddles** (thicker polymer honeycomb core): Relatively large sweet spot, easier to learn with
 - **Thick vs. thin paddles**: The sweet spot of a thick paddle (16mm) is usually larger than that of a thin paddle (13mm), so solid contact is easier
 
 ### Paddle/Ball Restitution Limits

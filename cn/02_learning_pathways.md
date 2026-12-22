@@ -15,7 +15,7 @@
 | 反手与正手的差距 | 很大 | 有差距 | 基本相当 |
 | 持续 60 分钟中等强度对打 | 困难 | 基本可以 | 轻松 |
 
-第一行参照 USA Pickleball 的[技能评估表](https://usapickleball.org/docs/levels/Skill-Assessment-for-4.0.pdf)：2.5 级 5 次，3.0 级 7 次，3.5 级 8 次，4.0 级 9 次。其他各行是本书的经验分档，只用来选择训练计划。
+第一行参照 USA Pickleball 的技能评估表：[2.5 级](https://usapickleball.org/docs/levels/Skill-Assessment-for-2.5.pdf) 5 次，[3.0 级](https://usapickleball.org/docs/levels/Skill-Assessment-for-3.0.pdf) 7 次，[3.5 级](https://usapickleball.org/docs/levels/Skill-Assessment-for-3.5.pdf) 8 次，[4.0 级](https://usapickleball.org/docs/levels/Skill-Assessment-for-4.0.pdf) 9 次。其他各行是本书的经验分档，只用来选择训练计划。
 
 ### 训练起点（基线）
 
@@ -253,7 +253,7 @@
 | 阶段 | 时长 | 训练重点 | 比赛安排 |
 |------|------|----------|----------|
 | 准备期 | 12-16 周 | 每周 2-3 次力量训练，提高有氧能力，集中改进弱项 | 1-2 场小型比赛，检验准备情况 |
-| 竞技期 | 20-24 周 | 每周 1-2 次力量训练以维持水平，增加对打和战术训练 | 2-4 场主要赛事 |
+| 竞技期 | 28-36 周 | 每周 1-2 次力量训练以维持水平，增加对打和战术训练 | 2-4 场主要赛事 |
 | 休整期 | 4-8 周 | 降低强度和频率，以轻松对打和其他运动为主，处理伤痛，总结赛季 | 不安排重要比赛 |
 
 ### 周训练计划示例（竞技期）

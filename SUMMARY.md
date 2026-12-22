@@ -60,6 +60,6 @@
 * [Appendix I - Reference](en/appendix.md)
 * [Appendix II - The Tao of Pickleball](en/appendix_tao.md)
 * [Appendix III - Top Secrets of Pickleball](en/appendix_secret.md)
-* [Appendix IV - Pickleball Terminologies](en/appendix_terminologies.md)
+* [Appendix IV - Pickleball Terminology](en/appendix_terminologies.md)
 * [Appendix V - Comparison with Other Sports](en/appendix_comparison.md)
 * [Appendix VI - Equipment Selection Guide](en/appendix_equipment.md)

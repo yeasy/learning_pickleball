@@ -4,7 +4,7 @@ This chapter gathers the main points of the earlier chapters for practice and pr
 
 ## 19.1 Practices
 
-* Learn to generate power first, then to take it off, until you can vary power, speed, placement, and spin with a similar motion. (See [Chapter 3](03_hold_paddle.md))
+* Learn to generate power first, then to take it off, until you can vary power, speed, placement, and spin with a similar motion.
 * Placement and trajectory usually matter more than power and speed. (See [Chapter 6](06_dink.md))
 * Before you hit, know where the ball should go and where you will move next.
 * Breathe in as you prepare, and breathe out as you hit. (See [Chapter 6](06_dink.md))
@@ -32,7 +32,7 @@ This chapter gathers the main points of the earlier chapters for practice and pr
 
 ## 19.4 Mental Game
 
-See [Chapter 20](20_faq.md) for details.
+See [Chapter 20](20_faq.md) for related advice.
 
 * Focus on the current point. Do not dwell on mistakes or think ahead to the result.
 * Some nerves help you concentrate. Before a key point, take a deep breath and follow your usual serve or return routine.

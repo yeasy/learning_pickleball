@@ -19,7 +19,7 @@ There are two kinds of serve:
 
 Breaking any of these position or motion requirements is a fault against the server.
 
-> **Releasing the ball**: Release it with one hand only or the paddle only, where the receiver can see it, and do not add spin as you release it (7.B). This rules out the "chainsaw serve," in which the fingers pre-spin the ball. Spin created by the paddle at contact is still legal. Without a referee, a receiver who believes the server added spin on release, or whose view of the release is blocked by the server or the server's partner, may call for a replay, but only before returning the serve and before the ball is dead. A view blocked by the receiver's own partner does not count (7.B.2.a, 7.B.3.a). With a referee, adding spin before the serve is a fault (20.E.1.e).
+> **Releasing the ball**: Release it with one hand only or the paddle only, where the receiver can see it, and do not add spin as you release it (7.B). This rules out the "chainsaw serve," in which the fingers pre-spin the ball. Spin created by the paddle at contact is still legal. Without a referee, a receiver who believes the server added spin on release, or whose view of the release is blocked by the server or the server's partner, may call for a replay, but only before returning the serve and before the ball is dead. A view blocked by the receiver's own partner does not count (7.B.2.a, 7.B.3.a). With a referee, spinning the ball just before the serve is a fault (20.E.1.e); if the referee is unsure, the referee may call for a replay (20.E.2.c).
 
 Aim deep, near the baseline, to delay the opponents' move to the net, but leave enough margin to keep the ball in.
 

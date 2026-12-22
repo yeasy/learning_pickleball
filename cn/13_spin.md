@@ -11,7 +11,7 @@
 根据旋转方向，旋转大致可以分为三类：
 
 * **上旋**：球向前滚动，飞行中下坠较快，落点比不转球近，落地后向前窜；
-* **下旋**：球向后滚动，飞行轨迹较平，落点比不转球远，落地后向前移动较慢，甚至后退；
+* **下旋**：球向后滚动，飞行轨迹较平，落点通常比不转球略远，但上飘不如上旋下坠明显，落地后向前移动较慢，甚至后退；
 * **侧旋**：球绕竖直轴旋转，飞行轨迹向一侧偏移。从击球者看，球拍从左向右擦过球的后部，球向左偏；从右向左擦，球向右偏。
 
 ## 13.2 何时使用旋转
@@ -32,7 +32,7 @@
 
 旋转来自触球瞬间拍面沿球表面切线方向的摩擦，方向由拍面相对于球的运动方向决定。拍面与球的接触只有[约 4 毫秒](https://www.scientificamerican.com/article/pickleball-physics-explained-from-balls-and-paddles-to-shots/)，来不及在触球后再改变动作，挥拍路径要在触球前就确定。球在拍面上停留或被带着走，还可能构成持球犯规（官方规则 12.C.1）。
 
-* **上旋**：触球的中下部，向上摩擦；
+* **上旋**：触球的后部，由下向上摩擦；拍面接近垂直，来球较高时可略微朝下；
 * **下旋**：触球的中下部，向前下方摩擦；
 * **侧旋**：横向摩擦球的后部，球向摩擦方向的相反一侧偏移。
 
@@ -40,13 +40,13 @@
 
 ### 旋转数据与影响
 
-匹克球实战中的旋转[通常在 17-33 转/秒之间](https://pickleballscience.org/how-is-topspin-generated/)，网球和乒乓球的旋转可以明显更高。具体数值随击球类型、器材和测量方法变化。
+匹克球实战中的转速，[据网络视频粗略估计，多在 17-33 转/秒](https://pickleballscience.org/how-is-topspin-generated/)，网球和乒乓球的旋转可以明显更高。具体数值随击球类型、器材和测量方法变化。
 
-旋转对匹克球落地后运动的影响通常比对飞行轨迹的影响更明显：上旋会前窜，下旋会滑行或减速，侧旋可能横向偏移。下图比较了几种球类的最高球速纪录和代表性上旋转速。
+旋转对飞行和落地都有影响：上旋球下坠快，落地后前窜；下旋球略有上飘，落地后滑行或减速；侧旋球可能横向偏移。下图比较了几种球类的最高球速纪录和代表性上旋转速。
 
 ![不同球类的最高球速纪录与代表性上旋转速](../_images/spin-speed.svg)
 
-数据来源：球速为吉尼斯世界纪录（[羽毛球](https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male)、[网球](https://www.guinnessworldrecords.com/world-records/fastest-serve-of-a-tennis-ball-%28male%29)、[棒球](https://www.guinnessworldrecords.com/world-records/fastest-baseball-pitch-%28male%29)、[乒乓球](https://www.guinnessworldrecords.com/world-records/426620-fastest-table-tennis-hit-male)、[匹克球](https://www.guinnessworldrecords.com/world-records/772808-fastest-pickleball-serve-male)）；转速取自[乒乓球正手弧圈球测量](https://doi.org/10.1080/14763141.2022.2156916)、[ATP 巡回赛正手统计](https://www.atptour.com/en/news/forehand)和[匹克球旋转范围](https://pickleballscience.org/how-is-topspin-generated/)。
+数据来源：球速为吉尼斯世界纪录（[羽毛球](https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male)、[网球](https://www.guinnessworldrecords.com/world-records/fastest-serve-of-a-tennis-ball-%28male%29)、[棒球](https://www.guinnessworldrecords.com/world-records/fastest-baseball-pitch-%28male%29)、[乒乓球](https://www.guinnessworldrecords.com/world-records/426620-fastest-table-tennis-hit-male)、[匹克球](https://www.guinnessworldrecords.com/world-records/772808-fastest-pickleball-serve-male)）；转速取自[乒乓球正手弧圈球测量](https://doi.org/10.1080/14763141.2022.2156916)、[ATP 巡回赛正手统计](https://www.atptour.com/en/news/forehand)和[匹克球转速估计](https://pickleballscience.org/how-is-topspin-generated/)。
 
 ## 13.4 如何应对旋转
 
@@ -57,13 +57,13 @@
 **应对上旋球**：
 
 * 上旋球下坠较快，落点较近，但落地后会前窜。在身前触球，并留出前窜的空间。
-* 拍面略微压低（向下倾斜 5-10 度），避免球触拍后向上弹起。
+* 拍面比回不转球时略微压低（约 5-10 度，按来球旋转调整），避免球触拍后向上弹起；来球低于网带时，仍要向上送球。
 * 可以借来球的力量轻轻推挡，不需要大幅挥拍。
 
 **应对下旋球**：
 
 * 下旋球落点较远，但弹起低，向前速度小。先判断落点，球弹起后屈膝上步迎球，不要在原地等。
-* 拍面打开（向上倾斜 10-15 度），由下向上送球，避免下网。
+* 拍面比回不转球时多打开约 10-15 度，由下向上送球，避免下网。
 
 **应对侧旋球**：
 
@@ -80,8 +80,8 @@
 
 | 常见错误 | 原因 | 纠正方法 |
 |---------|------|--------|
-| 接上旋球总是飞高出界 | 拍面打开过度 | 拍面压低 5-10 度；在身前触球，留出前窜空间 |
-| 接下旋球总是下网 | 拍面过竖，或向上送球不足 | 拍面打开 10-15 度，屈膝，由下向上送球 |
+| 接上旋球总是飞高出界 | 拍面打开过度 | 拍面比回不转球时压低约 5-10 度；在身前触球，留出前窜空间 |
+| 接下旋球总是下网 | 拍面过竖，或向上送球不足 | 拍面比回不转球时多打开约 10-15 度，屈膝，由下向上送球 |
 | 无法控制侧旋球方向 | 站位没有跟上偏转，拍面正对来球 | 提前识别偏转方向，顺着偏转移动，拍面略朝偏转一侧 |
 | 旋转球难以控制落点 | 旋转判断不准，触球偏离甜点 | 观察对方挥拍方向，先平稳回到场地中间，再逐步加旋转 |
 
@@ -96,7 +96,7 @@
 
 **中级（实战应用）**：
 
-* 发球制造旋转：改变触球部位与摩擦方向（中下部向上、中下部向前下方、横向），发出不同旋转的球，观察落地后的轨迹变化；
+* 发球制造旋转：改变触球部位与摩擦方向（后部向上、中下部向前下方、横向），发出不同旋转的球，观察落地后的轨迹变化；
 * 回球制造旋转：在吊球中改变摩擦方向，体会旋转和球路的变化。
 
 **进阶（对抗训练）**：

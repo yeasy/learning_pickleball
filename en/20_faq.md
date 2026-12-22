@@ -1,6 +1,6 @@
 # Chapter 20 FAQ
 
-## 20.1 [Q1] How to handle lob?
+## 20.1 [Q1] How do I handle a lob?
 
 **Answer**: Turn first, then decide whether to smash. Do not backpedal while facing the net, because you could fall.
 
@@ -161,7 +161,7 @@ If your shot is not good enough, staying at the baseline is safer than forcing y
 ![Training Focus by Level](../_images/skills-level-en.svg)
 
 * **2.5-3.0**: Serve and return;
-* **3.0-3.5**: Volleys and defense;
+* **3.0-3.5**: Drives, volleys, and blocks;
 * **3.5-4.0**: Third-shot drops;
 * **4.0-4.5**: Dinks and volleys;
 * **4.5-5.0**: Attacks and resets in net exchanges;
@@ -229,7 +229,7 @@ AI pose-analysis tools can help you spot rhythm and balance problems, but they c
 
 **Answer**:
 
-* **Paddle**: Keep it in a cover, out of direct sun, and do not leave it in a hot car for long. Wipe the face with a slightly damp cloth. A face with cracks, delamination, or dents does not meet the rules (3.D.3), so replace the paddle. Replace the overgrip when it becomes slippery or worn.
+* **Paddle**: Keep it in a cover, out of direct sun, and do not leave it in a hot car for long. Wipe the face with a slightly damp cloth. A face with holes, cracks, delamination, or dents that break the surface does not meet the rules (3.D.3), so replace the paddle. Replace the overgrip when it becomes slippery or worn.
 * **Shoes**: Replace them when the soles are worn smooth or lateral support weakens. Air-dry them after play. Do not wear indoor shoes outside, or you will carry grit onto the court.
 * **Balls**: The rules require an approved ball but do not separate indoor balls from outdoor ones (3.C). The two types differ in hardness, number of holes, and flight, so choose by venue. Replace cracked or misshapen balls. Balls are harder and crack more easily in the cold.
 

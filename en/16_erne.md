@@ -2,7 +2,7 @@
 
 > **Recommended Level**: 4.0+ · Advanced attacking technique requiring precise timing and footwork
 
-## 16.1 What is Erne
+## 16.1 What Is an Erne?
 
 Under [USA Pickleball Rules 11.A–11.A.3](https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf#page=28), players may enter the non-volley zone (NVZ) at any time and hit a ball there after it bounces. The restriction applies to volleys: neither the volley nor the momentum that follows may carry the player into contact with the NVZ, including its lines. It is also a fault if something in contact with the player during the volley, such as the paddle or a hat, then falls into the NVZ. A player who has touched the NVZ must first get both feet onto the playing surface outside it before volleying.
 
@@ -16,7 +16,7 @@ In the picture below, the player attacks a dink with an Erne.
 
 ![Erne Shot](../_images/erne-shot.jpg)
 
-## 16.3 Hit Erne Shot
+## 16.3 How to Hit an Erne
 
 The threat of an Erne comes from surprise. Key points:
 

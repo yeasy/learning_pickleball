@@ -17,6 +17,18 @@
       ]
     },
     {
+      "id": "usap_2027_rulebook_release",
+      "title": "USA Pickleball Releases the 2027 Official Pickleball Rulebook",
+      "publisher": "USA Pickleball",
+      "authority": "official",
+      "url": "https://usapickleball.org/usap-news/usa-pickleball-releases-the-2027-official-pickleball-rulebook/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/appendix.md",
+        "en/appendix.md"
+      ]
+    },
+    {
       "id": "usap_2027_rulebook_pdf",
       "title": "2027 USA Pickleball Official Rulebook (PDF)",
       "publisher": "USA Pickleball",
@@ -116,6 +128,8 @@
       "url": "https://corporate.bwfbadminton.com/statutes/",
       "verified_at": "2026-07-27",
       "used_in": [
+        "cn/appendix.md",
+        "en/appendix.md",
         "cn/appendix_comparison.md",
         "en/appendix_comparison.md"
       ]

@@ -2,7 +2,7 @@
 
 If you are new to the game, start with a suitable paddle and a pair of court shoes, then consider other gear. Prices here are U.S. list prices. Sale prices are often lower, and models and prices change, so check them when you buy.
 
-> **Important Note**: Tournament play requires a paddle and ball approved by USA Pickleball. A player discovered using an unlisted paddle during a match forfeits that match (Rule 18.A.2). If the paddle is discovered before the match, the player must switch to a compliant one, and the Tournament Director holds the original (Rule 16.R). Before you buy or compete, check the [official rules](https://usapickleball.org/rules/), [equipment standards](https://equipment.usapickleball.org/docs/Equipment-Standards-Manual.pdf), [approved paddle list](https://equipment.usapickleball.org/paddle-list/), and [approved ball list](https://equipment.usapickleball.org/ball-list/).
+> **Important Note**: USA Pickleball-sanctioned events require a paddle and ball approved by USA Pickleball; for other events, follow the event's own rules. A player discovered using an unlisted paddle during a match forfeits that match (Rule 18.A.2). If the paddle is discovered before the match, the player must switch to a compliant one, and the Tournament Director holds the original (Rule 16.R). Before you buy or compete, check the [official rules](https://usapickleball.org/rules/), [equipment standards](https://equipment.usapickleball.org/docs/Equipment-Standards-Manual.pdf), [approved paddle list](https://equipment.usapickleball.org/paddle-list/), and [approved ball list](https://equipment.usapickleball.org/ball-list/).
 >
 > Recent equipment-certification focus areas include:
 > - **PBCoR Test** (Paddle/Ball Coefficient of Restitution): Limits how lively a paddle can be, to prevent excessive ball speed. The limit has been 0.44 since Nov. 1, 2024, and 0.43 since Nov. 1, 2025.
@@ -29,7 +29,7 @@ When you try a paddle, swing it for several minutes; your arm should not feel st
 
 #### Thickness
 
-The rules do not limit paddle thickness either; retail paddles commonly come in 13mm, 14mm, and 16mm. [Wilson](https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-pickleball-paddle) and [Pickleball Central](https://pickleballcentral.com/blog/explained-core-thicknesses/) agree on the general pattern: thin cores favor power and ball speed, while thick cores favor control, stability, and forgiveness. Weight, face, and core material also affect power, so two paddles of the same thickness can play quite differently.
+The rules do not limit paddle thickness either; retail paddles commonly come in 13mm, 14mm, and 16mm. [Wilson](https://www.wilson.com/en-us/blogs/blog/how-to-choose-a-pickleball-paddle) and [Pickleball Central](https://pickleballcentral.com/blog/explained-core-thicknesses/) agree on the general pattern: thin cores favor power and ball speed, while thick cores favor control, stability, and forgiveness. However, [a test of 82 paddles](https://twu.tennis-warehouse.com/learning_center/pickleball/paddlematerial.php) found only a weak link between thickness and power. The paddle's weight and how it is distributed matter more, so two paddles of the same thickness can play quite differently. The list below sums up the common view; try a paddle before you buy.
 
 - **13mm**: Faster ball speed, a smaller sweet spot, and harder to control on soft shots; for attacking players with reliable control
 - **14mm**: A balance of power and control; for most players
@@ -113,7 +113,7 @@ All approved balls meet the same standards for weight, bounce, and size, and hav
 - **Franklin X-40**: Official ball of the APP Tour since 2024 and widely used
 - **Onix Dura Fast 40**: A classic outdoor ball, about $10-13 for 4; listed under Pickleball Inc. on the approved list
 
-Not every ball on sale is approved. Selkirk's approved ball is the Pro S1; the S2 Pro now sold on its website is not on the list. The LT Pro 48 used on the PPA Tour has 48 holes and is not on the list either. For USA Pickleball-sanctioned events, use the ball the tournament specifies.
+Not every ball on sale is approved. For example, Selkirk's Pro S1 is approved, but the S2 Pro now sold on its website is not on the list. The LT Pro 48 used on the PPA Tour has 48 holes and is not on the list either. For USA Pickleball-sanctioned events, use the ball the tournament specifies.
 
 ### How to Choose a Ball
 

@@ -1,4 +1,4 @@
-# Appendix IV Pickleball Terminologies
+# Appendix IV Pickleball Terminology
 
 * **Around The Post (ATP)**: A shot hit from outside the sideline that travels around the outside of the net post and lands in the opponents' court. The ball does not have to pass over the net.
 * **Backhand Roll**: A backhand that brushes up the back of the ball to create topspin, often used to speed up suddenly at the net.
@@ -37,7 +37,7 @@
 * **Punch Volley**: A volley hit with a short, forward punching motion.
 * **Rally**: The exchange of shots from the serve until a fault.
 * **Rally Scoring**: A scoring system in which the side that wins the rally scores, whichever side served.
-* **Raw Carbon**: A carbon fiber paddle face that keeps the texture of the fabric, which adds friction and helps create spin.
+* **Raw Carbon**: A carbon fiber paddle face that keeps the rough texture left by molding, which adds friction and helps create spin.
 * **Reset**: A soft shot that returns a fast ball into the opponents' non-volley zone so that they cannot keep attacking.
 * **Return**: The shot that returns the serve, or any shot hit back to the opponents.
 * **Roll Volley**: A volley that brushes up the back of the ball to create topspin.

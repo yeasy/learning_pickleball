@@ -38,7 +38,7 @@ Because each player has to cover the whole court, attacking chances usually come
 
 The key to singles is controlling the pace. Make the opponent run while you hold a stable position. When you have a chance, get to the net quickly and keep the opponent back.
 
-* **When to come in**: Follow a high-quality return (deep, low, pinning the opponent back) to the net to intercept the next shot, and guard the wide angles on both sides. After an ordinary return, stay at the baseline, rally, and wait for a better chance. With faster balls and more powerful paddles, [pro singles has clearly shifted toward baseline play](https://newsletter.thedinkpickleball.com/p/singles-pickleball-has-become-mini-tennis), so "always come in behind the return" is no longer a universal rule in singles (it still holds in doubles);
+* **When to come in**: Follow a high-quality return (deep, low, pinning the opponent back) to the net to intercept the next shot, and guard the wide angles on both sides. After an ordinary return, stay at the baseline, rally, and wait for a better chance. With faster balls and more powerful paddles, [pro singles has moved from cat-and-mouse play at the net to passing shots from behind the baseline](https://newsletter.thedinkpickleball.com/p/singles-pickleball-has-become-mini-tennis). Coming in is riskier, so do not follow every return to the net in singles (in doubles you still should);
 * **Control placement**: Singles uses many drives. Keep them out of the opponent's reach at the net, or you will quickly be on the defensive;
 * **Use angles**: Attack with angles, for example to the backhand side, to make the opponent run, but keep the ball in;
 * **Cut down on errors**: In [an analysis of women's singles at five PPA tournaments](https://doi.org/10.3390/jfmk10010020), 63.7% of points ended in unforced errors. Without a clear opening, first make sure the ball goes back consistently and deep.
@@ -73,7 +73,7 @@ The return of serve must bounce before you hit it, so height in the table means 
 | Above the waist | Medium depth | Medium | Deep drive | Pins the opponent at the baseline, setting up your approach or continued maneuvering |
 | At or below the waist | Any depth | Any speed | Topspin drive or lob | The ball has to be lifted over the net. Topspin brings it down, and a lob buys time to reset your position |
 | Above the shoulder | Deep (near the baseline) | Slow, high ball | Back up, let the ball drop to about waist height, and drive deep; if there is no time, lob high | Avoids hitting while leaning back and keeps the shot deep |
-| Any height | Wide angle | Any speed | Return to the center | Limits the opponent's angles and shrinks the court you must defend |
+| Any height | Any depth, wide angle | Any speed | Return to the center | Limits the opponent's angles and shrinks the court you must defend |
 
 ### Applying Each Technique in Singles
 
@@ -114,7 +114,7 @@ What makes singles hard is the **choices you face while covering the whole court
 **Beginner (building the singles rally)**:
 
 * **Half-court cross-court singles (skinny singles)**: Play only the diagonal half of the court, including the NVZ. Take turns serving and keep score; a ball outside that half is a fault. The narrow court forces accurate placement, every ball is yours to chase, and you fit more rallies into the same time. Play 15-20 minutes, 2-3 times a week. It also builds the cross-court exchange that doubles players need. The rulebook includes a similar half-court format, Mini-Singles (14.B);
-* **Two-point baseline movement**: A feeder alternates balls to the forehand and backhand corners, and the player drives each one back deep cross-court. The goal is **consistent depth**, not pace. First hit 10 in a row that clear the net and land within 1.5 m of the baseline, then gradually increase the feeding tempo. Do 5 sets of 20, 3 times a week;
+* **Two-point baseline movement**: A feeder alternates balls to the forehand and backhand corners, and the player drives each one back deep cross-court. The goal is **consistent depth**, not pace. First hit 10 in a row that clear the net and land within 5 feet of the baseline, then gradually increase the feeding tempo. Do 5 sets of 20, 3 times a week;
 * **Serve-and-recover**: After serving, immediately return to the middle of the baseline, set yourself facing the incoming ball, and then play the feeder's return. If you stand where you served from, a single cross-court reply can pull you out of position. Hit 30 serves, 3 times a week.
 
 **Intermediate (moving from the backcourt to the net)**:

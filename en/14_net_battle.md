@@ -35,7 +35,7 @@ Protect **the gap between you and your partner, the paddle-side hip, the area wi
 
 Key points:
 
-* Recognize balls that are going out and get out of the way. If a ball touches your body or clothing before it bounces, it is your fault even if it was going out (Rule 10.C.3).
+* Recognize balls that are going out and get out of the way. A fast, flat ball above your shoulder will usually go out. If a ball touches your body or clothing before it bounces, it is your fault even if it was going out (Rule 10.C.3).
 * Contact the ball in front of you and face the incoming ball.
 * Keep the motion steady. Tighten the grip at contact when you counterattack; loosen it when you reset.
 * Counterattack with power only when you have a good chance. Otherwise use the pace of the ball.

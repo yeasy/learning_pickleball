@@ -15,7 +15,7 @@ Use this table to estimate your level:
 | Gap between backhand and forehand | Large | Some | Roughly equal |
 | 60 minutes of moderate-intensity play | Difficult | Mostly manageable | Comfortable |
 
-The first row follows USA Pickleball's [skill assessment sheets](https://usapickleball.org/docs/levels/Skill-Assessment-for-4.0.pdf): 5 out of 10 at 2.5, 7 at 3.0, 8 at 3.5, and 9 at 4.0. The other rows are this book's rules of thumb and are meant only for choosing a training plan.
+The first row follows USA Pickleball's skill assessment sheets: 5 out of 10 at [2.5](https://usapickleball.org/docs/levels/Skill-Assessment-for-2.5.pdf), 7 at [3.0](https://usapickleball.org/docs/levels/Skill-Assessment-for-3.0.pdf), 8 at [3.5](https://usapickleball.org/docs/levels/Skill-Assessment-for-3.5.pdf), and 9 at [4.0](https://usapickleball.org/docs/levels/Skill-Assessment-for-4.0.pdf). The other rows are this book's rules of thumb and are meant only for choosing a training plan.
 
 ### Starting Baseline
 
@@ -253,7 +253,7 @@ Players at this stage can compete in tournaments. What they mostly lack is consi
 | Period | Length | Training Focus | Competition |
 |------|------|----------|----------|
 | Preparation | 12-16 weeks | Strength 2-3 times a week, better aerobic fitness, concentrated work on weak areas | 1-2 small tournaments to check progress |
-| Competition | 20-24 weeks | Strength 1-2 times a week for maintenance, more live play and tactical work | 2-4 main tournaments |
+| Competition | 28-36 weeks | Strength 1-2 times a week for maintenance, more live play and tactical work | 2-4 main tournaments |
 | Recovery | 4-8 weeks | Lower intensity and frequency, casual play and other sports, treating injuries, reviewing the season | No important tournaments |
 
 ### Sample Weekly Training Plan (Competition Period)

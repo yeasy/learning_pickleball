@@ -118,7 +118,7 @@ Stacking is a common positioning tactic in mixed and same-gender doubles. It let
 
 The rules fix only the positions of the server and receiver, which depend on the score (5.B.3). Their partners may stand anywhere on their own side, and after the serve and return everyone may move freely (5.B.4). So the two partners can line up on the same side before the serve or return, then move to their chosen halves once the ball is struck (for example, one player always on the left and the other always on the right). You need to stack only when the score puts the two of you on the wrong sides. Otherwise, line up normally.
 
-In this example A1 always plays the left side and A2 the right:
+In this example A1 always plays the left side and A2 the right. A1 is the team's starting server for the game; if A2 is, swap odd and even:
 
 ![Three Stacking Situations](../_images/stacking-en.svg)
 
@@ -139,7 +139,7 @@ In this example A1 always plays the left side and A2 the right:
 * **On serve**: The partner stands on the same side as the server, to the outside. After serving, the server moves to the other half and the partner takes over the half the server left;
 * **On return**: The partner stands near the NVZ line on the receiver's side, close to the sideline or outside it. After returning, the receiver runs diagonally to the net in the other half, and the partner steps into the half the receiver left;
 * **Timing**: Complete the switch before the opponents hit the ball, or they can attack the gap;
-* **Order of play**: Stacking does not change the order of serving and receiving. If someone other than the correct receiver returns the serve, it is a fault, but it must be called before the next score call starts (5.C.1.c). To stop play over a wrong server, receiver, or position, do so before the return of serve is hit. After that, stopping play is a fault against you (5.C.1, 5.C.1.d).
+* **Order of play**: Stacking does not change the order of serving and receiving. To claim a wrong server, receiver, or position, stop play before the return of serve is hit. If you are right, the rally is replayed; if you are wrong or late, it is a fault against you (5.C.1.a, 5.C.1.b, 5.C.1.d). If the error is noticed only after the rally, the result stands (5.C.2). If the server and receiver were both in the correct positions but the receiver's partner returned the serve, it is a fault, which must be called before the next score call starts (5.C.1.c).
 
 ## 18.6 Switching & Poaching
 

@@ -1,6 +1,6 @@
 # Chapter 12 Master Footwork
 
-> **Recommended Level**: 5.0+ · Decisive factor at high levels — primary focus at 5.0 level
+> **Recommended Level**: 2.0+ · A foundation at every level and a primary focus at 5.0
 
 Footwork gives you the time and space to hit from a comfortable, balanced position. Without it you end up hitting on the run, which leads to errors.
 
@@ -18,7 +18,7 @@ Common types are the lunge, shuffle, crossover, explosive leap, adjustment steps
 
 **Adjustment steps** (mini-steps or hops): Small, continuous steps used to fine-tune your distance from the ball, lower your center of gravity, and get ready to hit.
 
-**Split step**: A small hop just as the opponent is about to hit, with both feet landing together in the ready position. From there you can move in any direction. In both singles and doubles, complete a split step before every shot your opponent hits.
+**Split step**: A small hop that starts just before the opponent hits, with both feet landing together as the ball leaves the paddle. From there you can move in any direction. In both singles and doubles, do one for every shot your opponent hits.
 
 Singles involves longer distances, so it relies more on crossovers and lunges. Doubles is mostly short movement, so it relies more on shuffles and adjustment steps, with the center of gravity kept suitably low.
 
@@ -54,7 +54,7 @@ Do not hit while moving. If you cannot reach the net in time, stop in midcourt, 
 
 After every shot, recover quickly to a sound defensive position:
 
-* **Doubles at the net**: Near the NVZ line, level with your partner, each covering half the court.
+* **Doubles at the net**: Near the NVZ line, level with your partner, shifting together with the ball.
 * **Doubles in the backcourt**: Near the baseline, in the middle of your half, ready to cover the diagonal.
 * **Singles at the baseline**: Near the middle of the baseline. When the opponent hits from a corner, shade slightly away from the ball to cover the wider cross-court angle.
 * **Singles at the net**: Shade slightly toward the side the ball is on to cover the line.
@@ -95,7 +95,7 @@ You also need stronger legs and a stronger core.
 | Still upright after arriving | You did not lower your center of gravity before hitting | Bend the knees gradually as you approach and be low before contact |
 | Unstable while moving | Poor control of body height, or steps that are too long | Use shuffles for 1–2 steps; get lower gradually over longer distances |
 | Losing balance often | Weak core or untidy landings | Practice planks and single-leg balance; land with the feet shoulder-width apart |
-| Slow first step | You are still moving or standing upright when the opponent hits | Finish the split step before the opponent's contact, read the direction, and go |
+| Slow first step | You are still moving or standing upright when the opponent hits | Start the hop just before the opponent's contact, land, read the direction, and go |
 
 ## 12.7 Training Methods
 
@@ -115,7 +115,7 @@ Footwork training covers leg and core strength as well as agility. See [Chapter 
 
 **Intermediate-Advanced (Split Step Drills)**:
 
-* Split step reaction drill: A partner feeds balls. Split step before each feed, then move and hit. 3 sets of 20.
+* Split step reaction drill: A partner feeds balls. Split step as each ball is fed, then move and hit. 3 sets of 20.
 * Split step + direction drill: A partner points left, right, forward, or back at random. Split step, then move that way at once. 15 reps per set.
 
 **Advanced (Scenario-Based)**:

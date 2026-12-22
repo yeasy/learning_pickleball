@@ -1,6 +1,6 @@
 # Chapter 6 How to Dink
 
-> **Recommended Level**: 4.0+ · Net-rally control technique — primary focus at 4.0 level
+> **Recommended Level**: 2.5+ · Start early; at 4.0 the focus shifts to height, depth, and patience
 
 The **dink** is the most common shot in soft rallies at the net, and it is the foundation for the drop.
 

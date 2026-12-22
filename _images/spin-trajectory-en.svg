@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
 <title id="t">How spin changes flight and bounce (schematic)</title>
-<desc id="d">Side view: with the same launch, topspin lands shortest and kicks forward, backspin lands longest and slows after the bounce. Top view: brushing the back of the ball left to right curves it left, right to left curves it right.</desc>
+<desc id="d">Side view: with the same launch, topspin lands shortest and kicks forward, backspin lands slightly deeper and slows after the bounce. Top view: brushing the back of the ball left to right curves it left, right to left curves it right.</desc>
 <rect width="720" height="520" fill="#FFFFFF"/>
 <text x="20.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Side view: same launch speed and angle, different spin</text>
 <rect x="16.6" y="172.0" width="690.2" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
@@ -16,10 +16,10 @@
 <path d="M531.7 170.0L538.6 165.9L545.4 162.3L552.2 158.9L558.9 155.9L565.6 153.2L572.3 150.9L579.0 148.9L585.6 147.2L592.1 145.8L598.7 144.7L605.2 144.0L611.7 143.6L618.1 143.5L624.5 143.7L630.9 144.2L637.3 145.1L643.6 146.2L649.9 147.7L649.9 147.7" fill="none" stroke="#525252" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
 <path d="M649.9 147.7L640.9 141.7L639.3 149.6Z" fill="#525252"/>
 <circle cx="531.7" cy="170.0" r="4" fill="#525252" stroke="none" stroke-width="1" />
-<path d="M62.5 138.0L78.4 133.3L94.0 128.8L109.4 124.5L124.6 120.5L139.6 116.7L154.3 113.2L168.9 109.9L183.3 106.9L197.6 104.1L211.6 101.6L225.5 99.3L239.2 97.2L252.8 95.4L266.3 93.9L279.5 92.5L292.7 91.5L305.7 90.6L318.6 90.0L331.3 89.7L343.9 89.5L356.4 89.7L368.8 90.0L381.1 90.6L393.3 91.4L405.4 92.5L417.3 93.8L429.2 95.3L441.0 97.1L452.6 99.1L464.2 101.3L475.7 103.7L487.1 106.4L498.4 109.3L509.7 112.4L520.9 115.8L531.9 119.3L542.9 123.1L553.9 127.1L564.7 131.4L575.5 135.8L586.3 140.4L596.9 145.3L607.5 150.4L618.0 155.7L628.5 161.2L638.9 166.9L645.8 170.0" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M645.8 170.0L649.3 166.9L652.8 164.1L656.3 161.7L659.8 159.6L663.2 157.8L666.7 156.4L670.1 155.2L673.5 154.4L676.9 153.8L680.3 153.6L683.7 153.7L687.1 154.1L690.5 154.8L693.8 155.9L696.1 156.7" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
-<path d="M696.1 156.7L687.6 150.1L685.4 157.8Z" fill="#8A3FFC"/>
-<circle cx="645.8" cy="170.0" r="4" fill="#8A3FFC" stroke="none" stroke-width="1" />
+<path d="M62.5 138.0L78.4 133.3L94.0 128.9L109.5 124.9L124.8 121.2L139.9 117.7L154.8 114.7L169.5 111.9L184.0 109.4L198.4 107.2L212.7 105.3L226.7 103.8L240.7 102.5L254.4 101.5L268.1 100.8L281.6 100.4L294.9 100.3L308.1 100.5L321.2 101.0L334.2 101.7L347.0 102.7L359.8 104.0L372.4 105.6L384.9 107.4L397.2 109.5L409.5 111.9L421.7 114.6L433.7 117.5L445.6 120.6L457.5 124.1L469.2 127.8L480.9 131.7L492.4 135.9L503.8 140.3L515.2 145.0L526.4 150.0L537.6 155.2L548.7 160.6L559.6 166.3L566.9 170.0" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566.9 170.0L570.6 166.9L574.3 164.1L577.9 161.7L581.6 159.6L585.2 157.8L588.8 156.4L592.5 155.2L596.1 154.4L599.7 153.9L603.2 153.7L606.8 153.8L610.4 154.2L613.9 154.9L617.5 156.0L619.8 156.8" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<path d="M619.8 156.8L611.3 150.3L609.1 158.0Z" fill="#8A3FFC"/>
+<circle cx="566.9" cy="170.0" r="4" fill="#8A3FFC" stroke="none" stroke-width="1" />
 <circle cx="62.5" cy="138.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
 <text x="62.5" y="124.0" font-size="12" text-anchor="middle" fill="#525252">Contact</text>
 <text x="284.0" y="160.0" font-size="12" text-anchor="end" fill="#525252">Net</text>
@@ -35,12 +35,12 @@
 <text x="460.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#525252">No spin</text>
 <text x="432.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">Landing and bounce</text>
 <text x="432.0" y="262.0" font-size="12" text-anchor="start" fill="#525252">in between</text>
-<path d="M645.8 182V189L575 197V203" fill="none" stroke="#8A3FFC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566.9 182V189L575 197V203" fill="none" stroke="#8A3FFC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
 <circle cx="575.0" cy="218.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
 <path d="M585.8 214.1A11.5 11.5 0 0 0 565.6 211.4" fill="none" stroke="#8A3FFC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M563.3 214.7L570.3 210.3L564.9 206.6Z" fill="#8A3FFC"/>
 <text x="594.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#8A3FFC">Backspin</text>
-<text x="566.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">Flatter, lands longest;</text>
+<text x="566.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">Floats a bit, lands deeper;</text>
 <text x="566.0" y="262.0" font-size="12" text-anchor="start" fill="#525252">stays low, slows down</text>
 <text x="20.0" y="223.0" font-size="12" text-anchor="start" fill="#525252">Solid line: flight</text>
 <text x="20.0" y="241.0" font-size="12" text-anchor="start" fill="#525252">Dotted: after the bounce</text>

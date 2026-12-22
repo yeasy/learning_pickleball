@@ -60,7 +60,7 @@
 <circle cx="425.5" cy="241.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
 <text x="425.5" y="245.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
 <text x="443.0" y="246.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">其次：大角度斜线</text>
-<text x="443.0" y="266.0" font-size="13" text-anchor="start" fill="#525252">落到远离对手的一侧。</text>
+<text x="443.0" y="266.0" font-size="13" text-anchor="start" fill="#525252">落到 B2 外侧的近网空当。</text>
 <circle cx="425.5" cy="297.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
 <text x="425.5" y="301.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">4</text>
 <text x="443.0" y="302.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">A2 向中间补位</text>
