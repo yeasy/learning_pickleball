@@ -10,7 +10,7 @@ Learn the rules, practice your first shots, and develop singles and doubles tact
 
 ## Introduction
 
-**Pickleball** is an emerging sport combining features from tennis, badminton, and table tennis. It's easy to start, moderate in intensity, and highly entertaining. This book systematically introduces techniques from beginner to advanced levels to help you enjoy the sport safely.
+**Pickleball** combines features of tennis, badminton, and table tennis. It is easy to start and moderate in intensity. Drawing on North American teaching practice, this book covers the rules, basic technique, and singles and doubles strategy, and explains how to plan your training and lower the risk of injury.
 
 ## Where to start
 
@@ -23,18 +23,19 @@ To plan weekly practice, take the self-assessment in [Chapter 2 · Learning Path
 ## Learning roadmap
 
 ```mermaid
-graph LR
-    Start[Start Learning Pickleball] --> Ch1[Chapter 1: Fundamentals]
-
-    Ch1 --> Role1["Complete beginner<br/>Ch. 1-8"]
-    Ch1 --> Role2["Racket-sport background<br/>Ch. 1-3 → Ch. 9-15"]
-    Ch1 --> Role3["Competitive improvement<br/>Ch. 1 → Ch. 9-18 → Ch. 21"]
-    Ch1 --> Role4["Coach / advanced instructor<br/>Ch. 1-4 → Ch. 21 and Appendix VI"]
-
-    Role1 --> End1["Core beginner skills"]
-    Role2 --> End2["Advanced tactics"]
-    Role3 --> End3["Competition training"]
-    Role4 --> End4["Teaching & advanced coaching"]
+%%{init: {"theme": "base", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryBorderColor": "#A8A8A8", "primaryTextColor": "#161616", "lineColor": "#8D8D8D", "edgeLabelBackground": "#FFFFFF", "clusterBkg": "#F7F8FA", "clusterBorder": "#DDE1E6", "titleColor": "#525252"}, "flowchart": {"curve": "basis", "nodeSpacing": 36, "rankSpacing": 30, "padding": 12, "wrappingWidth": 200}}}%%
+flowchart LR
+    accTitle: Reading paths for four kinds of readers
+    accDescr: Every reader starts with Chapter 1. Complete beginners read Chapters 2 to 8 for core skills. Readers with a racket-sport background read Chapters 2 and 3, then 9 to 15, for advanced tactics. Readers who want to compete read Chapters 9 to 18, then 21, for competition training. Coaches and advanced instructors read Chapters 2 to 4, then Chapter 21 and Appendix VI, for teaching and advanced coaching.
+    Start(["Ch. 1<br/>About pickleball"])
+    Start -->|Complete<br/>beginner| R1("Ch. 2–8<br/>Warm-up, grip, serve,<br/>dink, drop, drive")
+    Start -->|Racket-sport<br/>background| R2("Ch. 2–3 → Ch. 9–15<br/>Volley, footwork, spin,<br/>play at the net")
+    Start -->|Competitive<br/>improvement| R3("Ch. 9–18 → Ch. 21<br/>Advanced shots, strategy,<br/>biomechanics")
+    Start -->|Coach or<br/>advanced<br/>instructor| R4("Ch. 2–4 → Ch. 21,<br/>App. VI<br/>Training plans, fitness,<br/>equipment")
+    R1 --> G1(["Core beginner<br/>skills"])
+    R2 --> G2(["Advanced<br/>tactics"])
+    R3 --> G3(["Competition<br/>training"])
+    R4 --> G4(["Teaching &<br/>advanced coaching"])
 ```
 
 <details>

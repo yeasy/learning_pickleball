@@ -2,130 +2,146 @@
 
 > **Recommended Level**: 4.0+ · Net-rally control technique — primary focus at 4.0 level
 
-The **Dink** is the most common engagement shot in pickleball and serves as the foundation for the drop shot. Mastering the dink is essential for high-level play.
+The **dink** is the most common shot in soft rallies at the net, and it is the foundation for the drop.
 
 ## 6.1 What is a Dink?
 
-A dink is a soft shot hit into the opponent's Non-Volley Zone (NVZ). The ball should travel in a low, flat trajectory over the net (ideally clearing it by just a ball's height) and land in the front half of the opponent's NVZ or near the kitchen line.
+A dink is a soft shot hit from near the net into the opponent's non-volley zone (NVZ), also called the kitchen. The ball travels on a fairly flat path and falls below the top of the net soon after crossing, so the opponent has to hit up. It usually lands in the half of the NVZ closest to the net, though it can also be pushed toward the kitchen line.
 
-![Three Types of Dink Targets](../_images/dink-target.png)
+![Three Types of Dink Targets](../_images/dink-target-en.svg)
 
-Dinking is crucial in doubles. Based on placement, it falls into three categories:
+In doubles, dinks fall into three categories by target:
 
-*   **Straight Dink**: Hitting the ball straight ahead down the line, landing in the opponent's half along the same sideline (e.g., from your left court, the ball lands on the opponent's half nearest that same sideline). While easier to execute, straight dinks often have a higher or deeper trajectory, making them easier for the opponent to attack.
-*   **Cross-court (Diagonal) Dink**: Hitting the ball diagonally to the far court, landing along the other sideline (e.g., from your left court, the ball cuts across to the opponent's half nearest the opposite sideline). This is the preferred shot because:
-    *   The court is longer diagonally, offering a larger margin for error.
-    *   The net is lower in the middle (34 inches vs. 36 inches at the sidelines).
-    *   It enters the opponent's court at an angle, making it harder to attack.
-    *   *Note*: If the bounce goes wide of the sideline, be alert for an Around-The-Post (ATP) counter-attack.
-*   **Middle Dink**: Placing the ball between the two opponents. This can cause confusion about who should take the shot, potentially forcing a weak return.
+*   **Straight dink**: Hit down the line so the ball lands near the same sideline. From your left court, that is the opponents' right court. The path is short and the landing margin small, so a ball that is slightly high or long invites an attack.
+*   **Cross-court dink**: Hit diagonally so the ball lands near the other sideline. From your left court, that is the opponents' left court. The path is longer and crosses the lower middle of the net, so there is more margin for error and the ball is harder to intercept. If it bounces well wide of the sideline, however, the opponent may go Around the Post (ATP, see [Chapter 15](15_atp.md)).
+*   **Middle dink**: Hit between the two opponents. Either one can take it, which often causes hesitation.
 
-**Strategy Tip**: Generally, favor the cross-court dink. The longer path gives you more net clearance and landing margin, while a straight dink demands tighter height, placement, and paddle-face control. When scrambling or off-balance, aim for the middle to buy time and safely clear the low part of the net.
+The cross-court dink is usually the first choice. When you are off balance or short of time, go to the middle: the net is 34 inches high at the center, 2 inches lower than at the sidelines, so the shot is safer and buys time to recover.
 
 ## 6.2 When to Use the Dink
 
-Use a dink when:
-*   The opponent is at the net and you want to neutralize their attack.
-*   The opponent hits a long ball that isn't high enough to drive.
-*   You need to reset the point from a defensive position.
+When the opponent's ball at the net is short and low and offers nothing to volley, let it bounce and dink it. When the ball is deeper but still not attackable, you can dink it out of the air. In that case both feet must be outside the NVZ (see [Chapter 9](09_volley.md) for the rule).
 
-The primary goal of dinking is patience: keep the ball low to prevent the opponent from attacking (volleying/smashing) while waiting for them to make a mistake or pop the ball up.
+The first purpose of a dink is to deny the opponents an attack when you have none yourself. The second is to move them around while you wait for your own chance. When their ball sits up or runs long, attack it with a volley.
 
 ## 6.3 Mastering the Dink
 
-A good dink is unattackable—it stays low and lands shallow. If it's too high or deep, the opponent can slam it.
+A good dink is neither high nor long, so the opponent cannot volley it down at you.
 
-**Technique**:
-1.  **Stance**: Stand close to the NVZ line with knees bent (athletic stance).
-2.  **Motion**: Use a simple lifting motion from the shoulder (pendulum swing). Keep the wrist firm and the paddle face stable, pointing slightly up.
-3.  **Contact**: Push the ball gently; avoid a large backswing. Meet the ball in front of your body.
-4.  **Follow-through**: Guide the paddle forward slightly toward the target. Recover quickly to the "paddle up" ready position.
+Stand close to the NVZ line and lower your center of gravity. Push the ball with a soft, smooth motion: keep the wrist firm and the paddle face pointing just above the net, and do not add a sudden burst of force.
 
 ![Dink Ball Should Pass Net in a Low Trajectory](../_images/dink-low.jpg)
 
-**Advanced Dinking (Spins)**:
-Once consistent, add spin to pressure the opponent:
-*   **Topspin**: The ball drops sharply after crossing the net and kicks forward upon landing, forcing a difficult half-volley or retreating shot. Best used on cross-court dinks.
-*   **Backspin (Slice)**: The ball floats further and skids low upon landing, limiting the opponent's reaction time.
-*   **Sidespin**: Creates unpredictable bounces, complicating the return.
+The push dink is the simplest and most reliable version. It needs no backswing. Swing from the shoulder, send the ball straight toward the target, and let the paddle continue a short way along the same line. Push the ball rather than trying to spin it. Then return to the ready position with the paddle in front of your chest.
 
-![Trajectories Using Various Spins](../_images/spin-trajectory.png)
+Once the push dink is consistent, add spin to make the reply harder:
 
-**Placement Strategy**:
-*   **Defensive**: Aim for the center of the NVZ to stay safe.
-*   **Offensive**: Push the ball into the corners or at the opponent's feet to force movement. A "dead dink" deep in the kitchen can also freeze the opponent, forcing a decision between volleying or letting it bounce.
+*   **Topspin**: Brush slightly up on the ball. It dips quickly and kicks forward after the bounce, which tends to force a high reply. The arc is higher, so use it mostly cross-court.
+*   **Backspin (slice)**: Brush forward and down from the lower-middle of the ball. It lands deeper, stays low, and gives the opponent little pace to work with, so the reply often goes into the net. Use it to move opponents and change the rhythm.
+*   **Sidespin**: Brush across the ball. It curves to one side and makes the reply harder to direct.
+
+![Trajectories Using Various Spins](../_images/spin-trajectory-en.svg)
+
+After that, practice hitting different spins with the same motion.
+
+When you are defending, aim for the half of the NVZ closest to the net. When you want to move the opponents, aim away from them, such as the corner where the kitchen line meets the sideline or the gap between partners, or aim at their feet. A dink that lands near the kitchen line can also leave the opponent unsure whether to volley it or let it bounce.
 
 ### Two-Handed Backhand Dink
 
-The two-handed backhand dink has become increasingly popular in professional play. Compared to the single-handed backhand, it offers more stability and the ability to generate aggressive topspin.
+The two-handed backhand dink has become increasingly common in professional play. Compared with a one-handed backhand, it makes it easier to hit a steady, attacking dink with topspin.
 
 **Technique**:
-*   **Grip**: The non-paddle hand grips above the paddle hand, with both hands working in coordination;
-*   **Motion**: Use coordinated rotation of both arms to brush up on the ball and generate topspin;
-*   **Power Control**: Two-handed power is more stable, allowing for faster and spinnier dinks;
-*   **When to Use**: Use when receiving high balls on the backhand side and you want to apply pressure offensively.
 
-The downside of the two-handed backhand dink is a reduced reach. When the ball is far from your body, a single-handed backhand is more flexible. Players should choose based on the situation.
+*   **Grip**: The non-paddle hand holds the handle above the paddle hand, and the two hands work together.
+*   **Motion**: Turn both arms together and brush up on the ball for topspin.
+*   **When to use**: When you are balanced and the ball sits up on your backhand side, use topspin to pressure the opponent into a high reply.
+
+The drawback is a shorter reach. When the ball is far from your body, one hand is more flexible.
 
 ### Offensive Dinking
 
-Traditional thinking views the dink as a defensive shot, but in modern pickleball, dinking has evolved into an offensive weapon.
+The dink was traditionally seen as a defensive shot. In the modern game it is also a way to attack.
 
-**Characteristics of Offensive Dinks**:
-*   **Topspin**: The spin causes the ball to drop quickly after crossing the net and kick forward on bounce, forcing the opponent to pop it up;
-*   **Speed**: Slightly faster than defensive dinks, compressing the opponent's reaction time;
-*   **Placement**: Target the opponent's feet, backhand side, or the gap between two players.
+**Characteristics of offensive dinks**:
 
-**When to Use Offensive Dinks**:
-*   When the opponent is in a stable position and a direct volley attack would likely be defended;
-*   When you want to pressure the opponent into making unforced errors;
-*   As a setup for a volley attack, creating an opportunity for the opponent to pop the ball up.
+*   **Topspin**: The ball drops quickly after crossing the net and kicks forward on the bounce, forcing the opponent to pop it up.
+*   **Speed**: Slightly faster than a defensive dink, which cuts the opponent's reaction time.
+*   **Placement**: Aimed at the feet, the backhand side, or the gap between partners.
 
-Compared to direct volley attacks, offensive dinking carries lower risk but requires better spin control. It's recommended to master basic dinking before practicing offensive dinks.
+**When to use offensive dinks**:
 
-## 6.4 Speeding Up （The Attack）
+*   When the opponents are well set and a direct speed-up would probably be defended.
+*   When you want to keep up the pressure and draw an error.
+*   When you want to set up a volley attack by drawing a high ball.
 
-When dinking, watch for a ball that floats too high. This is your cue to "speed up" or attack.
+An offensive dink carries less risk than a direct speed-up but demands better spin control. Learn the basic dink first.
+
+## 6.4 Speeding Up (The Attack)
+
+When a dink from the opponent sits up or runs long, you can suddenly speed up the ball. This section covers timing, targets, and responses. For extended firefights and backhand attacks, see [Chapter 14](14_net_battle.md).
 
 ### When to Attack
 
-1.  **The "Pop-Up"**: If the ball clears the net with too much height, attack it downward towards the opponent's feet or open court. Use your own contact height as the check: above the waist the chance is clear, below the knee do not speed up.
-2.  **Off-Balance Opponent**: If the opponent is reaching or stumbling, speed up the ball to their feet, backhand hip, or open space.
-3.  **Surprise**: Occasionally flick a speed-up shot toward a low backhand-hip lane to jam them, but avoid the head, neck, shoulder, or any airborne player.
+A badly timed attack is easy to counter. Good moments to speed up include:
+
+*   **A high or long ball**: If you make contact above the waist, the chance is clear and you can hit down. If contact is below the knee, do not speed up.
+*   **An opponent off balance**: They may not get to the ball, or may be pulled further out of position and leave a better opening.
+*   **A reply you can counter**: Draw a volley from the opponent, then counterattack.
 
 ### Target Selection
 
-*   **Green Zone (Target)**: Aim for the feet, the backhand hip, or low open spaces.
-*   **Red Zone (Avoid)**: Avoid hitting to the opponent's forehand strike zone or high near their head/shoulders, as they can easily counter-attack.
-*   **Yellow Zone**: The body/chest area can be a target but be ready for a block.
+How hard a ball is to defend depends on where it arrives at the opponent's body, as shown below.
 
-![Select the Targets to Attack](../_images/attack-target.png)
+*   **Red zone**: Shoulder height and above. The ball is high, easy to counter, and more likely to hurt someone. Avoid it.
+*   **Green zone**: The feet and the paddle-side hip. Most players defend with the backhand, and [a ball at the paddle-side hip leaves the arm no room](https://www.selkirk.com/blogs/pickleball-education/master-the-pickleball-speed-up-how-to-execute-a-speed-up-and-where-to-aim-your-shot).
+*   **Yellow zone**: The middle of the trunk down to the thighs. The opponent can block with the backhand, so be ready for the ball to come back.
+
+![Select the Targets to Attack](../_images/attack-target-en.svg)
+
+You can also aim between the two opponents, or [wide of the backhand, where the opponent has to reach](https://usapickleball.org/pickleball-skills/level-three/successful-speedups-using-a-target/). Stay away from the forehand, where most players generate power easily. In recreational play and practice, never aim at the head, neck, or shoulder, or at a player who is in the air.
+
+Above all, the ball should be traveling down after it crosses the net. Get ready for the next shot at once so you can keep the pressure on.
 
 ### Defending the Attack
 
-When the opponent speeds up:
-*   **Counter-Attack**: If the ball is high/slow enough, slap it back.
-*   **Reset**: If the shot is good (fast/low), soft-block it back into the kitchen (drop volley) to neutralize the rally back to a dinking game.
+When an opponent suddenly speeds up during a dink rally, you have two main options:
+
+*   **Counterattack**: If the ball is slow or high, or still rising after it crosses the net, push it back with a compact punch.
+*   **Reset**: If the ball is fast and dropping, loosen your grip, absorb the pace, and block it into the opponents' NVZ to break their rhythm (see Section 9.5).
 
 ## 6.5 Common Errors and Corrections
 
 | Error | What happens | Correction |
 |---|---|---|
-| Unstable wrist | Direction and net clearance vary | Keep the wrist quiet and use a compact shoulder-and-arm push |
-| Oversized backswing | Reaction is late and the ball floats | Start the paddle in front and shorten the motion |
-| Standing too far back | Contact is late and defensive | Move toward the NVZ line under control and contact in front |
-| Looking away early | Contact quality drops | Track the ball through contact |
-| Unstable base | Direction and pace fluctuate | Use a balanced stance and move the feet before reaching |
+| Unstable wrist | Direction and net clearance vary | Set the wrist before contact and push with the shoulder and arm; do not turn the paddle face |
+| Oversized backswing | Reaction is late and the ball floats | Start with the paddle in front and push forward gently |
+| Standing too far back | The ball drops to your feet and you can only lift it | Move up to the NVZ line under control and contact the ball in front |
+| Looking away early | Contact is off-center and spin is inconsistent | Track the ball until it meets the paddle |
+| Unstable base | The body sways; direction and pace fluctuate | Set the feet shoulder-width apart, bend the knees slightly, and get into position before you hit |
 
 ## 6.6 Training Methods
 
-1.  **Wall Dinks**: Stand 7 feet from a wall. Volley or bounce-hit continuously to a target mark 34 inches high. Aim for 100 consecutive hits.
-2.  **Multi-Ball Drills**: Have a partner feed balls to your feet; practice lifting them gently into the NVZ target zones.
-3.  **Shadow Dinking**: Move laterally along the NVZ line with a partner, maintaining a cross-court dink rally.
-4.  **"Dink or Drive" Game**: Rally only in the kitchen. If a player pops it up, the other can attack. If the attack is defended, reset to dinking.
+Dinking depends on touch, so practice controlling the ball at different tempos.
 
-**Key Reminders**:
-*   Be patient. Don't force an attack on a good dink.
-*   Move your feet. Get behind the ball; don't just reach with your arm.
-*   Breathe. Exhale on contact to stay relaxed.
-*   **Soft hands, strong legs.** Power comes from stability, finesse comes from a loose grip.
+**Beginner**:
+
+*   **Wall dinks**: Stand about 7 feet from a wall and hit continuously to a target 34 inches high, the height of the net at the center. Aim for 100 consecutive hits.
+*   **Paddle bounces**: Bounce the ball on the paddle, controlling height and spin and alternating faces. Start with sets of 30, add 10 each week until you reach 100, and do at least 3 sets a day.
+
+**Intermediate**:
+
+*   **Multi-ball drill**: A partner feeds balls into your NVZ and you dink them low into a target area. Start straight ahead (5 sets of 50 a week), then move to cross-court (5 sets of 60 a week).
+*   **Moving dinks**: Two players face the net and move sideways in step while dinking, gradually covering more distance.
+
+**Advanced**:
+
+*   **Dink and attack**: Look for a chance to speed up during a dink rally, or reset the partner's attack into the kitchen. Play it like a match, twice a week for 30 minutes.
+*   **Mixed spins**: Alternate topspin, backspin, and sidespin dinks, twice a week, 50 balls each time.
+
+**Key reminders**:
+
+*   Be patient when there is nothing to attack, and watch the opponents' position and intentions.
+*   Move into the path of the ball first, then stop and hit.
+*   Contact the ball in front of your body and breathe out as you hit.
+*   Keep the wrist and elbow firm, and let the body and shoulder move the arm.
+*   **Soft hands, strong legs.** Stability comes from the legs; touch comes from a relaxed grip.

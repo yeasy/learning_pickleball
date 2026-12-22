@@ -1,48 +1,42 @@
 # Chapter 19 Key Tips
 
-To play pickleball well, you first need to learn various skills comprehensively through a scientific training and master basic skills solidly. If you want to achieve excellent results in the tournament, you need to master more professional skills and apply them flexibly in the competition. These skills have higher requirements on players' physical strength, consciousness judgment, reaction speed and hand sensitivity.
+This chapter gathers the main points of the earlier chapters for practice and pre-match review.
 
 ## 19.1 Practices
 
-* Learn how to play hard first, then how to play softly, then play hard again. At last, master to play flexibly.
-* Being able to control power is more important than power itself. Controlling means that with the same gesture, you can generate different power, speed, placement and spin.
-* Ball follows the mind. You will see the trajectory before hitting the ball. The action of hitting the ball is just to implement it.
-* Adjust the breathing rhythm. Get to the ready position when you inhale, and hit the ball when you exhale, which will be more stable.
-* Drop is the far-net Dink; Dink is the near-net Drop. The first goal of both is not gifting an opportunity to the opponents.
-* The most effective way of Dink and Drop is to push, rather than to drive or to spin.
-* Lob must pass the opponent's top, and prepare to go to the net immediately.
-* The ball flying over waist in the midfield will go out in most cases.
-* For the battle in front of the net, use the forehand more for attack, and use the backhand more for defense.
-* Attack more in a straight direction, and defense more in a cross direction. Return in a cross direction for a straight attack, and vice versa.
-* During training, you should be focused and learn how to be quick; during tournament, you should be relaxed and remember to be slow as needed.
-* It is usually more effective to control the placement and the trajectory, rather than hit more powerful and more quickly. Still as a sick tiger, swift as a fleeing hare.
-* Play less games before the correct action becomes your subconscious reaction.
+* Learn to generate power first, then to take it off, until you can vary power, speed, placement, and spin with a similar motion. (See [Chapter 3](03_hold_paddle.md))
+* Placement and trajectory usually matter more than power and speed. (See [Chapter 6](06_dink.md))
+* Before you hit, know where the ball should go and where you will move next.
+* Breathe in as you prepare, and breathe out as you hit. (See [Chapter 6](06_dink.md))
+* A dink and a drop share the same first goal: give opponents nothing to attack. Learn the push first, then add spin. (See [Chapters 6](06_dink.md) and [7](07_drop.md))
+* At the net, dink crosscourt or to the middle first. A dink down the line has less margin. (See [Chapter 6](06_dink.md))
+* A lob must pass higher than opponents can reach, even with a jump. After a good lob, get ready to move to the net. (See [Chapter 11](11_lob.md))
+* At the net, attack mostly with the forehand and defend mostly with the backhand. (See [Chapter 14](14_net_battle.md))
+* When you are at the net, a fast, flat ball above your shoulder will usually go out. Get out of its way. (See [Chapter 14](14_net_battle.md))
+* Raise the speed and pressure gradually in training; in matches, stay relaxed and do not rush to hit hard.
+* While your strokes are still inconsistent, spend most of your time practicing. Use matches to test your progress, not to chase wins. (See [Chapter 2](02_learning_pathways.md))
 
 ## 19.2 Tactics
 
-* If the opponent's footwork is poor, let him run more; if the opponent's reaction is fast, disrupt the pace; if the opponent's near-net skill is good, try more lobs, otherwise, play more dinks.
-* Return ball to an opponent in the backcourt, otherwise, to the weaker player.
-* Run to the net as soon as possible and keep the opponents in the backcourt.
-* If you don't know where to go, return the ball to the gap between the opponents.
-* The offense should be aggressive, more hard shots and deep shots should be played; the defense should be gentle, and more soft shots and short shots should be played.
-* The best footwork is to move least. The less to move, the more stable to hit.
+* If opponents move slowly, make them run. If they play fast, slow things down with dinks and resets. If they are strong at the net, keep the ball deep; if they are weak there, dink more. (See [Chapters 17](17_single_strategy.md) and [18](18_double_strategy.md))
+* In doubles, if an opponent is in the backcourt, hit to that player often to keep them from moving up. If both are at the net, hit often to the middle or to the weaker player. (See [Chapter 18](18_double_strategy.md))
+* In doubles, get to the net early. In singles, wait until your shot is good enough. (See [Chapters 17](17_single_strategy.md) and [18](18_double_strategy.md))
+* If the ball is high and you are balanced, attack downward. If the ball is low or you are off balance, dink or reset. (See [Chapters 6](06_dink.md) and [14](14_net_battle.md))
 
 ## 19.3 Strategies
 
-* Take advantage of one's own strengths and attack others' weaknesses; first stand undefeated, and then defeat opponents.
-* Footwork is more important than hand technique. Run into position before hitting.
-* Don't get into a groove. Adjust at any time according to the opponent.
-* Hit to low from high, hit to back court from near net, hit at early stage against at late stage.
-* Those who can win the near-net battle will win the game, those who can control the rhythm will control the game.
-* Begin with the end in mind, exhaust the opponents at your ease, and defeat the complication with simplification.
+* Use your strengths against your opponents' weaknesses. Cut your errors first, then look for winning chances. (See [Chapters 17](17_single_strategy.md) and [18](18_double_strategy.md))
+* Move into position and stop before you hit. If you anticipate, start, and recover early, you will run less and scramble less. (See [Chapter 12](12_footwork.md))
+* Adjust your game to the opponents and the situation. (See [Chapters 17](17_single_strategy.md) and [18](18_double_strategy.md))
+* Hit the ball early, high, and close to the net when you can, to cut your opponents' reaction time. (See [Chapter 9](09_volley.md))
 
 ## 19.4 Mental Game
 
-* Focus on the present, don't dwell on past mistakes, don't imagine victory prematurely.
-* Play one point at a time, each point is a fresh start.
-* Take deep breaths before critical points to stay calm.
-* Moderate nervousness is normal and can improve focus.
-* Transform "I can't lose" into "I'll give my best effort."
-* When behind, analyze the cause—is the opponent playing well or are you making errors?
-* When ahead, keep executing, don't become conservative just because you're leading.
-* Use positive self-talk during matches, replace negative thoughts with encouragement.
+See [Chapter 20](20_faq.md) for details.
+
+* Focus on the current point. Do not dwell on mistakes or think ahead to the result.
+* Some nerves help you concentrate. Before a key point, take a deep breath and follow your usual serve or return routine.
+* Replace "I can't lose" with "play this point well."
+* When you are behind, find the reason first: are your opponents playing well, or are you making errors?
+* When you are ahead, stick with what is working, and do not suddenly turn cautious.
+* Use short, positive cues such as "watch the ball" or "hit deep."

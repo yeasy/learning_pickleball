@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">双打网前相持的吊球线路</title>
+<desc id="d">四人都在非截击区线后。A1 与 B1 沿斜线对吊；中路两人之间是另一个落点。</desc>
+<rect width="720" height="612" fill="#FFFFFF"/>
+<rect x="92.0" y="42.0" width="240.0" height="528.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="92.0" y="222.0" width="240.0" height="168.0" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<rect x="96.8" y="230.4" width="57.6" height="63.6" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="188.0" y="230.4" width="48.0" height="58.8" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="269.6" y="318.0" width="57.6" height="63.6" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="93.0" y="43.0" width="238.0" height="526.0" rx="0" fill="none" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="223.0" x2="332.0" y2="223.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="222.0" x2="212.0" y2="42.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="389.0" x2="332.0" y2="389.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="390.0" x2="212.0" y2="570.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="80.0" y1="306.0" x2="344.0" y2="306.0" stroke="#161616" stroke-width="3.0" />
+<rect x="74.6" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="342.2" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<text x="70.0" y="268.0" font-size="12" text-anchor="end" fill="#525252">非截击区</text>
+<text x="70.0" y="352.0" font-size="12" text-anchor="end" fill="#525252">非截击区</text>
+<text x="70.0" y="310.0" font-size="12" text-anchor="end" fill="#525252">球网</text>
+<line x1="130.4" y1="265.2" x2="293.6" y2="346.8" stroke="#0F62FE" stroke-width="2.2" />
+<path d="M300.8 350.4L293.6 342.4L290.1 349.5Z" fill="#0F62FE"/>
+<path d="M123.2 261.6L130.4 269.6L133.9 262.5Z" fill="#0F62FE"/>
+<circle cx="272.0" cy="408.0" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="272.0" y="412.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="152.0" cy="408.0" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="152.0" y="412.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<circle cx="152.0" cy="204.0" r="13" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.8" />
+<text x="152.0" y="208.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B1</text>
+<circle cx="272.0" cy="204.0" r="13" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.8" />
+<text x="272.0" y="208.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B2</text>
+<circle cx="111.2" cy="244.8" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="111.2" y="249.2" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<circle cx="312.8" cy="367.2" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="312.8" y="371.6" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<circle cx="212.0" cy="250.8" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="212.0" y="255.2" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<circle cx="393.5" cy="145.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="149.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<text x="411.0" y="150.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">斜线：A1 与 B1 来回对吊</text>
+<text x="411.0" y="170.0" font-size="13" text-anchor="start" fill="#525252">路线长、过网点低，不易失误。</text>
+<text x="411.0" y="189.0" font-size="13" text-anchor="start" fill="#525252">落点太靠边线时，提防对方</text>
+<text x="411.0" y="208.0" font-size="13" text-anchor="start" fill="#525252">绕网柱回球（ATP）。</text>
+<circle cx="393.5" cy="239.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="243.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<text x="411.0" y="244.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">中路：两人之间</text>
+<text x="411.0" y="264.0" font-size="13" text-anchor="start" fill="#525252">两人都能接，容易犹豫。</text>
+<text x="411.0" y="306.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">过网偏高时</text>
+<text x="411.0" y="326.0" font-size="13" text-anchor="start" fill="#525252">对方可能截击进攻；</text>
+<text x="411.0" y="345.0" font-size="13" text-anchor="start" fill="#525252">球又靠近边线时，提防 Erne。</text>
+<circle cx="396.0" cy="540.0" r="7" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6" />
+<text x="416.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">己方</text>
+<circle cx="514.0" cy="540.0" r="7" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.6" />
+<text x="534.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">对方</text>
+<path d="M396.0 563.0L401.0 563.0" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M409.0 563.0L399.0 559.0L399.0 567.0Z" fill="#0F62FE"/>
+<path d="M397.0 563.0L392.0 563.0" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M384.0 563.0L394.0 567.0L394.0 559.0Z" fill="#0F62FE"/>
+<text x="416.0" y="567.3" font-size="12" text-anchor="start" fill="#525252">来回球路</text>
+<rect x="503.0" y="556.0" width="23.0" height="14.0" rx="3" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<text x="534.0" y="567.3" font-size="12" text-anchor="start" fill="#525252">目标区</text>
+</svg>

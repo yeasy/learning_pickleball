@@ -2,74 +2,76 @@
 
 > **Recommended Level**: 3.5+ · A tactical weapon for changing rhythm and breaking pressure
 
-The Lob technique is close to the badminton technique of pushing the ball high and let it land to the backcourt.
+The lob is similar to the lift to the backcourt in badminton. It is often overlooked, but used well it changes the pace and opens up a rally.
 
-This technique is easily overlooked, but it is very useful in actual combat, which can change the pace and create new competition situation.
+## 11.1 What is a Lob?
 
-## 11.1 What is Lob
+A lob sends the ball in a high arc into the opponents' backcourt and forces them to retreat. A dink or drop, by contrast, is low and short and keeps them at the net. Used at the right time, it moves the opponents and creates chances to attack.
 
-Lobing the ball mainly refers to the technique of lifting the ball into the opponent's backcourt. Proper use of the Lob technique can mobilize the opponent's movement, change the rhythm of the game, and create opportunities for attack.
+![Lob Trajectories](../_images/lob-trajectory-en.svg)
 
-![Lob Trajectories](../_images/lob-trajectory.png)
+By the position you hit from, there are three types:
 
-Based on the position of lob, there are majorly three types:
+* **Backcourt lob**: Hit from your backcourt to theirs, mostly to buy time or change the pace. A little topspin helps keep the ball in.
+* **Midcourt lob**: Hit from midcourt and more aggressive. For example, it can disrupt opponents who are rushing to the net.
+* **Near-net lob**: Hit during a dink rally when the opponents are close to the NVZ line with their weight forward. A sudden lob drives them back and can set up your next attack.
 
-* **Backcourt Lob**: Lobing the ball from the backcourt to the opponent's backcourt, in order to change the game pace. In order to avoid hitting the ball out, you can use top spin appropriately;
-* **Mid-court Lob**: Lob the ball to the opponent's backcourt from the mid-court position, which is more offensive. For example, if the opponents are running to the net, a lob can prevents them and disorder the pace;
-* **Near-net Lob**: when the opponent's return is high or far in front of the net, the lob can force the opponents to go to the back court, which can create a good attack opportunity for next shot.
+## 11.2 When to Use the Lob
 
-## 11.2 When to Use Lob
+Lob when the opponents' position or attention is at the front of the court and they do not jump or move back well.
 
-When the opponent's position or attention is in the frontcourt, and the jump or retreat footwork is not good, you can use the Lob to force the opponent to stay at the backcourt.
+When you are under pressure, a lob buys time. During dink or drive rallies, it can also create a chance to attack.
 
-Lobing the ball can save you from passive to proactive. At the same time, it can be used when you want to create opportunities from a dink or drive rally.
-
-After lobing the ball, move to the net in time and prepare to attack when the opponent returns the ball too high.
+Once you see the ball clear the opponents' heads, move to the net and be ready to attack a high reply. If the lob is short, move back and defend first.
 
 ## 11.3 Tactical Lobbing
 
-In recent years, tactical lobbing has gained more attention in professional play. The lob is not just a passive defensive tool, but a tactical weapon for actively changing the game's rhythm and creating offensive opportunities.
+The lob is a defensive shot, but it can also change the rhythm of a match and create chances to attack.
 
 ### Offensive Lobs
 
-The goal of an offensive lob is not simply to hit the ball to the backcourt, but to force the opponent into a disadvantaged position through precise placement and timing.
+An offensive lob uses placement and timing to put the opponent in trouble.
 
 **Characteristics**:
-*   **Precise Placement**: Target the opponent's baseline corners, especially the backhand corner;
-*   **Timing**: Lob suddenly when the opponent's weight is forward and they're preparing to volley;
-*   **Topspin**: Adding topspin causes the ball to continue running backward after landing, increasing difficulty for the opponent.
+
+*   **Precise placement**: Aim for the corners near the baseline, especially the backhand corner.
+*   **Timing**: Lob suddenly when the opponent's weight is forward and they are preparing to volley.
+*   **Topspin**: A little topspin makes the ball run on toward the back of the court after it bounces, so it is harder to handle.
 
 ### Rhythm-Changing Lobs
 
-During dinking rallies at the net, both sides may be looking for attack opportunities. An unexpected lob can break the deadlock:
+During a dink rally, both sides are looking for a chance to attack. A surprise lob can break the deadlock:
 
-*   **Disrupt Attack Preparation**: When the opponent is about to speed up, a lob removes their attack opportunity;
-*   **Buy Recovery Time**: When you're on the defensive or physically fatigued, a lob gives you time to recover;
-*   **Change the Battle Location**: Shift from a net battle to a backcourt exchange, favoring players with better conditioning and backcourt skills.
+*   **Disrupt an attack**: Lob when the opponent is about to speed up, and the chance is gone.
+*   **Buy recovery time**: Lob when you are on the defensive or tired.
+*   **Change the battleground**: Move the rally from the net to the backcourt, which favors players with better fitness and stronger backcourt skills.
 
 ### Tactical Lobbing Considerations
 
-*   **Don't Overuse**: Lobbing too often becomes predictable and can turn into easy put-aways for opponents;
-*   **Disguise**: The lob motion should closely resemble your dink motion to prevent early detection;
-*   **Follow to the Net**: After lobbing, quickly move forward to the net, preparing to intercept the opponent's return.
+*   **Do not overuse it**: Frequent lobs become predictable and turn into easy points for the opponents.
+*   **Disguise it**: Make the motion look as much like your dink as possible.
+*   **Move according to quality**: If the ball clears the opponents' heads, go to the net and look to cut off the reply. If it is short, move back.
 
-## 11.4 Master the Lob
+## 11.4 Mastering the Lob
 
-The core point of lobing the ball is to keep the ball’s trajectory higher than the opponent's top after jump to avoid the opponent volleying in the air. Therefore, the parabolic high point of the Lob ball should be close to the opponent's middle court, so that the ball falls vertically near the baseline and does not go out.
+A lob must pass higher than the opponents can reach, even when they jump. It should still be above the reach of the players at the net as it passes over them, then drop steeply just inside the baseline. A lob from the backcourt peaks near the net. A lob hit at the net peaks near the opponents' NVZ line. A higher arc gives you more time to reach the net, but it is also harder to place.
 
-When lobbing the ball, keep in mind:
+When you lob:
 
-* Keep a similar action as Dink or Drive, to avoid the opponent's prejudgment.
-* Control the trajectory's height, let it stay just above the opponent's volley top.
-* Control the ball's landing point, let it land as close to the baseline as possible. Usually let it land near opponent's backhand side, which is harder to handle.
+* At the net, use a motion as close as possible to your dink so the opponents cannot read it.
+* Aim just above the highest point the opponents can reach with a jump.
+* Land the ball near the baseline but leave some margin. The backhand side is usually harder for the opponent to handle.
 
-## 11.5 Defend a Lob
+## 11.5 Defending a Lob
 
-When the opponent lobs the ball, you should first quickly judge whether you can jump and volley the ball back. If you can, jump up quickly, and use the power from wrist turning and finger tightening to hit the ball down, targeting the opponent feet or empty space.
+When the opponents lob, turn sideways first and quickly judge whether you can hit an overhead:
 
-If not, you should quickly turn to the forehand side, and run back to the position the ball is flying to. Wait for the ball to land and bounce, and then hit it back. Usually you can use Drop to return the ball in this situation, and run to the net following the ball.
+* **If you can**: Use side steps or crossover steps to get behind and under the ball. Jump if necessary, and use the arm, wrist, and fingers to hit down at the opponents' feet or into open space.
+* **If you cannot**: Turn and run to a spot behind the landing point (on the baseline side), let the ball bounce, and hit it in front of you. A drop is usually the best reply. Then move to the net.
 
-Pay attention to kicking the ground directly when turning around, and do not step forward with the non-paddle-holding side foot first, otherwise it is easy to touch the non-volley area and lose the point. This is also common in professional tournaments, as shown below.
+In either case, do not backpedal while facing the net. Lunging and moving backward are [the leading reasons players report for falling](https://doi.org/10.26603/001c.122490). In doubles, when the ball goes over your head, your partner can often run diagonally to take it. Call the ball early.
+
+Near the NVZ line, turn by stepping back with the paddle-side foot. Do not step forward with the other foot, or you may touch the NVZ line. If you then volley the ball, it is a fault (Rule 11.A.1), as shown below.
 
 ![Foot at Non-paddle Side Touches the NVZ when Jumping to Attack Lob](../_images/foot-fault.jpg)
 
@@ -77,14 +79,26 @@ Pay attention to kicking the ground directly when turning around, and do not ste
 
 | Error | Cause | Correction |
 |---|---|---|
-| Lob lands out | Too much force or too flat an arc | Add height and reduce force while using a smooth body-driven motion |
-| Lob is intercepted | It does not clear the opponent's reach | Choose a higher arc and a deeper target |
-| Cannot recover after the lob | Player watches the ball or retreats | Recover position immediately after contact |
-| Lob lands in the NVZ | Distance control is poor | Practice depth targets near the baseline |
+| Lob lands out | The arc is too flat or the ball is hit too hard | Raise the arc, use less force, and let the body rather than the wrist drive the shot |
+| Lob is intercepted | The ball is not high enough over the opponent's head | Raise the arc above the opponent's jumping reach |
+| Cannot get to the net after the lob | You stand and watch the ball | Move up as soon as the ball clears the opponents' heads and be ready to cut off the reply |
+| Lob lands short | Too little force, or your weight falls back | Aim inside the baseline with some margin and practice distance control |
 
 ## 11.7 Training Methods
 
-Lobing the ball and its defense can be trained in following ways:
+Practice lobbing and lob defense at three levels:
 
-* Multi-ball practice: Repeatedly Lob the ball to correct the trajectory and landing point;
-* Ball feeding practice: One party does the lobing training and the other party does the return training.
+**Beginner**:
+
+* Multi-ball drill (stationary): Stand in midcourt or near the net while a coach feeds balls, and work on arc and landing spot.
+* Lob and defend: One player lobs. The other turns, moves back, lets the ball bounce, and returns it.
+
+**Intermediate**:
+
+* Lob rally: Both players lob from the backcourt and get used to the change of pace and the position adjustments.
+* Lob and approach: As soon as the lob clears the opponent's head, run to the net and get ready to volley the reply.
+
+**Advanced**:
+
+* Match situation: The opponents dink at the net while you lob from the backcourt, follow it in, and join the net rally.
+* Timed approach: After the lob, reach the net within a set time, such as 3 seconds, and be still before the opponent hits.

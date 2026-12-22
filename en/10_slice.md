@@ -2,61 +2,71 @@
 
 > **Recommended Level**: 3.5+ · Intermediate transition shot for pace control and defensive reset
 
-The Slice technique is a common transition technique in Pickleball, which can be used to defend well, and can attack in certain case.
+The slice is a common transition shot in pickleball. It works for both defense and attack.
 
-## 10.1 What is Slice
+## 10.1 What is a Slice?
 
-Slice refers to sliding the middle and lower part of the ball to let the ball spin backward and fly to the opponent's court with a floating trajectory.
+A slice is hit by brushing forward and down from the lower-middle of the ball, so that it flies to the opponent's court with backspin. Taking a vertical paddle face as 0°, open the face about 20–45° at contact. The lower the ball, the more you open it.
 
-![Slice Trajectories](../_images/slice-trajectory.png)
+![Slice Trajectories](../_images/slice-trajectory-en.svg)
 
-According to the trajectory height, the Slice can be roughly divided into the following three types:
+By height and contact point, there are three main types:
 
-* **High Ball**: Slice the bottom of the ball, causing it to travel a high trajectory. The high ball is landing slowly with strong spin, and the opponent needs to wait to return the ball. Generally, let the ball land into the NVZ area to prevent the opponent from volley attacking;
-* **Medium Ball**: Slice the ball from the middle and bottom part, which causes the ball's trajectory path to be a parabolic curve that is not too high. The medium balls are used the most and have both good offensiveness and good defensiveness. Generally, let the ball land into the NVZ area or where is far from the opponent, to prevent the opponent from volley attacking;
-* **Flat Ball**: Slice the ball from the middle part, causing the ball's to fly quickly with a flat trajectory. The ball more aggressive and difficult to return in a short time.
+* **High slice**: Brush the lower part of the ball. The arc is high, the spin strong, and the ball slow, so the opponent has more time. It should usually land in the NVZ so that it cannot be hit down.
+* **Mid-high slice**: Brush the lower-middle of the ball for a moderate arc. It balances spin and speed and is used often in matches. It should usually land in the NVZ or in open space.
+* **Flat (punch) slice**: Brush the middle of the ball for a flatter path. It has less backspin but more speed, and is used to apply pressure.
 
-## 10.2 When to Use Slice
+## 10.2 When to Use the Slice
 
-When the opponent hits the ball with strong backspin, or when your hitting point is low, you can use the slice.
+Use a slice when the incoming ball has strong backspin or when you have to make contact low.
 
-Compared with driving the ball, the slice is small in action, the ball's trajectory is easy to control, and the ball flies slowly. It is very useful in setup, which can bring more time for going to the net. For example, professional players usually use slice in their second or third shot.
+Compared with a drive, a slice has a shorter motion, is easier to place, and travels more slowly, which buys you time. For example, a sliced return of serve gives you longer to get to the net.
 
-Another situation is that when the opponent's return is high in front of the net, players can use slice in cooperation with other shots such as drive or volley to change the rhythm and placement, to cause the opponent to make mistakes.
+When the opponent's ball sits up at the net, volleys and drives are the main options, but an occasional slice changes the pace and placement and can draw an error.
 
-The main purpose of slicing the ball is to transition, to slow down the rhythm, or to find opportunities for the next shot.
+The slice is mainly a transition shot. It slows the rally down, moves the opponent, and helps you look for a chance on the next ball.
 
-## 10.3 Master Slice
+## 10.3 Mastering the Slice
 
-To slice the ball, use the paddle to wrap as much as possible around the ball, and continue to act on the ball to produce more spin.
+Move into the path of the ball early and stay relaxed. Open the paddle face, push off and turn so that the body moves the arm, and go forward to meet the ball. Brush forward and down from its lower-middle part and send it out. Spin comes from the paddle face rubbing across the ball at the instant of contact, so it depends on swing direction and speed. Do not try to hold the ball on the paddle.
 
-When slicing the ball, move to the forward direction of the ball in advance, and the body should be in a relaxed state. Open the paddle face (about 45°), push the ground and turn the waist to exert force with the arms, actively rub against the ball, and send the ball.
+Keep everything from the shoulder to the wrist stable, and move the paddle from the shoulder rather than with the wrist alone. Swing smoothly without a sudden chop, and follow through toward the target.
 
-To ensure a quality, keep the stability from the shoulders to the wrists. After hitting the ball, the paddle continues to follow through with the ball. During the whole movement, the force should be used softly and smoothly, and the ball should not be sliced suddenly.
+Once you have the basic motion, you can brush the side of the ball to add sidespin.
 
-After mastering the basic slice, you can also slice the ball with side spin by rubbing the side of the ball.
+## 10.4 Returning a Slice
 
-## 10.4 Defend a Sliced Ball
+A slice carries backspin. It travels far, bounces low, and has little forward speed after the bounce. It also tends to come off your paddle downward, so replies often go into the net. Judge the height and speed of the ball first:
 
-The slicing can generate strong backspin, which makes a long flight path, and the ball’s forward force is small after landing.
+* **High ball → topspin**: If the ball bounces high, swing from low to high so your shot dips quickly after crossing the net.
+* **Low ball → slice back**: If the ball stays low, slice it back and wait for a better chance.
+* **Fast ball → block and reset**: If the slice is fast, absorb the pace with a block volley and reset it into the opponents' NVZ.
 
-Therefore, in order to defend the sliced ball well, it is necessary to reserve more space for hitting the ball compared to the other ways. At the same time, it is necessary to actively use more upward force to avoid dropping the ball to the net.
-
-The simplest way to defend a sliced ball is to return the ball with the same slicing method. You can also return the ball by driving with topspin. In this case, you should pay attention to hitting the ball on a higher trajectory to avoid drop the ball to the net.
+In every case, bend your knees, get low, and lift the ball enough to clear the net.
 
 ## 10.5 Common Errors and Corrections
 
 | Error | What happens | Correction |
 |---|---|---|
-| Inconsistent paddle face | The ball floats or hits the net | Use a repeatable, slightly open face appropriate to the incoming ball |
-| Inconsistent contact point | Spin and height vary | Contact the lower-middle portion of the ball in front |
-| Abrupt, oversized action | Placement becomes difficult | Use a smooth, continuous brushing path |
-| Wrist-only action | Control is poor | Let the shoulder and trunk guide the stroke; use the hand for fine adjustment |
-| Return sits too high | The opponent can attack | Match net clearance and pace to the defensive or attacking purpose |
+| Wrong paddle angle | Too open and the ball floats; too closed and the spin is weak or the ball hits the net | Adjust within about 20–45° to the height of the ball and keep the angle steady at contact |
+| Wrong contact point | Too high on the ball gives little backspin and finds the net; too low sends the ball up | Contact the lower-middle part of the ball |
+| Oversized or abrupt motion | Spin and placement are hard to control | Use a smooth, continuous motion without a sudden chop |
+| Wrist-only motion | Control is poor; the ball goes out or lacks spin | Lead with the shoulder and trunk, and use the wrist only for fine adjustment |
+| Return too high | The opponent can volley or hit down | On defense, clear the net with some margin but have the ball drop soon after; on attack, hit flatter and faster |
 
 ## 10.6 Training Methods
 
-Slicing has a high requirement for hand sensitivity and can be trained through the following steps.
+The slice depends on touch. Practice it in these steps.
 
-* Slicing training: Use the paddle to slice the ball continuously, fall into the designated area, and pay attention to control the height of the trajectory. There should be no less than 50 consecutive slices each time, and no less than 10 sets of exercises should be performed every day.
-* Multi-ball training: The assistant staff will serve the ball at different speeds and heights, and the players will slice the ball to the designated target area. There should be no less than 50 consecutive slices each time, and no less than 10 sets of exercises should be performed every day.
+**Beginner (Weeks 1–2)**:
+
+* Wall slices: Stand about 7 feet from a wall and slice continuously to a target about 3 feet above the ground. With good backspin, the ball will rebound downward off the wall. Three times a week, 3 sets of 30.
+
+**Intermediate (Weeks 3–4)**:
+
+* Multi-ball drill: A partner feeds balls at different speeds and heights, and you slice them to a target area such as the front half of the NVZ, controlling height and placement. Three times a week, 4 sets of 40.
+
+**Advanced (Week 5 and beyond)**:
+
+* Defensive rally: A partner hits a mix of dinks, drives, and slices while you defend with slices and build a rally. Twice a week, 20–30 minutes each time.
+* Returning slices: Rally slices with a partner and practice the three responses in Section 10.4 according to the height and speed of the ball. Once a week, 15–20 minutes.

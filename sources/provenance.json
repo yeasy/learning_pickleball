@@ -4,39 +4,63 @@
   "sources": [
     {
       "id": "usap_2026_rulebook",
-      "title": "Official USA Pickleball Rulebook - 2026 landing page",
+      "title": "Official USA Pickleball Rulebook - landing page (2027 edition)",
       "publisher": "USA Pickleball",
       "authority": "official",
       "url": "https://usapickleball.org/rules/",
-      "verified_at": "2026-08-23",
+      "verified_at": "2026-12-22",
       "used_in": [
         "cn/appendix.md",
-        "en/appendix.md"
+        "en/appendix.md",
+        "cn/appendix_equipment.md",
+        "en/appendix_equipment.md"
       ]
     },
     {
-      "id": "usap_2026_rulebook_pdf",
-      "title": "2026 USA Pickleball Official Rulebook (PDF)",
+      "id": "usap_2027_rulebook_pdf",
+      "title": "2027 USA Pickleball Official Rulebook (PDF)",
       "publisher": "USA Pickleball",
       "authority": "official",
-      "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf",
-      "verified_at": "2026-08-23",
+      "url": "https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf",
+      "verified_at": "2026-12-22",
       "used_in": [
         "cn/01_background.md",
         "en/01_background.md",
+        "cn/05_serve.md",
+        "en/05_serve.md",
+        "cn/09_volley.md",
+        "en/09_volley.md",
+        "cn/11_lob.md",
+        "en/11_lob.md",
+        "cn/13_spin.md",
+        "en/13_spin.md",
+        "cn/14_net_battle.md",
+        "en/14_net_battle.md",
         "cn/15_atp.md",
         "en/15_atp.md",
+        "cn/16_erne.md",
+        "en/16_erne.md",
+        "cn/17_single_strategy.md",
+        "en/17_single_strategy.md",
+        "cn/18_double_strategy.md",
+        "en/18_double_strategy.md",
+        "cn/20_faq.md",
+        "en/20_faq.md",
+        "cn/21_physics_biomechanics.md",
+        "en/21_physics_biomechanics.md",
         "cn/appendix.md",
-        "en/appendix.md"
+        "en/appendix.md",
+        "cn/appendix_equipment.md",
+        "en/appendix_equipment.md"
       ]
     },
     {
-      "id": "usap_2026_rulebook_change_document",
-      "title": "2026 USA Pickleball Rulebook Change Document (published 2025-12-17, edited 2026-01-30)",
+      "id": "usap_2027_rulebook_change_document",
+      "title": "2027 USA Pickleball Rulebook Change Document (Final Edition, December 2026)",
       "publisher": "USA Pickleball",
       "authority": "official",
       "url": "https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf",
-      "verified_at": "2026-07-27",
+      "verified_at": "2026-12-22",
       "used_in": [
         "cn/appendix.md",
         "en/appendix.md"
@@ -48,8 +72,12 @@
       "publisher": "USA Pickleball",
       "authority": "official",
       "url": "https://equipment.usapickleball.org/docs/Equipment-Standards-Manual.pdf",
-      "verified_at": "2026-08-23",
+      "verified_at": "2026-12-22",
       "used_in": [
+        "cn/01_background.md",
+        "en/01_background.md",
+        "cn/21_physics_biomechanics.md",
+        "en/21_physics_biomechanics.md",
         "cn/appendix_equipment.md",
         "en/appendix_equipment.md"
       ]
@@ -60,8 +88,10 @@
       "publisher": "USA Pickleball",
       "authority": "official",
       "url": "https://equipment.usapickleball.org/paddle-list/",
-      "verified_at": "2026-07-09",
+      "verified_at": "2026-12-22",
       "used_in": [
+        "cn/20_faq.md",
+        "en/20_faq.md",
         "cn/appendix_equipment.md",
         "en/appendix_equipment.md"
       ]
@@ -72,7 +102,7 @@
       "publisher": "USA Pickleball",
       "authority": "official",
       "url": "https://equipment.usapickleball.org/ball-list/",
-      "verified_at": "2026-08-23",
+      "verified_at": "2026-12-22",
       "used_in": [
         "cn/appendix_equipment.md",
         "en/appendix_equipment.md"
@@ -124,6 +154,160 @@
       "used_in": [
         "cn/04_fitness.md",
         "en/04_fitness.md"
+      ]
+    },
+    {
+      "id": "usap_skill_levels",
+      "title": "Determining Pickleball Skill Levels for Every Player",
+      "publisher": "USA Pickleball",
+      "authority": "official",
+      "url": "https://usapickleball.org/skill-level/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/02_learning_pathways.md",
+        "en/02_learning_pathways.md",
+        "cn/appendix.md",
+        "en/appendix.md"
+      ]
+    },
+    {
+      "id": "usap_player_ratings",
+      "title": "Pickleball Player Rating",
+      "publisher": "USA Pickleball",
+      "authority": "official",
+      "url": "https://usapickleball.org/skill-level/ratings/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/02_learning_pathways.md",
+        "en/02_learning_pathways.md",
+        "cn/appendix.md",
+        "en/appendix.md"
+      ]
+    },
+    {
+      "id": "usap_skill_assessment_4_0",
+      "title": "Skill Assessment for 4.0 Players (PDF)",
+      "publisher": "USA Pickleball",
+      "authority": "official",
+      "url": "https://usapickleball.org/docs/levels/Skill-Assessment-for-4.0.pdf",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/02_learning_pathways.md",
+        "en/02_learning_pathways.md"
+      ]
+    },
+    {
+      "id": "usap_spin_rate_test",
+      "title": "Update Regarding the USA Pickleball Spin Rate Test and Implementation Timeline",
+      "publisher": "USA Pickleball",
+      "authority": "official",
+      "url": "https://usapickleball.org/usap-news/equipment-news/update-regarding-the-usa-pickleball-spin-rate-test-and-implementation-timeline/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/20_faq.md",
+        "en/20_faq.md",
+        "cn/appendix_equipment.md",
+        "en/appendix_equipment.md"
+      ]
+    },
+    {
+      "id": "hhs_physical_activity_guidelines_2018",
+      "title": "Physical Activity Guidelines for Americans, 2nd edition (PDF)",
+      "publisher": "US Department of Health and Human Services",
+      "authority": "official",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/04_fitness.md",
+        "en/04_fitness.md"
+      ]
+    },
+    {
+      "id": "historylink_pickle_ball_inc",
+      "title": "Joel Pritchard and several friends incorporate Pickle Ball Inc., to promote the new sport they invented in 1965 at Pritchard's Bainbridge Island cabin, on February 13, 1968 (Essay 20195)",
+      "publisher": "HistoryLink.org",
+      "authority": "secondary",
+      "url": "https://www.historylink.org/File/20195",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/01_background.md",
+        "en/01_background.md"
+      ]
+    },
+    {
+      "id": "ppa_third_shot_drives",
+      "title": "Third Shot Drives Are on the Rise",
+      "publisher": "Carvana PPA Tour",
+      "authority": "secondary",
+      "url": "https://www.ppatour.com/third-shot-drives-are-on-the-rise/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/07_drop.md",
+        "en/07_drop.md",
+        "cn/18_double_strategy.md",
+        "en/18_double_strategy.md"
+      ]
+    },
+    {
+      "id": "ppa_erne_atp_defense",
+      "title": "Erne and ATP Defense: a Pro Player Study",
+      "publisher": "Carvana PPA Tour",
+      "authority": "secondary",
+      "url": "https://www.ppatour.com/erne-and-atp-defense-a-pro-player-study/",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/15_atp.md",
+        "en/15_atp.md",
+        "cn/16_erne.md",
+        "en/16_erne.md"
+      ]
+    },
+    {
+      "id": "twu_paddle_materials",
+      "title": "The Physics Pickleball Power: Paddle Materials In Performance",
+      "publisher": "Pickleball University (Tennis Warehouse)",
+      "authority": "secondary",
+      "url": "https://twu.tennis-warehouse.com/learning_center/pickleball/paddlematerial.php",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/21_physics_biomechanics.md",
+        "en/21_physics_biomechanics.md"
+      ]
+    },
+    {
+      "id": "twu_pickleball_aerodynamics",
+      "title": "Pickleball Aerodynamics: What Makes a Pickleball Fly the Way It Does",
+      "publisher": "Pickleball University (Tennis Warehouse)",
+      "authority": "secondary",
+      "url": "https://twu.tennis-warehouse.com/learning_center/pickleball/pickleball_aerodynamics_light.php",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/21_physics_biomechanics.md",
+        "en/21_physics_biomechanics.md"
+      ]
+    },
+    {
+      "id": "arxiv_2501_00163",
+      "title": "Executing a Successful Third Shot Drop in Pickleball (arXiv:2501.00163)",
+      "publisher": "arXiv",
+      "authority": "preprint",
+      "url": "https://arxiv.org/abs/2501.00163",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/21_physics_biomechanics.md",
+        "en/21_physics_biomechanics.md"
+      ]
+    },
+    {
+      "id": "king_2020_badminton_smash",
+      "title": "A Correlational Analysis of Shuttlecock Speed Kinematic Determinants in the Badminton Jump Smash (King et al., Appl. Sci. 2020, 10, 1248)",
+      "publisher": "MDPI Applied Sciences",
+      "authority": "peer-reviewed",
+      "url": "https://doi.org/10.3390/app10041248",
+      "verified_at": "2026-12-22",
+      "used_in": [
+        "cn/appendix_comparison.md",
+        "en/appendix_comparison.md"
       ]
     }
   ]

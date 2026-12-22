@@ -2,127 +2,144 @@
 
 > **Recommended Level**: 4.5+ · Attack and reset in doubles rallies — primary focus at 4.5 level
 
-Attack and defense in front of the net are often used in doubles games. It is the key for the game result. The rhythm is very fast and has high requirement on players' reaction.
+Attack and defense at the net are a large part of doubles. The pace is fast, reactions matter, and these exchanges often decide the score.
 
 ![Net Battle](../_images/net-battle.png)
 
-## 14.1 How to Attack
+## 14.1 Attacking at the Net
 
-Near-net attack means that during the Dink process between players, one player actively hits the ball at a high speed to attack the opponent. Near-net attacks usually use volleys.
+A net attack happens when one player suddenly speeds up the ball during a dink rally, usually with a volley.
 
-The first thing to do is to choose the right time to attack. Players on both sides will usually use the Dink when staying near the net. When the opponent hits a Dink ball with high defensive quality, due to the low flight trajectory and short landing point of the ball, the attack in this situation often causes the ball to pass the net at a slow speed and fly upwards, making it easy to be blocked by the opponent. When the opponent's incoming ball has a high or a long flight trajectory, it is more possible to get the score by attacking. A simple check is your own contact height: below the knee, do not speed up; above the waist, the opportunity is clear.
+First, pick the right moment. If the opponent's dink is low and short, your attack has to travel up, crosses the net slowly, and is easy to block. If the ball is higher or longer, an attack is more likely to win the point. For how to judge by contact height, see [Section 6.4](06_dink.md).
 
-In addition, pay attention to observe the opponent's position and intention. When the opponent is in a stable position near the net and ready to block the attack ball, it's more possible that the attack will be defended; on the contrary, if the opponent is in an unstable movement, or far away from the net, it will be difficult to defend your attack.
+Second, watch the opponents' position and intentions. If they are balanced, close to the net, and ready, your attack will probably be defended. If they are out of position, off balance, or far from the net, it has a better chance.
 
-When attacking, pay attention to the following points:
+When you attack:
 
-* The offensive action should be concealed, so that the opponent cannot judge the intention in advance;
-* Mainly exert force through the wrist and fingers, to hit quickly and rub the ball at the same time;
-* Keep the ball's flight trajectory not high, e.g., just passing the net. It is easy to be defended if it is too high;
-* The attack target is mainly between the two players, at the feet, in the open space, or near the backhand hip. Avoid head, shoulder, and airborne-player targets, especially in recreational play.
+* Disguise the motion so the opponents cannot read it early.
+* Accelerate the paddle with a small forearm and wrist motion and no backswing. For how much wrist each shot uses, see Section 14.4.
+* Keep the ball just above the net. A high ball is easy to block.
+* Common **targets** are listed below. For targets on the body, see [Section 6.4](06_dink.md).
+  1. **Between the opponents**: It is unclear who should take the ball.
+  2. **Paddle-side hip**: The arm has no room, so it is hard to generate power.
+  3. **The feet**: The opponent has to hit up from a low position and cannot counter hard.
+  4. **Open space wide of the backhand**: The opponent has to reach.
 
-## 14.2 How to Defense
+## 14.2 Defending at the Net
 
-Due to the short flight distance of the attacking ball in front of the net, players often need to make decisions and correct responses in a very short time (usually less than 0.2 seconds).
+An attack at the net travels only a short distance, so you have very little time to react (see [Section 9.1](09_volley.md)).
 
-First, it is necessary to keep ready for defense at any time, and the rhythm of body movement should follow the rhythm of hitting by the opponent. When the ball is flying in the air, your body can move with the ball; when the opponent hits the ball, your body should remain relatively still, to get ready to defend or counterattack.
+Move with the rhythm of the rally. While your own ball is in the air, move with it. When the opponent hits, be still and ready to defend or counterattack.
 
-In addition, pay attention to the protection of neutral positions, including the gap between two players, the backhand side, and the feet. These are safer, common attack targets by the opponent.
+Protect **the gap between you and your partner, the paddle-side hip, the area wide of the backhand, and the feet**. These are common targets.
 
-The key tips of defending include:
+Key points:
 
-* Quickly judge the out-of-bounds ball and avoid the out-of-bounds offensive ball in time;
-* The paddle should hit the ball in front of the body, keeping the body facing the incoming ball;
-* Defensive action should be stable, grasp the paddle at the moment of hitting the ball;
-* Unless the defensive opportunity is good and you can counterattack with strength, otherwise rely mainly on the ball's incoming strength;
-* Make sure the ball flight trajectory is low, try to reset the ball to the front of the net;
-* The return is mainly to the position between the two players to avoid going out of bounds.
+* Recognize balls that are going out and get out of the way. If a ball touches your body or clothing before it bounces, it is your fault even if it was going out (Rule 10.C.3).
+* Contact the ball in front of you and face the incoming ball.
+* Keep the motion steady. Tighten the grip at contact when you counterattack; loosen it when you reset.
+* Counterattack with power only when you have a good chance. Otherwise use the pace of the ball.
+* Keep the reply low over the net, and look first to reset it into the opponents' NVZ.
+* Aim mainly between the opponents so the ball does not go out.
 
-## 14.3 Firefight （Hand Battle）
+## 14.3 Firefight (Hand Battle)
 
-When both sides engage in rapid volley exchanges at the net, it creates a high-speed "Firefight," also called Hand Battle. This has become increasingly common in modern professional matches.
+When both sides volley rapidly at each other from the net, the exchange is called a firefight or hand battle. It has become increasingly common in the modern professional game.
 
-### When Firefight Occurs
+### When to Enter a Firefight
 
-* When opponent speeds up and you choose to counter rather than reset;
-* When both sides are looking for attack opportunities and refuse to back down;
-* During critical points when both want to resolve through offense.
+* The opponent speeds up, but the ball is high or slow enough for you to counter with confidence.
+* You are balanced and your paddle is already up in front.
+* The opponent is off balance or moving back.
 
-### Key Techniques in Firefight
+### Key Techniques in a Firefight
 
-* **Minimize Motion**: Smaller movements mean faster reactions;
-* **Track the Ball**: Keep eyes following the ball's movement;
-* **Maintain Paddle Stability**: In high-speed exchanges, stability is crucial;
-* **Know When to Reset**: When in disadvantageous position, decisively reset to exit the battle.
+* **Minimize motion**: Smaller movements mean faster reactions.
+* **Track the ball**: Keep your eyes on it throughout.
+* **Keep the paddle face stable**: Control the direction of the face first, then add speed.
+* **Know when to reset**: If you are at a disadvantage, reset and get out.
 
-### When to Exit Firefight
+### When to Exit a Firefight
 
-* After two or more consecutive defensive shots;
-* When you feel you can't keep up with opponent's rhythm;
-* When opponent's shot quality remains consistently high.
+* You have been on the defensive for two or more shots in a row.
+* You cannot keep up with the opponent's rhythm.
+* The opponent keeps the ball below net height, so you can only hit up while they keep hitting down.
 
-At this point, use a soft reset shot to place the ball gently into opponent's NVZ and return to the dinking phase.
+Reset the ball softly into the opponents' NVZ and return to the dink rally.
 
 ## 14.4 Backhand Attack Techniques: Poke, Roll, Flick
 
-While "attack with forehand, defend with backhand" is the general principle at the net, intermediate and advanced players should also master backhand offensive techniques to add variety and surprise to their attacks.
+"Attack with the forehand, defend with the backhand" is the general principle at the net. Intermediate and advanced players should also learn backhand attacks to add surprise and variety.
 
 ### Poke
 
-A quick, compact backhand "push" with minimal swing. Almost no backswing.
+A quick forward jab with the backhand and almost no swing.
 
-* **Technique**: Lock the wrist and use a small forward push from the forearm and fingers to send the ball quickly
-* **When to use**: When opponent's dink is slightly high (above net tape) and close
-* **Target**: Opponent's feet or the gap between partners—prioritize speed over power
-* **Advantage**: Extremely concealed and fast, very hard to react to
+* **Technique**: Lock the wrist, extend the arm, and send the ball quickly with a small push of the forearm
+* **When to use**: When a dink is slightly high (above the tape) and you have to reach forward to cut it off
+* **Target**: The opponent's paddle-side hip, the feet, or the gap between partners; the quick release takes time away
+* **Advantage**: Well disguised and quick, so it is hard to react to
 
 ### Roll
 
-A backhand shot using an upward wrist roll to create topspin, causing the ball to dip quickly after crossing the net.
+A backhand that brushes up on the ball for topspin, so it dips quickly after crossing the net.
 
-* **Technique**: Start with paddle face slightly closed (angled down), roll the wrist upward to generate topspin. The swing path follows an upward arc
-* **When to use**: When the ball is around net-tape height with enough time to execute
-* **Target**: Opponent's feet, backhand hip, or open gap—topspin causes rapid descent after clearing the net
-* **Advantage**: Topspin makes the ball difficult to volley cleanly, good placement control
+* **Technique**: Start with the paddle below the ball and the face slightly closed. Swing up and forward from the shoulder and forearm, with only a little help from the wrist
+* **When to use**: When the ball is around net height and you have time for the motion
+* **Target**: The opponent's feet, the paddle-side hip, or open space
+* **Advantage**: The ball dips fast, so it is hard to volley from a high contact point, and placement is easy to control
 
 ### Flick
 
-A quick wrist "snap" that suddenly accelerates the ball, similar to a whip action.
+A quick backhand snap of the wrist that accelerates at the last moment.
 
-* **Technique**: Keep the arm relatively still; use rapid wrist rotation and finger squeeze for instant paddle acceleration
-* **When to use**: When changing pace from dinking to attacking
-* **Target**: Opponent's backhand side or the middle gap
-* **Advantage**: Strong burst of speed, dramatic pace change—the most common speed-up from a dink rally
+* **Technique**: Keep the arm relatively still. Lay the wrist back first, then snap it to neutral at contact while tightening the fingers
+* **When to use**: When switching suddenly from dinking to attacking
+* **Target**: The opponent's paddle-side hip, the gap between partners, or open space wide of the backhand
+* **Advantage**: A strong burst of speed and a sharp change of pace; a common way to speed up a dink rally
+
+The flick puts more load on the wrist and forearm, so practice it slowly at first. Stop if your forearm or elbow hurts, and see [Section 4.5](04_fitness.md).
 
 ### Choosing Between the Three
 
 | Technique | Ball Height | Swing Size | Ball Speed | Spin | Concealment |
 |-----------|------------|------------|------------|------|-------------|
-| Poke | Slightly above tape | Minimal | Med-Fast | None/Low | Highest |
-| Roll | Near tape | Medium | Medium | Heavy topspin | Medium |
-| Flick | Any | Small | Fastest | Medium | High |
+| Poke | Slightly above the tape | Minimal | Med-Fast | None/Low | Highest |
+| Roll | Near the tape | Medium | Medium | Heavy topspin | Medium |
+| Flick | Near the tape; can be slightly below it, but above the knee | Small | Fastest | Medium | High |
 
 ## 14.5 Common Errors and Corrections
 
 | Error | Cause | Correction |
 |---|---|---|
-| Attack goes out | Too much pace or an unstable face | Use a compact motion and prioritize a downward, controlled path |
-| Attack is easily blocked | Placement is predictable | Use the middle gap, feet, or low backhand lane and disguise the change of pace |
-| Defense is late | Position is deep or balance is upright | Establish a balanced net position and stay ready to move laterally |
-| Firefight errors compound | Pace exceeds control | Reset the ball instead of forcing another speed-up |
+| Attack goes out | The paddle face is too open or the hit too hard | Keep the face vertical or slightly closed, shorten the motion, and just clear the net |
+| Attack is easily blocked | The ball is too high or the target predictable | Go for the gap between partners, the paddle-side hip, or the feet, and disguise the shot |
+| Defense is late | You stand too far back or too upright | Stand near the NVZ line with your weight on the balls of your feet, ready to move sideways |
+| Repeated errors in firefights | You lose control of the ball or the rhythm | Reset low over the net instead of forcing the exchange |
 
-## 14.6 Training Method
+## 14.6 Training Methods
 
-Training can be done as follows:
+Sports eye protection is recommended for fast exchanges. Practice at three levels:
 
-* Multi-ball attack practice: one player repeatedly gives the ball in front of the net at a fixed position, and the other player attacks;
-* Multi-ball defensive practice: one player repeatedly gives a faster flat shot, simulating an attacking ball in front of the net, and the other player defends;
-* Interactive practice: Both players Dink in front of the net, one player tries to attack, and the other player tries to defend.
-**Fast Hands Specific Training:**
+**Beginner (Basic Technique)**:
 
-Fast hands are the core skill for net battles. Here are specialized drills:
+* Multi-ball attack: One player repeatedly feeds balls 12–18 inches above the net, and the other attacks to a target area.
+* Multi-ball defense: One player repeatedly hits flat, fast balls to simulate an attack, and the other defends and resets.
 
-* **Timed rapid volley**: Two players engage in continuous net volleys for 60 seconds, counting successful rallies. Weekly goal: increase the count.
-* **Reaction drill**: One player randomly sends fast balls to the other's left and right sides. The receiver volleys back to a designated area. 30 seconds per set, 15 seconds rest, 6-8 sets.
-* **Wall drill**: Practice continuous rapid volleys against a wall from 2-3 meters away. Target: 50 consecutive hits without error.
-* **Escalating Firefight**: Start with slow dinks, then both players increase speed by one level every 5 shots until one player can't maintain—trains hand stability at varying speeds.
+**Intermediate (Live Rallies)**:
+
+* Attack and defend: Both players dink. One looks to attack and the other defends, with no limit on the number of shots.
+* Target drill: The attacker rotates between the middle, the paddle-side hip, and the feet, while the defender reads the shot and responds.
+
+**Advanced (Scoring Games)**:
+
+* Scored rallies: Start from a dink rally with one player assigned to attack and the other to defend. Whoever wins the rally gets 1 point. Switch roles every 5 rallies; first to 11 wins.
+* Firefight simulation: Start with a slow volley rally and speed up one level every 5 balls, until one player misses or resets.
+
+**Fast-Hands Drills**:
+
+Fast hands are a core skill in net battles. Practice them this way:
+
+* **Timed rapid volleys**: Two players volley continuously at the net for 60 seconds and count the successful shots. Try to raise the number each week.
+* **Reaction drill**: One player sends fast balls at random to the other's left and right. The other volleys them back to a target area with the forehand or backhand. 30 seconds per set, 15 seconds rest, 6–8 sets.
+* **Wall volleys**: Follow the method in [Section 9.7](09_volley.md), alternating forehand and backhand. Aim for 50 in a row without a miss.

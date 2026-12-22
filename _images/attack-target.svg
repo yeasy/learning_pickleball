@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">进攻时的目标区域（对方右手持拍，面向己方）</title>
+<desc id="d">红色为肩部以上，应避免；黄色为躯干中部到大腿，对方可以用反手挡回；绿色为持拍侧髋部和脚下，优先选择；虚线圈是反手外侧、对方需要伸臂才够得到的位置，也可以打。</desc>
+<rect width="720" height="520" fill="#FFFFFF"/>
+<path d="M324.3 274.5L289.3 353.7L282.7 436.2" fill="none" stroke="#C4C9CF" stroke-width="33.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M379.7 274.5L414.7 353.7L421.3 436.2" fill="none" stroke="#C4C9CF" stroke-width="33.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282.7 445.4L264.9 449.4" fill="none" stroke="#C4C9CF" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M421.3 445.4L439.1 449.4" fill="none" stroke="#C4C9CF" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M304.5 152.4L399.5 152.4L386.3 276.5L317.7 276.5Z" fill="#C4C9CF" stroke="#C4C9CF" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="352.0" cy="78.5" r="30.360000000000003" fill="#C4C9CF" stroke="none" stroke-width="1" />
+<path d="M352.0 112.8L352.0 139.2" fill="none" stroke="#C4C9CF" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="236.5" y="30.3" width="231.0" height="132.0" rx="14" fill="#FFB3B8" stroke="#DA1E28" stroke-width="1.4" fill-opacity="0.5"/>
+<rect x="317.7" y="208.5" width="84.5" height="128.7" rx="12" fill="#FDDC69" stroke="#8E6A00" stroke-width="1.4" fill-opacity="0.5"/>
+<path d="M402.2 162.3L431.2 215.1L406.1 195.3" fill="none" stroke="#AEB4BB" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M301.8 162.3L274.1 218.4L324.3 230.3" fill="none" stroke="#AEB4BB" stroke-width="19.8" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="320.9" y1="234.0" x2="347.4" y2="213.2" stroke="#161616" stroke-width="8" stroke-linecap="round"/>
+<rect x="336.5" y="168.5" width="73.9" height="48.8" rx="15" fill="#6B727A" stroke="#FFFFFF" stroke-width="1.2" transform="rotate(-38 373.4 192.9)"/>
+<ellipse cx="287.3" cy="276.5" rx="33.0" ry="37.0" fill="#6FDC8C" fill-opacity="0.6" stroke="#198038" stroke-width="1.6"/>
+<rect x="236.5" y="408.5" width="231.0" height="57.5" rx="14" fill="#6FDC8C" stroke="#198038" stroke-width="1.6" fill-opacity="0.5"/>
+<ellipse cx="465.5" cy="261.3" rx="27.7" ry="37.0" fill="#DEFBE6" fill-opacity="0.7" stroke="#198038" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="156.0" y="67.0" width="40.0" height="21.0" rx="10" fill="#FFF1F1" stroke="#DA1E28" stroke-width="1.2" />
+<text x="176.0" y="82.0" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">避免</text>
+<text x="196.0" y="108.0" font-size="14" text-anchor="end" font-weight="600" fill="#161616">肩部以上</text>
+<text x="196.0" y="128.0" font-size="12" text-anchor="end" fill="#525252">球路偏高，容易被反击，</text>
+<text x="196.0" y="145.0" font-size="12" text-anchor="end" fill="#525252">也容易伤人</text>
+<line x1="204.0" y1="78.0" x2="236.5" y2="78.0" stroke="#DA1E28" stroke-width="1.2" />
+<rect x="156.0" y="265.0" width="40.0" height="21.0" rx="10" fill="#DEFBE6" stroke="#198038" stroke-width="1.2" />
+<text x="176.0" y="280.0" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">首选</text>
+<text x="196.0" y="306.0" font-size="14" text-anchor="end" font-weight="600" fill="#161616">持拍侧髋部</text>
+<text x="196.0" y="326.0" font-size="12" text-anchor="end" fill="#525252">手臂不易让开</text>
+<line x1="204.0" y1="276.0" x2="254.3" y2="276.0" stroke="#198038" stroke-width="1.2" />
+<rect x="156.0" y="411.0" width="40.0" height="21.0" rx="10" fill="#DEFBE6" stroke="#198038" stroke-width="1.2" />
+<text x="176.0" y="426.0" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">首选</text>
+<text x="196.0" y="452.0" font-size="14" text-anchor="end" font-weight="600" fill="#161616">脚下</text>
+<text x="196.0" y="472.0" font-size="12" text-anchor="end" fill="#525252">来球低，只能向上回球</text>
+<line x1="204.0" y1="422.0" x2="236.5" y2="422.0" stroke="#198038" stroke-width="1.2" />
+<rect x="508.0" y="247.0" width="40.0" height="21.0" rx="10" fill="#FFFFFF" stroke="#198038" stroke-width="1.2" />
+<text x="528.0" y="262.0" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">可选</text>
+<text x="508.0" y="288.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">反手外侧空当</text>
+<text x="508.0" y="308.0" font-size="12" text-anchor="start" fill="#525252">需要伸臂才够得到</text>
+<line x1="500.0" y1="258.0" x2="493.2" y2="258.0" stroke="#198038" stroke-width="1.2" />
+<rect x="508.0" y="341.0" width="40.0" height="21.0" rx="10" fill="#FFF8DB" stroke="#8E6A00" stroke-width="1.2" />
+<text x="528.0" y="356.0" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">谨慎</text>
+<text x="508.0" y="382.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">躯干中部到大腿</text>
+<text x="508.0" y="402.0" font-size="12" text-anchor="start" fill="#525252">对方可以用反手挡回，</text>
+<text x="508.0" y="419.0" font-size="12" text-anchor="start" fill="#525252">准备迎接反击</text>
+<line x1="500.0" y1="352.0" x2="402.2" y2="322.0" stroke="#8E6A00" stroke-width="1.2" />
+<text x="360.0" y="507.0" font-size="12" text-anchor="middle" fill="#525252">对方右手持拍、面向己方。避开其正手外侧，那里容易发力。</text>
+</svg>

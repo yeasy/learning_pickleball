@@ -269,10 +269,14 @@ class DocxBuildTests(unittest.TestCase):
                             for node in document.iter(PIC + "cNvPr")
                             if node.get("descr")
                         ]
-                        self.assertEqual(39, len(descriptions))
+                        self.assertEqual(42, len(descriptions))
                         self.assertTrue(
                             all(value.startswith("_images/") for value in descriptions),
                             descriptions,
+                        )
+                        # Word before 2016, WPS, and LibreOffice may not show SVG.
+                        self.assertFalse(
+                            [name for name in archive.namelist() if name.endswith(".svg")]
                         )
 
     def test_reference_builder_sets_book_page_and_heading_breaks(self) -> None:

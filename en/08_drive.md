@@ -2,78 +2,84 @@
 
 > **Recommended Level**: 3.0+ · Fundamental offensive weapon — primary focus at 3.0 level
 
-The drive is one of the most common techniques to attack. Especially in singles, drive is often the key to win the game.
+The drive is one of the most common attacking shots in pickleball. In singles it is often used to move the opponent. In doubles it can attack or set up the next shot. A high-quality drive can win the point outright.
 
-In the singles, you can use drive to mobilize the opponents, and in the doubles game, you can use drive to attack or transit to the next shot. A high-quality drive can even score directly.
+## 8.1 What is a Drive?
 
-## 8.1 What is Drive
+A drive is a firm shot hit after the ball bounces. It sends the ball forward quickly and cuts the opponent's reaction time.
 
-Drive is the action of hitting the ball quickly after it bounces up, to make the ball flies forward fast, and force the opponent to return the ball in a short time.
-
-Similar to serving, you kick the ground, rotate the waist, swing the upper arm, then drive the forearm and tighten your fingers to whip the ball at high speed.
+The motion is similar to a serve. Push off the ground, turn the hips, let the upper arm lead the forearm, and tighten the fingers at contact to whip power into the ball.
 
 ![Drive Shot](../_images/drive-shot.png)
 
-Based on where you hit the ball, the Drive can be roughly divided into the **Back-court Drive**, the **Middle-court Drive**, and the **Near-net Drive**.
+Based on where you hit the ball, drives fall into three groups: **backcourt**, **midcourt**, and **near-net**.
 
 ![Drive Target Areas](../_images/drive-target-en.svg)
 
-* **Back-court Drive**: The back-court Drive is to hit the ball from the back court, usually for transition to prepare the next shot or let the opponents run. Pay attention do not let the ball pass the net very high, in case the opponent can block easily.
-* **Middle-court Drive**: The middle-court Drive is an attack or transition by hitting when the opponent returns the ball to the midfield and it bounces high. The general target is the opposing near-net area or midfield.
-* **Near-net Drive**: The near-net is to attack the ball by hitting the ball when the opponent's return ball bounces high. Pay attention do not let the ball go out.
+* **Backcourt drive**: Hit from deep in the court, usually to set up the next shot or move the opponents. Do not let the ball cross the net too high, or it will be volleyed.
+* **Midcourt drive**: Used to attack or move the opponents when their ball lands in midcourt and bounces high.
+* **Near-net drive**: Used when a ball bounces near the net and is still above the tape. Move in quickly and hit down, but keep it in the court.
 
-## 8.2 When to Use Drive
+## 8.2 When to Use the Drive
 
-When the ball bounces high, and the opponent does not form an effective near-net block, you can try to Drive the ball.
+Consider a drive when the ball bounces high and the opponents have not yet formed an effective block at the net.
 
-The first purpose of driving the ball is to mobilize the opponent, or make the opponent to return the ball in a hurry, so as to score a point or form a chance for the next shot.
+The main purpose is to win the point by moving the opponents, or to force a weaker reply that you can attack next.
 
 ### Drive vs. Drop: How to Choose
 
-The most common in-game dilemma is "should I drive or drop?" This quick-reference table helps you decide:
+Players often have to choose between a drive and a drop. Use this table as a guide:
 
 | Situation | Recommended Shot | Why |
 |-----------|-----------------|-----|
-| Opponents at the net, ball bounces high | Drive (feet or gap) | A high ball is an attack opportunity — drives are fast and cut reaction time |
-| Opponents at the net, ball stays low | Drop / Dink | Low drives tend to pop up and get punished — a soft shot is safer |
+| Opponents at the net, ball bounces high | Drive (feet or gap) | A high ball is a chance to attack, and a fast drive cuts reaction time |
+| Opponents at the net, ball stays low | Drop / Dink | Low drives tend to cross the net high and get volleyed; a soft shot is safer |
 | You're at the baseline, opponents at the net | Mostly drop, occasional drive | Drops help you advance; drives disrupt rhythm or surprise |
-| Both sides at the baseline | Drive | With both teams back, drives contest for initiative |
-| Leading in score | Favor steady drops | Minimize errors — let the opponent make mistakes |
-| Trailing in score | Mix in more drives | You need to change the pace and create scoring opportunities |
+| Both sides at the baseline | Drive | With both teams back, a drive helps you take the initiative |
 
-Core principle (doubles): **Ball high → drive. Ball low → drop.** When in doubt, the drop is usually the safer choice. The singles third shot does not follow this rule; it relies mainly on drives and moving the opponent, see [Chapter 17](17_single_strategy.md).
+Core principle (doubles): **Ball high → drive. Ball low → drop.** When in doubt, the drop is usually safer. The singles third shot does not follow this rule; it relies mainly on drives and on moving the opponent, see [Chapter 17](17_single_strategy.md).
 
-## 8.3 Master Drive
+## 8.3 Mastering the Drive
 
-The most important thing in driving the ball is to hit the ball in front of you, to hit the ball with a stable body, and to hit the ball when the ball is near the top of its trajectory. Another thing is to take advantage of the whip, and release the whole body's power into turning the waist through the stable hitting surface formed by the hand.
+Power for the drive is generated much as described in Chapter 3, with a few points specific to this shot.
 
-It should be noted that the surface of the Pickleball and paddle is relatively smooth. In most cases, the Drive should be based on hitting, supplemented by rotation. In addition, the ball should not be too high when it passes the net. It is the best to let the ball fall quickly to restrict the opponent's return route.
+Hit the ball in front of you, with a stable body, near the top of its bounce. The power from the legs and hips is released through a steady paddle face.
 
-The backhand is basically symmetrical with the forehand. Try to hit with one hand to have more space to generate power and send the ball with a wider angular range. If you do not have enough power using one backhand, you can use both hands to hit the back hand shot in a shorter movement, which can stabilize the paddle.
+A pickleball has a smooth surface, so most drives rely mainly on a solid hit, with spin as a supplement. Keep the paddle angle steady at contact and let the swing follow through naturally. Keep the ball low over the net. Ideally it dips soon after crossing, which forces a low contact and limits the opponent's options.
 
-In doubles, the Drive can generally target the space between players, low defensive gaps, the feet, or the backhand hip area. In recreational or social play, avoid aiming at the head, shoulder, or an airborne player; use placement and pace to force errors without turning the shot into a direct body slam.
+The backhand drive largely mirrors the forehand. A one-handed backhand gives a longer swing and wider angles. If you lack power or need a steadier paddle face, use two hands with a slightly shorter swing.
 
-In singles, the Drive should mainly aim at the opponent's defense gap, and the gesture should be as small as possible, in order to prevent the opponent from predicting easily.
+In doubles, aim between the opponents, at gaps where they must play the ball low, or at their feet. For targets when attacking the body, see [Section 6.4](06_dink.md). In recreational or social play, do not aim at the head, the shoulder, or a player who is in the air; use placement and pace to force errors.
+
+In singles, aim mainly for open court and keep the motion compact so the opponent cannot read it early.
 
 ## 8.4 Common Errors and Corrections
 
 | Error | What happens | Correction |
 |---|---|---|
-| Excessive net clearance | The opponent can attack the volley | Contact in front and control the trajectory rather than swinging harder |
-| Arm-only swing | Power and control vary | Sequence the legs, trunk, shoulder, and arm |
-| Poor position | Balance is uneven | Move to the side and slightly behind the ball before turning |
-| Looking away | Off-center contact increases | Track the bounce through contact |
-| Contact too late | The stroke loses efficiency | Prepare earlier and contact before the ball passes the body |
+| Ball too high over the net | The opponent volleys it easily | Contact in front near the top of the bounce, with a steady paddle face, and control the arc |
+| Arm-only swing | Power is low and the motion inconsistent | Push off and turn first, then the arm: legs → hips → shoulder → arm |
+| Poor position | Balance is lost at contact | Set up to the side of and slightly behind the ball, and finish turning before you hit |
+| Looking away | Contact misses the sweet spot | Track the ball through the bounce until it meets the paddle |
+| Contact too late | The ball has dropped or crowds your body, and power is lost | Read the ball early, prepare as it rises, and hit near the top of the bounce |
 
 ## 8.5 Training Methods
 
-The Drive can be trained through the following steps:
+**Beginner (Weeks 1–2)**:
 
-* Multi-ball practice: The assistant staff throws the ball to the hitting player, and the player hits the ball into the designated target area after it bounces up, and the ball should not go too high over the net. There should be no less than 50 consecutive draws each time, and no less than 10 sets of exercises every day. You can practice hitting the ball to different positions on the court later.
-* Returning practice: The assistant staff and players practice driving the ball together. First practice at a fixed location, and then free practice with a larger area. There should be no less than 50 consecutive draws each time, and no less than 10 sets of exercises every day.
-**Advanced Practice Drills:**
+* Multi-ball drill: A partner tosses balls to a fixed spot. Let each one bounce and drive it from in front of your body, low over the net. Do 3 sets of 30 a day, focusing on contact point and body turn.
 
-* **Drive on the move**: Partner randomly feeds balls to left and right sides. Player moves to position before hitting the drive. Focus on getting set before striking, not hitting while running. 20 balls per set, 3 sets daily.
-* **Power gradient drill**: Hit to the same target at 50%, 70%, and 90% power. Feel the difference in ball control at varying intensities—develop the ability to dial power up and down at will.
-* **Drive and follow**: After hitting a baseline drive, immediately advance 2-3 steps toward the net, simulating the match rhythm of driving then approaching.
-* **Competitive baseline rally**: Two players rally drives from the baseline. One attacks, the other defends. Switch roles every 5 balls. The defender focuses on resetting fast drives into drops or lobs.
+**Intermediate (Weeks 3–4)**:
+
+* Varied feeds: The partner tosses balls to different spots (front and side, straight ahead, behind and side). Adjust your position and drive to a target area. Do 4 sets of 40 a day.
+
+**Advanced (Week 5 and beyond)**:
+
+* Drive rally: Two players drive back and forth, first to a fixed spot and then anywhere. Do 2 sets of 50 a day. Play one practice match a week to work on timing.
+
+**Match-play drills**:
+
+* **Drive on the move**: A partner feeds balls randomly to the left and right. Get into position before you hit instead of hitting on the run. Do 3 sets of 20 a day.
+* **Power steps**: Hit to the same target at 50%, 70%, and 90% power and feel how control changes.
+* **Drive and follow**: After a baseline drive, move 2–3 steps toward the net at once, as you would in a match.
+* **Attack and defend**: Two players rally drives from the baseline, one attacking and one defending, and switch every 5 balls. The defender works on resetting fast drives into drops or lobs.

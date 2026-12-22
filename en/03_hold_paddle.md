@@ -2,9 +2,7 @@
 
 > **Recommended Level**: 2.0+ · Your very first lesson — build correct grip and power habits from scratch
 
-Holding the paddle to hit the ball with power correctly is the most fundamental skill of learning to play pickleball. Players should be able to hit the ball with different power, speed, placement and spin in the correct way.
-
-Using a wrong way of holding paddle or generating force will restrict the improvement of the player's level and easily bring injuries.
+Your grip and the way you generate power determine how well you can control the ball's power, speed, placement, and spin. Poor habits limit your progress and raise the risk of injury.
 
 ## 3.1 Hold Paddle
 
@@ -12,62 +10,56 @@ The paddle handle has eight flat sides, called bevels. In the diagram, find the 
 
 ![Common Paddle Holding Styles](../_images/hold-paddle-en.svg)
 
-The characteristics of the various styles are summarized as follows:
+The descriptions below are for right-handed players. If you are left-handed, reverse left and right, and use bevels 8, 7, and 6 in place of 2, 3, and 4.
 
-* **Continental Style**: The V points toward bevel 1, which is similar to a handshake or hammer-holding position. When holding with the right hand, the paddle's forehand surface will face to the left after straightening the arm. Continental style makes it easy to hit the ball with either forehand or backhand, and switch quickly between them. But it is not conducive to creating strong friction. This style can be adopted in most situations in the game.
-* **Eastern Style**: The V points toward bevel 2. When holding with the right hand, the paddle's forehand surface will face slightly to the lower left after straightening the arm. Compared with the continental grip, the eastern style can generate more topspin movements by the forehand, which can be used in the drive or drop by forehand.
-* **Semi-Western Style**: The V points toward bevel 3. When holding with the right hand, the paddle's forehand surface will face to the lower left after straightening the arm. The semi-western grip can produce more topspin with larger hitting range by the forehand than the eastern grip, but it is difficult to hit the ball from backhand or generate backspin. This style can be used in the drive from backcourt or volley in the front-court by the forehand.
-* **Western Style**: The V points toward bevel 4, the so-called lucky cat grip. When holding with the right hand, the paddle's forehand surface will face towards the ground after straightening the arm. The Western grip is an extreme grip that gives up the backhand, and is rarely used in pickleball games except occasional usage in smash in the front-court by forehand.
+* **Continental**: The V points toward bevel 1, as if you were holding a hammer. With the arm straight, the forehand face points left. It gives good power on both sides and lets you switch quickly between them, so it suits most situations, but it is not ideal for heavy topspin.
+* **Eastern**: The V points toward bevel 2, as if you were shaking hands with the handle. With the arm straight, the forehand face points slightly down and to the left. It produces forehand topspin more easily than the continental grip and is often used for forehand drives, dinks, and drops.
+* **Semi-western**: The V points toward bevel 3. With the arm straight, the forehand face points down and to the left. It gives more forehand topspin, but makes backspin difficult and the switch to the backhand slow. It is mostly used for forehand drives from the backcourt.
+* **Western**: The V points toward bevel 4. With the arm straight, the forehand face points at the ground. This grip all but gives up the backhand, and apart from an occasional forehand put-away at the net, it is rarely used in matches.
 
-Generally, the continental grip and eastern grip are recommended as the base grips, and fine-tuning can be made according to the specific situation.
+Use the **continental** and **eastern** grips as your base, and make small adjustments for different shots.
 
-> **Two-Handed Backhand Trend**: In recent years, an increasing number of professional players have adopted the two-handed backhand in pickleball (similar to the two-handed backhand in tennis). It provides greater stability and power, especially for backhand drives and lobs. However, it sacrifices some reach and net flexibility. Players with a tennis or badminton two-handed backhand background can continue using it in pickleball. Beginners are recommended to master single-handed backhand fundamentals first, then decide whether to develop a two-handed backhand based on personal preference.
+> **Two-handed backhand**: More and more professionals use a two-handed backhand. It is more stable and powerful, especially for backhand drives and lobs, but it reduces your reach and is less agile at the net. Players with a tennis two-hander can keep using it. Beginners should learn the one-handed backhand first, then decide whether to add the second hand.
 
 ![Ready Position](../_images/ready-position.jpg)
 
-After hitting the ball, players should immediately return to their ready position, keeping the paddle in front of them. Hold the paddle with your paddle hand, and the fingers of your non-racquet hand should lightly touch the surface of the paddle.
+After each shot, return to the ready position at once: paddle in front of your body, with the fingers of your other hand resting lightly on the paddle face.
 
-When holding the paddle, your palm should be relaxed, with the palm of your hand empty. A 3 out of 10 is sufficient for the ready position. The player should maintain a relaxed yet steady position, and a steady yet restrained grip. At the moment of hitting the ball, apply a firm grip to maintain a stable paddle face.
+Keep your grip relaxed, with a little space in your palm. If your maximum grip is 10, use about 3 in the ready position, then firm up at contact to keep the face steady.
 
-For a forehand drive or dink, try an eastern grip with your fingers around the handle. Some players rest the index finger on the paddle face for a backhand dink to feel its angle. Keep the finger on the handle during basic drills so you can switch shots freely.
+For a forehand drive or dink, try an eastern grip. Some players rest the index finger on the paddle face for a backhand dink to feel its angle. In basic drills, keep all your fingers on the handle so you can switch shots freely.
 
-When using the backhand, you can use a continental grip and place your thumb on bevel 7 (the upper wide side of the handle) to assist with power and keep the paddle stable.
+For a backhand, you can use a continental grip with your thumb on bevel 7 (the wide side of the handle) to add power and steady the face.
 
 ## 3.2 Hit the Ball
 
-Players should keep their body facing the incoming ball at all times, and place the paddle in front of their chest (the head of the paddle can be pointed straight up ahead or slightly to the backhand), be ready to hit the ball.
+As you wait for the ball, face it and hold the paddle in front of your chest, with the tip pointing straight ahead or slightly toward your backhand side. The holes in a pickleball make spin less effective than in tennis or table tennis, but you can still create spin with the paddle angle and a brushing motion, so keep your contact point and paddle angle consistent.
 
-A pickleball's perforated surface produces less spin than a tennis or table tennis ball, but you can still generate effective spin through paddle-face angle and friction. Consistent contact position and paddle-face control are therefore essential.
+Try to hit the ball with the sweet spot, which gives a more reliable direction and wastes less power. On drives and attacking volleys, firm your grip at contact so the face does not wobble. On dinks and resets, stay relaxed to absorb the ball's pace. After contact, keep the paddle moving toward your target instead of stopping abruptly.
 
-First, hit the ball with the sweet spot of the paddle, which guarantees the ball's flight direction is the same with paddle surface, and the power will be transferred to the ball efficiently. Hitting the ball from the non-sweet spot will cause the reduction of power and the instability of the ball; secondly, the paddle should be held tightly when the ball is hit, to make sure that the power is stably transmitted to the ball. In addition, after hitting the ball, your arm should continue to follow through in the direction of the ball's flying to ensure that the ball can be sent stably.
-
-In order to learn how to hit the ball accurately, always pay attention to the incoming ball and track the ball with your eyes. Once mastered, you can focus partly on the opposing player's position, and partly on hitting the ball. At the same time, you can anticipate the opponent's possible return and moves.
-
-From practices, the players should be able to feel and understand how to use appropriate power, speed, placement and spin when hitting the ball.
+Watch the ball all the way to contact. With experience, you can check your opponents' positions and anticipate their replies between shots, but keep your eyes on the ball when you hit.
 
 ## 3.3 Use Power
 
-The source of power in pickleball comes from the legs rather than the arms, which may seem surprising. However, if you have ever tried playing on an ice rink, you would realize how difficult it is to generate power.
+Most of your power comes from the legs and trunk, not just the arm.
 
-Take a forehand stroke as an example, assuming a right-handed grip. When preparing to hit the ball, the body turns to the right, with the weight centered on the right foot. The right leg pushes off the ground forcefully, the hips move forward, and the waist rotates accordingly, driving the arm through the swing. At this moment, the power generated by pushing off the ground and rotating the waist is transmitted through the arm to the paddle. Upon contact with the ball, the forearm tightens, and the fingers grip the paddle firmly, further enhancing the striking force and stabilizing the paddle's direction. Ultimately, the power generated by the entire body is transferred to the ball, sending it forward. During this process, the body moves forward, shifting the weight from the right foot to the left foot.
+Take a right-handed forehand drive. As you prepare, turn your body to the right with your weight on the right foot. Push off the right leg, drive the hips forward, and let the rotation of your waist bring the arm and paddle through. At contact, firm the forearm and fingers to pass that force to the ball and steady the face, while your weight moves from the right foot to the left.
 
-In terms of sequence, you need to engage the feet, legs, waist, torso, shoulders, upper arm, forearm, and hand in turn, progressively adding force and ultimately transmitting the combined power to the paddle.
+The force travels in order through the feet, legs, waist, torso, shoulders, upper arm, forearm, and hand, and finally into the paddle.
 
-It is important to keep all parts of the body (especially the arms and fingers) relaxed before hitting the ball, tightening explosively at the moment of impact, and then naturally relaxing again after the hit. By transitioning from relaxation to tension, you can generate significant power with minimal movement.
+Keep the arm and fingers relaxed before the shot, firm them at contact, and relax again afterward. This lets a compact swing produce enough power.
 
-In situations such as dink or volley, you do not need to use the motions from legs or body, but the principle is the same. You still need to generate the power by tightening your fingers, and the power comes from the body.
+Dinks and volleys at the net do not need a full leg drive, waist turn, and swing. They still need a stable base in the legs and trunk; do not rely on the wrist alone.
 
 ## 3.4 Common Errors and Corrections
 
-* **Grip too tight**: Tension in the hand and forearm reduces control. Relax during preparation and firm the grip only enough to stabilize the face at contact.
-* **Unstable paddle face**: An excessively closed face sends the ball low; an excessively open face sends it high. Track the bounce and adjust with small changes rather than a fixed angle for every shot.
-* **Arm-only power**: Use the legs and trunk to support the stroke instead of forcing the ball with the arm.
-* **Poor contact height**: Move the feet so contact occurs in a comfortable zone in front of the body.
-* **No natural follow-through**: Let the paddle continue smoothly toward the intended path instead of stopping abruptly at contact.
+* **Grip too tight**: A tense hand and forearm make the shot stiff and can lead to overuse injury. Use about 3 out of 10 in the ready position, and firm up only enough at contact.
+* **Wrong paddle angle**: A face tilted too far down (closed) sends the ball into the net; one tilted too far up (open) sends it too high. Make small adjustments for the height of the ball and your target instead of using one fixed angle.
+* **Arm-only power**: The shot is weak and tires you quickly. Set your feet, then push off and turn so the force travels from the ground up.
+* **Poor contact point**: Move your feet so you hit bounced balls in front of you at about waist height. For a high ball, turn sideways, raise the paddle, and hit it in front of your head.
+* **No follow-through**: Stopping the paddle at contact makes direction and power unreliable. Let it continue naturally toward the target.
 
 ## 3.5 Daily Trainings
-
-Here is a tiered progression of drills for building hitting ability:
 
 ### Beginner
 
@@ -77,28 +69,24 @@ Here is a tiered progression of drills for building hitting ability:
 
 ### Intermediate
 
-* Leg-drive, waist-rotation, and full swing: 30 reps × 5 sets
+* Leg-drive, waist-rotation, and full swing: 20 reps × 3 sets
 * Paddle ball-bouncing with rhythm changes: 100 reps × 3 sets
-* Forehand/backhand multi-ball hitting: 30 reps × 5 sets
+* Forehand/backhand fed-ball hitting: 25 reps × 4 sets
 
 ### Advanced
 
-* Explosive leg-drive and waist-rotation swings: 50 reps × 10 sets
-* Paddle ball-bouncing (varied pace and contact points): 150 reps × 4 sets
-* Multi-ball hitting with footwork movement: 50 reps × 10 sets
+* Fast leg-drive and waist-rotation swings: 10 reps × 4 sets
+* Paddle ball-bouncing (varied pace and contact points): 100 reps × 3 sets
+* Fed-ball hitting with footwork: 20 reps × 5 sets
 
-Consistent long-term training produces steady improvement. Take adequate rest to avoid overuse fatigue or injury.
+Rest fully between sets. End a set when your form starts to break down, and stop if you feel pain.
 
 ## 3.6 Footwork Awareness: Get in Position Before You Hit
 
-Before diving into the various stroke techniques in the following chapters, there is one core principle to internalize: **move into position first, then execute the stroke**.
+For every technique in the chapters that follow, **move into position first, then hit**. Beginners often stand still and wait for the ball to reach them, so contact comes too close to the body or too late.
 
-Every stroke technique — whether serving, dinking, or volleying — relies on your body being in the right position. No matter how perfect your hand technique is, you cannot hit a quality shot if your feet are not set. The most common mistake among beginners is "standing still and swinging": waiting for the ball to come to you rather than actively moving to the optimal hitting position.
+* **Before the shot**: Use small adjustment steps so you can hit the ball in front of you.
+* **During the shot**: Stop, keep your knees slightly bent, and stay balanced.
+* **After the shot**: Return to a sensible court position at once and prepare for the next shot.
 
-As you practice each technique in the subsequent chapters, always keep this awareness in mind:
-
-* **Before the shot**: Use small adjustment steps to position yourself so your body faces the incoming ball.
-* **During the shot**: Stay balanced with knees slightly bent, and execute the stroke within your comfortable hitting zone.
-* **After the shot**: Immediately recover to a sensible court position to prepare for the next shot.
-
-A comprehensive guide to footwork is provided in [Chapter 12](12_footwork.md), but start building this "position first, hit second" mindset right now.
+For a full guide to footwork, see [Chapter 12](12_footwork.md).

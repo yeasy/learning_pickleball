@@ -1,28 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="850" viewBox="0 0 760 850" role="img" aria-labelledby="title desc">
-  <title id="title">Volley placement</title>
-  <desc id="desc">The shaded areas mark the open corners, the middle, the low body line and the deep court. The two dots represent opponents.</desc>
-  <rect width="760" height="850" rx="18" fill="#eff6f5"/>
-  <g transform="translate(56 51)">
-    <rect width="340" height="748" fill="#245b8e"/>
-    <path d="M0 255H340V493H0Z" fill="#177362"/>
-    <path d="M0 493H340V748H0Z" fill="#103c68"/>
-    <path fill="#ffcb81" d="M0 0H114L0 139ZM340 0H226L340 139ZM0 748H114L0 609ZM340 748H226L340 609Z"/>
-    <rect x="143" width="54" height="374" fill="#f9df53"/>
-    <ellipse cx="247" cy="263" rx="40" ry="92" fill="#d14f42"/>
-    <path d="M0 0H340V748H0ZM170 0V255M0 255H340M0 493H340M170 493V748" fill="none" stroke="white" stroke-width="4"/>
-    <g fill="#0d2439" stroke="white" stroke-width="3">
-      <circle cx="93" cy="147" r="13"/><circle cx="247" cy="147" r="13"/>
-    </g>
-    <path d="M-18 374H358" stroke="#0a253f" stroke-width="11"/>
-    <path d="M-18 374H358" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
-  </g>
-  <g font-family="Arial, sans-serif" font-size="26" fill="#123754">
-    <rect x="446" y="83" width="27" height="27" rx="4" fill="#ffcb81"/><text x="489" y="106">Open corners</text>
-    <rect x="446" y="150" width="27" height="27" rx="4" fill="#f9df53"/><text x="489" y="173">Middle</text>
-    <circle cx="459" cy="230" r="13" fill="#0d2439"/><text x="489" y="239">Opponents</text>
-    <rect x="446" y="284" width="27" height="27" rx="4" fill="#d14f42"/><text x="489" y="307">Low body line</text>
-    <text x="446" y="434">Net</text>
-    <rect x="446" y="594" width="27" height="27" rx="4" fill="#103c68"/><text x="489" y="617">Deep court</text>
-    <rect x="446" y="742" width="27" height="27" rx="4" fill="#ffcb81"/><text x="489" y="765">Open corners</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Four volley targets</title>
+<desc id="d">A1 volleys at the net. All four targets are on the opponents’ side: deep, the open side, at a player’s feet and between the two players.</desc>
+<rect width="720" height="612" fill="#FFFFFF"/>
+<rect x="92.0" y="42.0" width="240.0" height="528.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="92.0" y="222.0" width="240.0" height="168.0" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<rect x="108.8" y="49.2" width="206.4" height="45.6" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="191.6" y="120.0" width="40.8" height="78.0" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="272.0" y="229.2" width="45.6" height="57.6" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="248.0" y="154.8" width="48.0" height="27.6" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="93.0" y="43.0" width="238.0" height="526.0" rx="0" fill="none" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="223.0" x2="332.0" y2="223.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="222.0" x2="212.0" y2="42.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="389.0" x2="332.0" y2="389.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="390.0" x2="212.0" y2="570.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="80.0" y1="306.0" x2="344.0" y2="306.0" stroke="#161616" stroke-width="3.0" />
+<rect x="74.6" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="342.2" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<text x="70.0" y="261.0" font-size="12" text-anchor="end" fill="#525252">Non-volley</text>
+<text x="70.0" y="276.0" font-size="12" text-anchor="end" fill="#525252">zone</text>
+<text x="70.0" y="345.0" font-size="12" text-anchor="end" fill="#525252">Non-volley</text>
+<text x="70.0" y="360.0" font-size="12" text-anchor="end" fill="#525252">zone</text>
+<text x="70.0" y="310.0" font-size="12" text-anchor="end" fill="#525252">Net</text>
+<path d="M150.8 391.2L163.7 87.2" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164.0 79.2L159.6 89.0L167.6 89.4Z" fill="#0F62FE"/>
+<path d="M155.6 392.4L205.4 174.6" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M207.2 166.8L201.1 175.7L208.9 177.4Z" fill="#0F62FE"/>
+<path d="M161.6 394.8L259.1 178.9" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262.4 171.6L254.6 179.1L261.9 182.4Z" fill="#0F62FE"/>
+<path d="M165.2 399.6L283.4 268.7" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M288.8 262.8L279.1 267.5L285.1 272.9Z" fill="#0F62FE"/>
+<circle cx="152.0" cy="408.0" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="152.0" y="412.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="272.0" cy="408.0" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="272.0" y="412.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<circle cx="135.2" cy="135.6" r="13" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.8" />
+<text x="135.2" y="140.2" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B2</text>
+<circle cx="272.0" cy="135.6" r="13" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.8" />
+<text x="272.0" y="140.2" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B1</text>
+<circle cx="194.0" cy="72.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="194.0" y="76.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<circle cx="303.2" cy="244.8" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="303.2" y="249.2" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<circle cx="284.0" cy="168.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="284.0" y="172.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
+<circle cx="212.0" cy="134.4" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="212.0" y="138.8" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">4</text>
+<circle cx="393.5" cy="91.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="95.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<text x="411.0" y="96.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Deep</text>
+<text x="411.0" y="116.0" font-size="13" text-anchor="start" fill="#525252">Near the baseline. If they are back there,</text>
+<text x="411.0" y="135.0" font-size="13" text-anchor="start" fill="#525252">aim at their feet.</text>
+<circle cx="393.5" cy="166.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="170.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<text x="411.0" y="171.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Open space</text>
+<text x="411.0" y="191.0" font-size="13" text-anchor="start" fill="#525252">Angle the ball away from them, but not</text>
+<text x="411.0" y="210.0" font-size="13" text-anchor="start" fill="#525252">too close to the sideline.</text>
+<circle cx="393.5" cy="241.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="245.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
+<text x="411.0" y="246.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Low at the body</text>
+<text x="411.0" y="266.0" font-size="13" text-anchor="start" fill="#525252">Aim at the feet or the paddle-side hip.</text>
+<text x="411.0" y="285.0" font-size="13" text-anchor="start" fill="#525252">Avoid the head, neck and shoulders.</text>
+<circle cx="393.5" cy="316.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="320.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">4</text>
+<text x="411.0" y="321.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">The middle</text>
+<text x="411.0" y="341.0" font-size="13" text-anchor="start" fill="#525252">The gap between partners causes confusion.</text>
+<circle cx="396.0" cy="540.0" r="7" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6" />
+<text x="416.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">Your side</text>
+<circle cx="514.0" cy="540.0" r="7" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.6" />
+<text x="534.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">Opponents</text>
+<path d="M384.0 563.0L401.0 563.0" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M409.0 563.0L399.0 559.0L399.0 567.0Z" fill="#0F62FE"/>
+<text x="416.0" y="567.3" font-size="12" text-anchor="start" fill="#525252">Your shot</text>
+<rect x="503.0" y="556.0" width="23.0" height="14.0" rx="3" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<text x="534.0" y="567.3" font-size="12" text-anchor="start" fill="#525252">Target area</text>
 </svg>

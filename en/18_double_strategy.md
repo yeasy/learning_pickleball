@@ -1,175 +1,180 @@
 # Chapter 18 Doubles Game Strategies
 
-> **Recommended Level**: 3.0+ · Start building a tactical system at 3.0-3.5; also the decisive differentiator at advanced levels — systematic study of teamwork and tactics
+> **Recommended Level**: 3.0+ · Start building a tactical system at 3.0-3.5; in high-level play, teamwork and tactics often decide the match
 
-Doubles is the most common game format in pickleball, and its key is efficient collaboration between both partners.
+Doubles is the most common format in pickleball, and the key to it is close cooperation between partners.
 
 > **Related technique chapters**: [Dink](06_dink.md), [Drop](07_drop.md), [Drive](08_drive.md), [Volley](09_volley.md), [Net Battle](14_net_battle.md), [ATP](15_atp.md), [Erne](16_erne.md)
 
 ## 18.1 Basic Process
 
-The main process of doubles is divided into two stages: a) **Move from the backcourt to the NVZ**, and b) **Battle near the net**.
+A doubles rally has two main stages: **moving from the backcourt to the net** and **the exchange at the net**.
 
-Suppose the two teams are A and B, respectively, including two players A1, A2, B1, B2.
+Suppose the two teams are A and B, with players A1 and A2, and B1 and B2.
 
-A1 is serving, and B2 is standing in front of the net, as shown in the figure.
+When A1 serves, B2 stands at the net, as shown in the figure.
 
-![Serve in Doubles Games](../_images/double-serve.png)
+![Serve in Doubles Games](../_images/double-serve-en.svg)
 
-A1 serves the ball to the diagonal opponent B1. B1 tries to return the ball to the baseline of team A, and at the same time, B1 follows the ball to run to the net.
+A1 serves diagonally to B1. As the receiver, B1 tries to return the ball near team A's baseline and follows it to the net.
 
-![Return in Doubles Games](../_images/double-return.png)
+![Return in Doubles Games](../_images/double-return-en.svg)
 
-At this moment, two players of team B are in front of the net to try attacking, and two players of team A are in the backcourt.
+Both players on team B are now at the net, ready to volley, while both players on team A are in the backcourt.
 
-Assuming A2 will hit the third shot, A1 takes a step forward and prepares to go to the net, while observing the third shot. A2 hits the third shot by dropping the ball, and A2 follows the ball to go to the net at the same time. Now the phase of going to the net ends.
+Suppose A2 is about to hit the third shot. A1 takes a step forward and gets ready to approach while watching how the third shot turns out. A2 hits a drop and follows the ball to the net. The **approach stage** is complete.
 
-![Drop in Doubles Games](../_images/double-drop.png)
+![Drop in Doubles Games](../_images/double-drop-en.svg)
 
-Now, the players of team A and B are both in front of the net, and the game enters the most critical **net-rally phase**.
+All four players are now at the net, and the rally enters the **net exchange**.
 
-Usually players use the Dink technique to mobilize the opponents, and try to create attack opportunities. Because only the serving team can get a point in the rally, they should be more aggressive to try to attack.
+Both sides mainly use dinks to move their opponents and look for a chance to attack. Under traditional scoring, only the serving side can score (4.A), so it often looks for attacks more actively.
 
-Assuming that A1 returns the ball too high, B1 gets the opportunity and takes the initiative to attack. The two sides enter the fast volley interaction. One party can return to the rally at the net again by taking the initiative to Dink.
+Suppose A1 returns the ball too high and B1 takes the chance to attack. The teams may then trade fast volleys, and either side can hit a dink to return to the net exchange.
 
-![Dink in Doubles Games](../_images/double-dink.png)
+![Dink in Doubles Games](../_images/double-dink-en.svg)
 
-Assuming that the return quality by the team A is not good and the ball is pushed to the backcourt by the team B, at this time, the team A should try to go back to the net again by dropping the ball. The team B suppresses the team A players in the backcourt by giving long balls in succession, and try to find opportunities to volley to score.
+Suppose team A's shot is weak and team B pushes them into the backcourt. Team A should use drops to try to get back to the net. Team B keeps the ball deep to hold team A back and looks for a volley or other chance to score.
 
-There are two important steps in the doubles games.
+Two phases matter most in doubles.
 
-One is the third shot, which decides whether the players can go to the net safely. For the serving side, if there is no high-quality third shot, they will be suppressed at the back court, and it will be difficult to have a chance to earn score in the following rounds. The third shot can be driving the ball (more offensive) or dropping to the net (more defensive). The fourth shot should try to keep the opponent in the backcourt. If you can volley, try to volley directly, and pay attention to the return route to avoid the opponent's poach. If you can't volley, wait for the ball to bounce off the ground and hit a higher-quality dink.
+The first is **the third and fourth shots**. The third shot decides whether the serving side can get to the net safely. It can be a drive (more offensive) or a drop (more transitional). If it is weak, the serving side will be held in the backcourt. The fourth shot should keep the opponents back. Volley it if you can, and choose a path that avoids a poach. If you cannot volley, let the ball bounce and hit a good dink.
 
-The other pattern is a rally at the net. Both teams look for a ball they can attack to force their opponents back. Any side will be at a big disadvantage when suppressed to the backcourt. If the ball is returned too high from back court, it is easy for the opponent to smash the ball from near the net and score directly.
+The second is **the net exchange**. Both sides look for a ball to attack or try to push the opponents back. A side pinned in the backcourt is at a disadvantage, and a ball returned too high from there is easy to put away.
 
-It should be noted that the Dinking in front of the net usually is using the diagonal direction or to the middle. Watch out for the opponent’s ATP attack when the ball lands close to the sideline. Be careful to defend the opponent's Erne attack when the ball is passing the net near its side.
+Most dinks at the net should go crosscourt or to the middle. When the ball lands close to the sideline, watch for the opponents' ATP. When it crosses the net high and near the sideline, watch for an Erne.
 
 ## 18.2 Key Points
 
-In doubles, the cooperation of the players is often more important than the individual ability. The two players should play as a whole, rather than simply each player responsible for half of the court.
+In doubles, teamwork often matters more than individual ability. The two partners should train tactically as a unit rather than each looking after half of the court.
 
-Typically, one of the two players should be the **dominant attacker** (usually the stronger player, such as the male player in mixed doubles) who handles most of the offense, and the other should be the **controller**, who covers gaps and helps create attack opportunities.
+Typically, the stronger player is the **dominant attacker**, who handles most of the offense. The other is the **controller**, who covers gaps and helps create attacking chances.
 
-**Dominant Attacker and Controller Coordination**:
+**How the dominant attacker and controller work together**:
 
-* The dominant attacker actively handles most incoming balls and looks for attack opportunities;
-* When the dominant attacker attacks, the controller holds position at the net (near the NVZ line), ready to volley the opponent's return or cover open gaps;
-* The controller resets opponent attacks and avoids giving away easy attackable balls;
-* Both partners communicate verbally ("Mine!" / "Yours!") to clarify coverage and prevent confusion on middle balls.
+* The dominant attacker handles most incoming balls and looks for chances to attack, covering 2/3 of the court or even more;
+* When the dominant attacker attacks, the controller stays near the NVZ line, ready to volley the reply or cover open gaps;
+* The controller resets the opponents' attacks, avoids giving them easy balls, and guards the sideline on their own side;
+* Both partners call the ball ("Mine!" / "Yours!") to prevent confusion on shots down the middle.
 
-In addition, both teams should try to direct shots toward the opponents' controller. When there is no clear attack opportunity, prioritize shot quality rather than giving the opponents an opening.
+Other points to remember:
 
-* Positioning: try to stay near the net to hit the ball, and try to keep the opponents in the back court. The dominant attacker should cover at least 2/3 of the court, while the controller should pay attention to protect the sideline on his/her side;
-* Protection of the middle ball: The middle position protection between the two players should be negotiated in time. When both can return the ball well, the forehand player or the higher skill level player should have the priority to return.
-* Protection of the backcourt ball: The backcourt ball should be handled by the one close to the backcourt or the one with faster footwork to catch the ball.
+* **Positioning**: Play at the net whenever you can, and try to keep the opponents in the backcourt;
+* **Target**: Direct shots toward the opponents' controller. When there is no clear chance to attack, focus on shot quality and do not hand the opponents an opening;
+* **Middle balls**: Agree in advance on who takes balls between you. Usually it is the player with the forehand or the stronger player;
+* **Deep balls**: The player closer to the backcourt, or the one with faster footwork, takes them.
 
 ## 18.3 Offensive Third Shot: Shake and Bake
 
-Traditional strategy favors the third-shot drop for safe transition to the net. However, in modern professional play, the offensive third shot (Shake and Bake) has become increasingly common.
+Traditional strategy favors the third-shot drop for a safe transition to the net. Third-shot drives have become much more common in professional play: in the [doubles finals of the first five PPA tournaments of the season](https://www.ppatour.com/third-shot-drives-are-on-the-rise/), they rose from 38% of third shots in 2023 to 51% in 2024. A drive combined with a fast approach by the partner is the offensive third shot known as the Shake and Bake.
 
 ### Strategy Overview
 
-The offensive third shot consists of two parts:
-*   **Shake (Drive)**: One player hits a fast, powerful third-shot drive, targeting the return player or the gap between opponents;
-*   **Bake (Poach Volley)**: Simultaneously, the partner rushes to the net to intercept the opponent's defensive return.
+The offensive third shot has two parts:
+
+* **Shake (drive)**: One player hits a fast, powerful third-shot drive at the returner or between the two opponents;
+* **Bake (attacking volley)**: At the same time, the partner rushes to the net to volley the opponents' defensive reply.
 
 ### When to Use
 
-*   When the opponent's return is poor—high or long;
-*   When your team has strong driving ability and the opponents have weak defense;
-*   When you want to break the opponent's rhythm and actively seek points;
-*   **When not to use**: When the opponents defend well and your partner is not in a strong net position, forcing a Shake and Bake invites a counter-attack. Transition with a conservative third-shot drop instead.
+* When the opponents' return is weak, either high or short;
+* When your team drives well and the opponents defend poorly;
+* When you want to break the opponents' rhythm and go for the point.
+
+Avoid it when the opponents defend well or your partner cannot get to the net in time. You invite a counterattack that puts you on the defensive or costs the point outright. Use the more consistent third-shot drop instead.
 
 ### Technique
 
-*   The driving player should hit a fast, low drive, targeting the opponent's feet or the middle gap;
-*   The volleying partner should rush to the net simultaneously, ready to intercept;
-*   If the opponent successfully defends, be prepared to reset into a dinking rally;
-*   **Consequences of failure**: A failed Shake and Bake often costs the point or puts your team on the defensive, so use it selectively when you have a clear opening or pace advantage;
-*   **Fallback option**: Against strong defenders, revert to a standard third-shot drop for higher consistency.
+* The driving player hits a fast, low drive, preferably at the opponents' feet or between them;
+* The volleying partner moves up quickly as the drive is hit, ready to volley;
+* If the opponents defend successfully, be ready to reset into a dinking rally.
 
 ## 18.4 Mixed Doubles Strategy
 
-In mixed doubles, the skill gap between male and female players requires thoughtful division of responsibilities.
+In mixed doubles, divide the roles by the two players' actual abilities. Usually the player with the stronger movement and attack (often the man) is the dominant attacker and the other is the controller. If the strengths are reversed, swap the roles.
 
 ### Positioning Principles
 
-*   **Male Player as Dominant**: Responsible for 2/3 or more of the court, actively handling most attacks and middle balls;
-*   **Female Player as Controller**: Responsible for sideline defense, resetting the opponent's attacks, and creating offensive opportunities;
-*   **Protect the Female Player**: Opponents typically target the female player, so the male player should actively cover and protect.
+* **Dominant attacker**: Covers 2/3 of the court or more and handles most attacks and middle balls;
+* **Controller**: Defends the sideline, resets the opponents' attacks, and creates chances to attack;
+* **Covering**: Opponents usually target the controller, so the dominant attacker should actively cover.
 
 ### Offensive Strategy
 
-*   **Target the Defensively Weaker Side**: Create more pressure on the opponent who is less stable defensively. This applies to mixed doubles and to any pairing with an ability gap;
-*   **Move the Stronger Defender**: Use wide-angle shots to move the opponent's stronger defender, creating opportunities to attack the weaker side;
-*   **Middle Ball Coordination**: Middle balls should be handled primarily by the player with stronger court coverage to avoid confusion.
+* **Target the weaker defender**: Put more pressure on that side. This applies to any doubles pairing with an ability gap;
+* **Move the stronger defender**: Use wide-angle shots to pull the stronger defender out of position and open up the weaker side.
 
 ### Defensive Strategy
 
-*   **Female Player Prioritizes Resets**: When under pressure, the female player should focus on stable resets rather than forcing attacks;
-*   **Male Player Covers Actively**: When the female player is pulled wide, the male player should quickly cover;
-*   **Communication**: Use verbal calls to clarify who takes the ball, avoiding both players going for or leaving the same ball.
+* **The controller resets first**: Under pressure, focus on steady resets rather than forcing attacks;
+* **The dominant attacker covers**: When the controller is pulled out of position, quickly fill the gap;
+* **Communication**: Call the ball clearly so you do not both leave it or both go for it.
 
 ## 18.5 Stacking
 
-Stacking is a tactical positioning commonly used in mixed doubles and same-gender doubles, allowing both players to maintain their most advantageous court positions.
+Stacking is a common positioning tactic in mixed and same-gender doubles. It lets both players keep their most advantageous court positions.
 
 ### What is Stacking
 
-According to the rules, players must stand in their designated half during serve and return. However, after the serve/return, players can move freely. Stacking means that after serving or returning, both players quickly adjust to fixed positions (e.g., male player always on the left, female player always on the right).
+The rules fix only the positions of the server and receiver, which depend on the score (5.B.3). Their partners may stand anywhere on their own side, and after the serve and return everyone may move freely (5.B.4). So the two partners can line up on the same side before the serve or return, then move to their chosen halves once the ball is struck (for example, one player always on the left and the other always on the right). You need to stack only when the score puts the two of you on the wrong sides. Otherwise, line up normally.
+
+In this example A1 always plays the left side and A2 the right:
+
+![Three Stacking Situations](../_images/stacking-en.svg)
 
 ### Advantages of Stacking
 
-*   **Maximize Forehand Coverage**: A left-right pairing can keep both forehands in the middle; two right-handers can keep a chosen player's forehand there, strengthening middle-court protection;
-*   **Fixed Responsibilities**: Players always cover the same areas, improving coordination;
-*   **Play to Strengths**: Allows the stronger player to cover more territory.
+* **Better forehand coverage**: A left-right pairing can keep both forehands in the middle. Two right-handers can keep a chosen player's forehand there, strengthening middle-court protection;
+* **Fixed responsibilities**: Players always cover the same areas, which improves coordination;
+* **Playing to strengths**: The stronger player can cover more of the court.
 
 ### Disadvantages of Stacking
 
-*   **Longer Movement**: Players must quickly switch positions after serving/returning, consuming more energy;
-*   **Short Switching Window**: If the opponent's return is fast, there may not be enough time to complete the switch;
-*   **Potential Gaps**: Defensive gaps may appear during the switching process.
+* **More movement**: Players must switch quickly after the serve or return, which takes more energy;
+* **Short switching window**: If the opponents' reply is fast, there may not be time to complete the switch;
+* **Potential gaps**: Defensive gaps may open up during the switch.
 
 ### Executing Stacking
 
-*   **On Serve**: The server moves quickly to their target position after serving; the partner simultaneously moves in the opposite direction;
-*   **On Return**: The returner switches positions quickly after hitting the second shot; the partner moves accordingly;
-*   **Timing**: The switch should be completed before the opponent hits the ball, otherwise gaps may be exploited.
+* **On serve**: The partner stands on the same side as the server, to the outside. After serving, the server moves to the other half and the partner takes over the half the server left;
+* **On return**: The partner stands near the NVZ line on the receiver's side, close to the sideline or outside it. After returning, the receiver runs diagonally to the net in the other half, and the partner steps into the half the receiver left;
+* **Timing**: Complete the switch before the opponents hit the ball, or they can attack the gap;
+* **Order of play**: Stacking does not change the order of serving and receiving. If someone other than the correct receiver returns the serve, it is a fault, but it must be called before the next score call starts (5.C.1.c). To stop play over a wrong server, receiver, or position, do so before the return of serve is hit. After that, stopping play is a fault against you (5.C.1, 5.C.1.d).
 
 ## 18.6 Switching & Poaching
 
-Beyond Stacking, two other core tactical concepts in doubles are Switching and Poaching.
+Beyond stacking, two other core tactical concepts in doubles are switching and poaching.
 
 ### Switching
 
-Switching means temporarily swapping sides during a rally. Unlike Stacking, which is a pre-planned fixed positioning, switching is an in-rally reaction to changing situations.
+Switching means that partners temporarily swap halves during a rally. Stacking is planned in advance, while switching is usually an immediate response within the rally.
 
 **When to Switch:**
 
-* When one player is pulled out of position by a wide-angle shot, the partner covers the vacated side, naturally resulting in a switch;
-* After a lob or wide-angle shot, the closer player chases the ball while the other moves to the opposite side;
-* When current positioning is disadvantageous (e.g., both players shifted to the same side), proactively switch to rebalance.
+* When one player is pulled out of position by a wide-angle shot, the partner covers the vacated half, which naturally results in a switch;
+* After a lob or wide-angle shot, the closer player chases the ball while the other moves across to cover the open side;
+* When your positioning is poor (for example, both players have drifted to the same side), switch to rebalance.
 
 **Switching Tips:**
 
-* Always communicate verbally before switching (e.g., call "Switch!") to avoid both players moving to the same side;
-* After switching, immediately adapt to the new coverage—don't try to switch back right away;
-* Complete the switch before the opponent's next shot to avoid being caught in transition.
+* Always call the switch out loud (for example, "Switch!") so you do not both move to the same side;
+* After switching, adapt to the new coverage immediately and do not try to switch straight back;
+* Complete the switch before the opponents hit the ball so you are not caught on the move.
 
 ### Poaching
 
-Poaching means one player suddenly crosses the center line to intercept a ball that would normally be handled by their partner. It is a high-risk, high-reward offensive tactic.
+Poaching means one player suddenly crosses the centerline to intercept a ball that would normally be the partner's. It is a high-risk, high-reward attacking tactic.
 
 **When to Poach:**
 
-* When the opponent's return is high and drifting toward the middle, the net player can suddenly intercept;
-* When the opponent habitually returns to a fixed position (e.g., always hitting crosscourt), you can anticipate and poach;
-* After your partner hits a strong serve or drive, the opponent's return quality may drop—an ideal poaching opportunity.
+* When the opponents' shot is high and drifting toward the middle, the net player can step in and intercept it;
+* When an opponent habitually hits to the same place (for example, always crosscourt), you can anticipate and poach;
+* After your partner hits a strong return or drive, the opponents' next shot may be weaker, which is a good time to poach. This does not work after a serve: the serving side must let the return bounce before hitting it (10.A).
 
 **Poaching Tips:**
 
-* **Timing**: Before poaching, pick the two shots the opponent is most likely to hit; the moment their strike matches one of them, go;
-* **Be decisive**: Once you commit to a poach, don't hesitate—move quickly and strike firmly;
-* **Communicate**: Signal your partner before poaching (e.g., hand signals behind your back) so they can prepare to cover your side;
-* **Target selection**: Poach shots should target the opponent's feet or open court, not float high for a counter-attack;
+* **Timing**: Before poaching, pick the two shots the opponent is most likely to hit. The moment their strike matches one of them, go;
+* **Be decisive**: Once you commit to a poach, do not hesitate. Move quickly and strike firmly;
+* **Communicate**: Signal your partner before poaching (for example, with a hand signal behind your back) so they can prepare to cover;
+* **Target selection**: Hit poached balls at the opponents' feet or into open court, not high enough to be counterattacked;
 * **Partner coverage**: After the poacher moves, the partner must immediately shift to cover the vacated position.

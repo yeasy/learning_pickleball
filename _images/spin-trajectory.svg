@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">旋转对飞行轨迹和落地反弹的影响（示意）</title>
+<desc id="d">侧视：同样的出球速度和角度下，上旋落点最近、弹起后向前窜；下旋落点最远、弹起后减速。俯视：球拍从左向右擦球的后部，球向左偏；从右向左擦，球向右偏。</desc>
+<rect width="720" height="520" fill="#FFFFFF"/>
+<text x="20.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">侧视：出球速度和角度相同，只改变旋转</text>
+<rect x="16.6" y="172.0" width="690.2" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="173.0" y="172.0" width="238.0" height="8.0" rx="0" fill="#BFE3C7" stroke="none" stroke-width="1" />
+<line x1="16.6" y1="172.0" x2="706.8" y2="172.0" stroke="#4D5358" stroke-width="2" />
+<line x1="292.0" y1="172.0" x2="292.0" y2="122.7" stroke="#161616" stroke-width="3.5" />
+<line x1="287.0" y1="122.7" x2="297.0" y2="122.7" stroke="#161616" stroke-width="3" />
+<path d="M62.5 138.0L78.4 133.4L94.1 129.3L109.7 125.7L125.2 122.5L140.4 119.9L155.5 117.7L170.5 115.9L185.3 114.6L199.9 113.7L214.4 113.2L228.7 113.2L242.9 113.6L257.0 114.3L270.8 115.5L284.6 117.1L298.1 119.0L311.5 121.4L324.8 124.1L337.9 127.2L350.9 130.7L363.7 134.5L376.3 138.7L388.8 143.2L401.2 148.1L413.3 153.3L425.4 158.9L437.2 164.8L447.0 170.0" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M447.0 170.0L456.3 165.5L465.6 161.4L474.8 157.7L483.9 154.3L493.0 151.3L502.0 148.7L510.9 146.4L519.8 144.5L528.7 142.9L537.5 141.6L546.2 140.7L554.9 140.2L563.5 139.9L572.1 140.0L580.6 140.5L589.0 141.2L597.4 142.3L605.8 143.7L612.7 145.2" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<path d="M612.7 145.2L603.5 139.6L602.1 147.5Z" fill="#0F62FE"/>
+<circle cx="447.0" cy="170.0" r="4" fill="#0F62FE" stroke="none" stroke-width="1" />
+<path d="M62.5 138.0L78.4 133.3L94.1 129.0L109.6 125.1L124.9 121.5L140.0 118.3L155.0 115.4L169.8 112.9L184.4 110.7L198.9 108.9L213.2 107.4L227.3 106.2L241.3 105.3L255.2 104.8L268.9 104.6L282.5 104.7L295.9 105.1L309.2 105.8L322.4 106.8L335.4 108.2L348.4 109.8L361.2 111.7L373.8 114.0L386.4 116.5L398.8 119.3L411.1 122.4L423.3 125.8L435.4 129.4L447.3 133.4L459.2 137.6L470.9 142.1L482.5 146.9L494.1 151.9L505.5 157.2L516.8 162.8L528.0 168.6L531.7 170.0" fill="none" stroke="#525252" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M531.7 170.0L538.6 165.9L545.4 162.3L552.2 158.9L558.9 155.9L565.6 153.2L572.3 150.9L579.0 148.9L585.6 147.2L592.1 145.8L598.7 144.7L605.2 144.0L611.7 143.6L618.1 143.5L624.5 143.7L630.9 144.2L637.3 145.1L643.6 146.2L649.9 147.7L649.9 147.7" fill="none" stroke="#525252" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<path d="M649.9 147.7L640.9 141.7L639.3 149.6Z" fill="#525252"/>
+<circle cx="531.7" cy="170.0" r="4" fill="#525252" stroke="none" stroke-width="1" />
+<path d="M62.5 138.0L78.4 133.3L94.0 128.8L109.4 124.5L124.6 120.5L139.6 116.7L154.3 113.2L168.9 109.9L183.3 106.9L197.6 104.1L211.6 101.6L225.5 99.3L239.2 97.2L252.8 95.4L266.3 93.9L279.5 92.5L292.7 91.5L305.7 90.6L318.6 90.0L331.3 89.7L343.9 89.5L356.4 89.7L368.8 90.0L381.1 90.6L393.3 91.4L405.4 92.5L417.3 93.8L429.2 95.3L441.0 97.1L452.6 99.1L464.2 101.3L475.7 103.7L487.1 106.4L498.4 109.3L509.7 112.4L520.9 115.8L531.9 119.3L542.9 123.1L553.9 127.1L564.7 131.4L575.5 135.8L586.3 140.4L596.9 145.3L607.5 150.4L618.0 155.7L628.5 161.2L638.9 166.9L645.8 170.0" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M645.8 170.0L649.3 166.9L652.8 164.1L656.3 161.7L659.8 159.6L663.2 157.8L666.7 156.4L670.1 155.2L673.5 154.4L676.9 153.8L680.3 153.6L683.7 153.7L687.1 154.1L690.5 154.8L693.8 155.9L696.1 156.7" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<path d="M696.1 156.7L687.6 150.1L685.4 157.8Z" fill="#8A3FFC"/>
+<circle cx="645.8" cy="170.0" r="4" fill="#8A3FFC" stroke="none" stroke-width="1" />
+<circle cx="62.5" cy="138.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<text x="62.5" y="124.0" font-size="12" text-anchor="middle" fill="#525252">击球点</text>
+<text x="284.0" y="160.0" font-size="12" text-anchor="end" fill="#525252">球网</text>
+<path d="M447.0 182V189L299 197V203" fill="none" stroke="#0F62FE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="299.0" cy="218.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M288.2 214.1A11.5 11.5 0 0 1 308.4 211.4" fill="none" stroke="#0F62FE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M310.7 214.7L309.1 206.6L303.7 210.3Z" fill="#0F62FE"/>
+<text x="318.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#0F62FE">上旋</text>
+<text x="290.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">下坠快，落点最近；</text>
+<text x="290.0" y="262.0" font-size="12" text-anchor="start" fill="#525252">弹起后向前窜</text>
+<path d="M531.7 182V189L441 197V209" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="441.0" cy="218.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<text x="460.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#525252">不转</text>
+<text x="432.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">落点和反弹</text>
+<text x="432.0" y="262.0" font-size="12" text-anchor="start" fill="#525252">居中</text>
+<path d="M645.8 182V189L567 197V203" fill="none" stroke="#8A3FFC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="567.0" cy="218.0" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M577.8 214.1A11.5 11.5 0 0 0 557.6 211.4" fill="none" stroke="#8A3FFC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M555.3 214.7L562.3 210.3L556.9 206.6Z" fill="#8A3FFC"/>
+<text x="586.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#8A3FFC">下旋</text>
+<text x="558.0" y="245.0" font-size="12" text-anchor="start" fill="#525252">轨迹较平直，落点最远；</text>
+<text x="558.0" y="262.0" font-size="12" text-anchor="start" fill="#525252">弹起低、向前慢</text>
+<text x="20.0" y="223.0" font-size="12" text-anchor="start" fill="#525252">实线：飞行</text>
+<text x="20.0" y="241.0" font-size="12" text-anchor="start" fill="#525252">虚线：落地反弹</text>
+<text x="20.0" y="259.0" font-size="12" text-anchor="start" fill="#525252">圆点：落点</text>
+<line x1="20.0" y1="282.0" x2="700.0" y2="282.0" stroke="#DDE1E6" stroke-width="1" />
+<text x="20.0" y="308.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">俯视：侧旋使球路向一侧弯曲</text>
+<line x1="120.0" y1="468.0" x2="120.0" y2="336.0" stroke="#A8A8A8" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M120.0 468.0Q120.0 398.0 67.7 345.7" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62.0 340.0L66.2 349.9L71.9 344.2Z" fill="#007D79"/>
+<circle cx="120.0" cy="482.0" r="11" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M104.4 492.9A19 19 0 0 0 135.6 492.9" fill="none" stroke="#007D79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M138.4 488.8L130.0 493.9L136.5 498.5Z" fill="#007D79"/>
+<text x="154.0" y="404.0" font-size="14" text-anchor="start" font-weight="600" fill="#007D79">侧旋：向左偏</text>
+<text x="154.0" y="425.0" font-size="12" text-anchor="start" fill="#525252">球拍从左向右擦球的后部，</text>
+<text x="154.0" y="442.0" font-size="12" text-anchor="start" fill="#525252">从上往下看，球逆时针转</text>
+<line x1="600.0" y1="468.0" x2="600.0" y2="336.0" stroke="#A8A8A8" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M600.0 468.0Q600.0 398.0 652.3 345.7" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M658.0 340.0L648.1 344.2L653.8 349.9Z" fill="#007D79"/>
+<circle cx="600.0" cy="482.0" r="11" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M615.6 492.9A19 19 0 0 1 584.4 492.9" fill="none" stroke="#007D79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M581.6 488.8L583.5 498.5L590.0 493.9Z" fill="#007D79"/>
+<text x="566.0" y="404.0" font-size="14" text-anchor="end" font-weight="600" fill="#007D79">侧旋：向右偏</text>
+<text x="566.0" y="425.0" font-size="12" text-anchor="end" fill="#525252">球拍从右向左擦球的后部，</text>
+<text x="566.0" y="442.0" font-size="12" text-anchor="end" fill="#525252">从上往下看，球顺时针转</text>
+<text x="360.0" y="346.0" font-size="12" text-anchor="middle" fill="#525252">击球方向</text>
+<text x="360.0" y="362.0" font-size="12" text-anchor="middle" fill="#525252">↑</text>
+<text x="360.0" y="508.0" font-size="12" text-anchor="middle" fill="#525252">示意图，偏移幅度未按比例</text>
+</svg>

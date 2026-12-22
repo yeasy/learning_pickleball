@@ -2,99 +2,104 @@
 
 > **Recommended Level**: 3.5+ · Intermediate-advanced skill for adding variation and deception
 
-Spin is an important charm of ball games. Reasonable adoption of spin can allow to control the ball’s flight path and landing position in a better way.
+Used well, spin gives you better control over the ball's flight path and landing spot.
 
-## 13.1 Spin types
+## 13.1 Spin Types
 
-![Fly Trajectory with Various Spins](../_images/spin-trajectory.png)
+![Fly Trajectory with Various Spins](../_images/spin-trajectory-en.svg)
 
-Different spins can cause different offset of the ball’s flight path. According to the direction of Spin, it can be divided into the following categories:
+There are three main types of spin:
 
-* **Topspin**: The ball rolls forward rapidly, causing the trajectory to fall sharply. The ball path is shorter than that of non-spinning balls, and will move forward quickly after bounce up;
-* **Backspin**: The ball rolls back quickly, resulting in a flatter trajectory and a longer ball path than a non-spinning ball. The ball will move forward slowly after bounce, even move backward;
-* **Sidespin**: Including left-spin or right-spin, the ball will deviate in the direction of Spin.
+* **Topspin**: The ball rolls forward. It dips faster in flight, lands shorter than a ball without spin, and kicks forward after the bounce.
+* **Backspin**: The ball rolls backward. It flies flatter, lands deeper than a ball without spin, and moves forward slowly after the bounce, or even backward.
+* **Sidespin**: The ball rotates around a vertical axis and curves to one side. From the hitter's view, brushing the back of the ball from left to right makes it curve left; brushing from right to left makes it curve right.
 
 ## 13.2 When to Use Spin
 
-Consider using Spin in the following scenarios:
+Consider spin in these situations:
 
-* Serve: Use spins to cause the opponent's prediction error on the ball's trajectory;
-* Dink or Drop: Use spins to cause the opponent to hit the ball at an uncomfortable position, forcing the return ball too high or too low;
-* Drive or lob: Use topspin to avoid letting the ball go out;
-* Volley: Use spins to cause the opponent to fail to return the ball;
-* ATP: Use side spin to let the ball land into the court from outside.
+* Serve: Make the receiver misread the trajectory. Spin may come only from the paddle at contact; you may not add spin to the ball when you release it (see [Chapter 5](05_serve.md)).
+* Dink or drop: Give the opponent an awkward contact that leads to a high reply or a ball in the net.
+* Drive or deep shot: Use topspin to keep the ball from going long.
+* Volley: Make the opponent misjudge the ball.
+* ATP: Use sidespin to bring a ball hit from outside the court back in.
 
-Pay attention that when adding spin to the ball, because part of the energy turns into the rotation instead of flight speed, the ball usually flies slower than normal. And it will take longer time to swing the paddle. Therefore, when you want to let the ball fly very fast or return quickly, try to use as little spin as possible.
+When you add spin, part of the swing's energy goes into rotation, so the ball travels more slowly and the swing takes longer. If you need a very fast ball or a quick reply, use as little spin as possible.
 
-## 13.3 Understand Spin
+## 13.3 Understanding Spin
 
 ### How Spin Is Generated
 
-Spin on a pickleball is not generated simply by brushing the ball across the paddle surface, but by striking different parts of the ball while rotating the paddle face to wrap around it. Prioritize a solid hit first, then wrap and push through the ball—remember to **"hit first, brush second"**.
+Spin comes from the paddle face rubbing across the surface of the ball at contact. Its direction depends on how the face moves relative to the ball. Contact lasts only [about four milliseconds](https://www.scientificamerican.com/article/pickleball-physics-explained-from-balls-and-paddles-to-shots/), too short to change your motion after the hit, so the swing path must be set beforehand. Holding or dragging the ball on the paddle may also be a carry, which is a fault (Rule 12.C.1).
 
-* **Generating topspin**: Contact the lower-middle part of the ball (just below the equator) and brush upward so the ball rolls forward rapidly.
-* **Generating backspin**: Contact the lower-middle part of the ball (just below the equator) and brush forward and downward so the ball spins backward rapidly.
-* **Generating sidespin**: Contact the side of the ball (left or right) and brush toward that side so the ball curves in the spin direction.
+* **Topspin**: Contact the lower-middle part of the ball and brush up.
+* **Backspin**: Contact the lower-middle part of the ball and brush forward and down.
+* **Sidespin**: Brush sideways across the back of the ball. It curves in the direction opposite to the brush.
 
-In general, **a paddle with a textured surface increases friction against the ball**, helping generate more spin. See [Appendix VI: Equipment Selection Guide](appendix_equipment.md) for details on raw carbon paddle surfaces.
+In general, **a paddle with a textured surface increases friction against the ball** and helps generate spin. See [Appendix VI: Equipment Selection Guide](appendix_equipment.md) for details on raw carbon paddle surfaces.
 
 ### Spin Data and Impact
 
-The spin of the pickleball typically ranges from 17 to 33 revolutions per second in practical play. Tennis and table tennis can generate substantially higher spin, but exact numbers vary by shot type, equipment, and measurement method. With the popularity of Raw Carbon surface paddles, professional players using textured paddles can generate stronger spins, with some top players' topspin balls exceeding 30 rps. The flight of the ball is relatively slow. Spin has limited effect on the ball's flight path compared with its effect after the bounce: topspin can kick forward, backspin can skid or slow, and sidespin can shift laterally. The graph below compares spin and flight-speed ranges for popular ball games.
+In play, a pickleball [typically spins at 17–33 revolutions per second](https://pickleballscience.org/how-is-topspin-generated/). Tennis and table tennis balls can spin considerably faster. Exact numbers vary with the shot, the equipment, and the measurement method.
 
-![The Fastest Spin and Flight Speed of Popular Ball Sports](../_images/spin-speed.png)
+Spin usually affects a pickleball more after the bounce than in flight: topspin can kick forward, backspin can skid or slow down, and sidespin can shift the ball sideways. The chart below compares record ball speeds and typical topspin rates in several sports.
 
-## 13.4 Handle Spinning Balls
+![Record Ball Speed and Typical Topspin in Five Sports](../_images/spin-speed-en.svg)
 
-To handle a spinning ball well, first understand how each spin type affects the ball's flight path and behavior after the bounce, then move proactively into position for a solid hit.
+Sources: speeds are Guinness World Records ([badminton](https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male), [tennis](https://www.guinnessworldrecords.com/world-records/fastest-serve-of-a-tennis-ball-%28male%29), [baseball](https://www.guinnessworldrecords.com/world-records/fastest-baseball-pitch-%28male%29), [table tennis](https://www.guinnessworldrecords.com/world-records/426620-fastest-table-tennis-hit-male), [pickleball](https://www.guinnessworldrecords.com/world-records/772808-fastest-pickleball-serve-male)); spin rates come from [measured table tennis forehands](https://doi.org/10.1080/14763141.2022.2156916), [ATP Tour forehand data](https://www.atptour.com/en/news/forehand), and the [usual pickleball range](https://pickleballscience.org/how-is-topspin-generated/).
+
+## 13.4 Handling Spin
+
+Identify the spin first, predict the flight and the bounce, and get into position early.
 
 ### Strategies by Spin Type
 
-**Handling topspin**:
+**Against topspin**:
 
-* Topspin drops sharply and bounces shorter than expected—step forward early to get into position.
-* Close the paddle face slightly (tilt downward 5–10°) to counter the forward kick off the bounce.
-* Use the opponent's topspin pace with a controlled, compact contact rather than a big swing.
+* The ball dips and lands shorter, but it kicks forward after the bounce. Contact it in front of you and leave room for the kick.
+* Close the paddle face slightly (5–10° downward) so the ball does not jump up off the paddle.
+* Use the pace of the ball with a light, compact push instead of a big swing.
 
-**Handling backspin**:
+**Against backspin**:
 
-* Backspin stays flatter and travels deeper than expected—take a step back to give yourself room.
-* Open the paddle face (tilt upward 10–15°) and lift through the ball to keep it from diving into the net.
-* Brush upward more fully than on a flat ball, taking advantage of the lifting motion of the paddle face.
+* The ball lands deeper, but it bounces low and has little forward speed. Judge the landing spot first, then bend your knees and step in to meet it after the bounce instead of waiting for it.
+* Open the paddle face (10–15° upward) and lift the ball from low to high to clear the net.
 
-**Handling sidespin**:
+**Against sidespin**:
 
-* Sidespin curves in the direction of the spin—adjust your stance into the curve, shifting slightly toward the side opposite the ball's lateral break.
-* For example, against a ball curving to your right, move forward and left, and angle the paddle face slightly right to offset the deflection.
+* Move with the curve so you keep a comfortable distance from the ball.
+* Off your paddle, the ball kicks the opposite way from its curve, so turn the face slightly toward the side it is curving to. For example, if the ball curves to your right, move right and angle the face slightly right to offset the kick to the left.
 
 ### General Principles
 
-The simplest rule is to **match the spin creator's stroke in reverse**: strike the same part of the ball in the opposite direction to neutralize the spin. Alternatively, **increase your swing speed** to shorten ball-to-paddle contact time and reduce the spin's effect.
+When you are unsure, hit flat with a steady, compact motion and aim for the middle of the court with some margin.
+
+With more experience, you can **go with the incoming spin**: slice a topspin ball, and hit topspin off a backspin ball. You do not have to reverse the ball's existing rotation, so it is easier to generate spin.
 
 ## 13.5 Common Errors and Corrections
 
 | Error | Cause | Correction |
 |---|---|---|
-| Topspin return always flies high and long | Face is too open and not held down | Close the face by 5-10 degrees, tilted downward; stand one step closer |
-| Backspin return always goes into the net | Face is too vertical or contact is too high | Open the face upward (10-15 degrees) and brush up fully |
-| Cannot control the direction of sidespin balls | Poor positioning, reacting passively | Identify the sidespin direction early and adjust your position against it |
-| Hard to control placement of spinning balls | Stroke tempo does not match the spin | Slow down or speed up the stroke to find a stable tempo |
+| Returns of topspin fly high and long | The paddle face is too open | Close the face by 5–10°, contact the ball in front, and leave room for the kick |
+| Returns of backspin go into the net | The face is too vertical, or you do not lift enough | Open the face 10–15°, bend the knees, and swing low to high |
+| No control over the direction of sidespin balls | You did not move with the curve, or the face points straight at the ball | Read the curve early, move with it, and angle the face slightly toward that side |
+| Placement is erratic against spin | You misread the spin or miss the sweet spot | Watch the opponent's swing direction, return the ball safely to the middle first, then add spin gradually |
 
 ## 13.6 Training Methods
 
-You can build spin control and spin recognition with the following progressive drills, paying attention to how softly contacting different spots on the ball changes the spin:
+As you practice, notice how the contact point and brushing direction change the spin:
 
 **Beginner (Fundamentals)**:
 
-* Paddle ball-bouncing with spin: gently slice upward, downward, left, and right to feel each spin direction;
-* Single-spot bounce observation: bounce 20 consecutive topspin taps and watch the ball kick forward; then try 20 backspin taps and watch the ball pull back.
+* Spin bounces: Bounce the ball on the paddle while brushing in different directions, and feel each type of spin.
+* Watch the bounce: Gently hit 20 topspin balls and 20 backspin balls. After the bounce, topspin kicks forward, while backspin slows down or pulls back.
 
 **Intermediate (Practical Application)**:
 
-* Spin serves: vary the contact zone and brush direction (lower-middle brushing up, lower-middle brushing forward and down, side) to serve different spins and observe the post-bounce trajectory;
-* Spin dinks: vary contact points during dinking drills to feel how each contact alters spin and arc.
+* Spin serves: Vary the contact point and brushing direction (lower-middle and up, lower-middle and forward-down, sideways) and watch how the ball moves after the bounce.
+* Spin dinks: Vary the brushing direction during dink practice and see how spin and flight path change.
 
 **Advanced (Match Drills)**:
 
-* Multi-ball response drill: a partner feeds specific spins (5 each of topspin, backspin, and sidespin) while you return to a target zone (such as the deep baseline) and track your success rate;
-* Match scenarios: read spin off opponent shots from both the kitchen and baseline, adjusting paddle-face angle and footwork immediately.
+* Multi-ball response drill: A partner hits balls with specific spins (5 each of topspin, backspin, and sidespin) while you return them to a target, such as the area near the opposite baseline. Track your success rate.
+* Match situations: The opponent hits spin from the net or the backcourt. Read the spin and adjust your paddle angle and footwork.

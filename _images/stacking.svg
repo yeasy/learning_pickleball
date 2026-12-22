@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">层叠站位：让 A1 始终在左侧、A2 始终在右侧</title>
+<desc id="d">己方得分为奇数时 A1 本来就在左侧发球，不需换位；得分为偶数时 A1 从右侧发球，A2 站在其外侧，发球后 A1 移到左侧；接发球时 A2 先站在右侧网前边线外，A1 回球后跑到左侧网前。</desc>
+<rect width="720" height="372" fill="#FFFFFF"/>
+<rect x="36.0" y="78.0" width="168.0" height="184.8" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="36.0" y="78.0" width="168.0" height="58.8" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<path d="M36.8 78.0V262.0H203.2V78.0" fill="none" stroke="#4D5358" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="36.0" y1="136.0" x2="204.0" y2="136.0" stroke="#4D5358" stroke-width="1.6" />
+<line x1="120.0" y1="136.8" x2="120.0" y2="262.8" stroke="#4D5358" stroke-width="1.6" />
+<line x1="27.6" y1="78.0" x2="212.4" y2="78.0" stroke="#161616" stroke-width="2.4" />
+<rect x="23.8" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="211.1" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<circle cx="32.0" cy="22.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="32.0" y="26.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<text x="48.0" y="27.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">发球，得分为奇数</text>
+<path d="M81.4 264.5L113.7 58.2" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M115.0 50.3L109.5 59.5L117.4 60.8Z" fill="#0F62FE"/>
+<circle cx="78.0" cy="278.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="78.0" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="162.0" cy="278.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="162.0" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<text x="120.0" y="312.0" font-size="12" text-anchor="middle" fill="#525252">A1 本来就从左侧发球，</text>
+<text x="120.0" y="329.0" font-size="12" text-anchor="middle" fill="#525252">发球后无需换位</text>
+<rect x="276.0" y="78.0" width="168.0" height="184.8" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="276.0" y="78.0" width="168.0" height="58.8" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<path d="M276.8 78.0V262.0H443.2V78.0" fill="none" stroke="#4D5358" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="276.0" y1="136.0" x2="444.0" y2="136.0" stroke="#4D5358" stroke-width="1.6" />
+<line x1="360.0" y1="136.8" x2="360.0" y2="262.8" stroke="#4D5358" stroke-width="1.6" />
+<line x1="267.6" y1="78.0" x2="452.4" y2="78.0" stroke="#161616" stroke-width="2.4" />
+<rect x="263.8" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="451.1" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<circle cx="272.0" cy="22.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="272.0" y="26.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<text x="288.0" y="27.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">发球，得分为偶数</text>
+<path d="M381.8 264.5L347.9 58.2" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M346.6 50.3L344.2 60.8L352.1 59.5Z" fill="#0F62FE"/>
+<path d="M370.9 278.8L339.4 278.8" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M331.4 278.8L341.4 282.8L341.4 274.8Z" fill="#0F62FE"/>
+<circle cx="385.2" cy="278.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="385.2" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="423.8" cy="278.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="423.8" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<circle cx="318.0" cy="278.8" r="13" fill="#FFFFFF" stroke="#0F62FE" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="318.0" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<text x="360.0" y="312.0" font-size="12" text-anchor="middle" fill="#525252">两人都站右侧，A2 在外侧；</text>
+<text x="360.0" y="329.0" font-size="12" text-anchor="middle" fill="#525252">A1 发球后移到左侧</text>
+<rect x="516.0" y="78.0" width="168.0" height="184.8" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="516.0" y="78.0" width="168.0" height="58.8" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<path d="M516.8 78.0V262.0H683.2V78.0" fill="none" stroke="#4D5358" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="516.0" y1="136.0" x2="684.0" y2="136.0" stroke="#4D5358" stroke-width="1.6" />
+<line x1="600.0" y1="136.8" x2="600.0" y2="262.8" stroke="#4D5358" stroke-width="1.6" />
+<line x1="507.6" y1="78.0" x2="692.4" y2="78.0" stroke="#161616" stroke-width="2.4" />
+<rect x="503.8" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="691.1" y="75.5" width="5.0" height="5.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<circle cx="512.0" cy="22.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="512.0" y="26.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
+<text x="528.0" y="27.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">A1 在右侧接发球</text>
+<path d="M605.0 50.3L629.1 221.3" fill="none" stroke="#6F6F6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M630.2 229.2L632.8 218.7L624.9 219.9Z" fill="#6F6F6F"/>
+<path d="M647.0 264.5L630.9 58.3" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M630.2 50.3L627.0 60.6L635.0 59.9Z" fill="#0F62FE"/>
+<path d="M631.1 269.5L568.9 167.2" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M564.7 160.3L566.5 170.9L573.3 166.8Z" fill="#0F62FE"/>
+<path d="M687.4 152.8L679.4 152.8" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M671.4 152.8L681.4 156.8L681.4 148.8Z" fill="#0F62FE"/>
+<circle cx="642.0" cy="278.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="642.0" y="283.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="700.8" cy="152.8" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="700.8" y="157.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<circle cx="558.0" cy="151.1" r="13" fill="#FFFFFF" stroke="#0F62FE" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="558.0" y="155.7" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A1</text>
+<circle cx="657.1" cy="152.8" r="13" fill="#FFFFFF" stroke="#0F62FE" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="657.1" y="157.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A2</text>
+<text x="600.0" y="312.0" font-size="12" text-anchor="middle" fill="#525252">A2 先到右侧边线外的网前；</text>
+<text x="600.0" y="329.0" font-size="12" text-anchor="middle" fill="#525252">A1 回球后跑到左侧网前</text>
+<circle cx="162.0" cy="356.0" r="7" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6" />
+<text x="182.0" y="360.3" font-size="12" text-anchor="start" fill="#525252">己方</text>
+<path d="M262.0 356.0L279.0 356.0" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M287.0 356.0L277.0 352.0L277.0 360.0Z" fill="#0F62FE"/>
+<text x="294.0" y="360.3" font-size="12" text-anchor="start" fill="#525252">己方球路</text>
+<path d="M374.0 356.0L391.0 356.0" fill="none" stroke="#6F6F6F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M399.0 356.0L389.0 352.0L389.0 360.0Z" fill="#6F6F6F"/>
+<text x="406.0" y="360.3" font-size="12" text-anchor="start" fill="#525252">对方球路</text>
+<path d="M486.0 356.0L503.0 356.0" fill="none" stroke="#525252" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M511.0 356.0L501.0 352.0L501.0 360.0Z" fill="#525252"/>
+<text x="518.0" y="360.3" font-size="12" text-anchor="start" fill="#525252">人员移动</text>
+</svg>

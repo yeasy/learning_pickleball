@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">五种球类的最高球速纪录与代表性上旋转速</title>
+<desc id="d">最高球速纪录：羽毛球 565 公里/小时，网球 263，棒球 170，乒乓球 149，匹克球 113。上旋转速：乒乓球正手弧圈 117±29 转/秒，网球职业正手平均约 45，匹克球 17 至 33。</desc>
+<rect width="720" height="396" fill="#FFFFFF"/>
+<text x="112.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">最高球速纪录</text>
+<text x="112.0" y="46.0" font-size="12" text-anchor="start" fill="#525252">公里/小时</text>
+<text x="446.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">代表性上旋转速</text>
+<text x="446.0" y="46.0" font-size="12" text-anchor="start" fill="#525252">转/秒</text>
+<line x1="112.0" y1="60.0" x2="112.0" y2="292.0" stroke="#A8A8A8" stroke-width="1" />
+<line x1="446.0" y1="60.0" x2="446.0" y2="292.0" stroke="#A8A8A8" stroke-width="1" />
+<text x="100.0" y="84.0" font-size="14" text-anchor="end" fill="#161616">羽毛球</text>
+<text x="100.0" y="100.0" font-size="12" text-anchor="end" fill="#525252">扣杀</text>
+<rect x="112.0" y="72.0" width="192.0" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="311.0" y="89.0" font-size="14" text-anchor="start" fill="#161616">565</text>
+<text x="456.0" y="89.0" font-size="12" text-anchor="start" fill="#525252">— 无可比的上旋数据</text>
+<text x="100.0" y="130.0" font-size="14" text-anchor="end" fill="#161616">网球</text>
+<text x="100.0" y="146.0" font-size="12" text-anchor="end" fill="#525252">发球</text>
+<rect x="112.0" y="118.0" width="89.4" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="208.4" y="135.0" font-size="14" text-anchor="start" fill="#161616">263</text>
+<circle cx="506.2" cy="130.0" r="6" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="518.2" y="135.0" font-size="14" text-anchor="start" fill="#161616">约 45（平均）</text>
+<text x="100.0" y="176.0" font-size="14" text-anchor="end" fill="#161616">棒球</text>
+<text x="100.0" y="192.0" font-size="12" text-anchor="end" fill="#525252">投球</text>
+<rect x="112.0" y="164.0" width="57.8" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="176.8" y="181.0" font-size="14" text-anchor="start" fill="#161616">170</text>
+<text x="456.0" y="181.0" font-size="12" text-anchor="start" fill="#525252">— 无可比的上旋数据</text>
+<text x="100.0" y="222.0" font-size="14" text-anchor="end" fill="#161616">乒乓球</text>
+<text x="100.0" y="238.0" font-size="12" text-anchor="end" fill="#525252">扣杀</text>
+<rect x="112.0" y="210.0" width="50.6" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="169.6" y="227.0" font-size="14" text-anchor="start" fill="#161616">149</text>
+<line x1="563.7" y1="222.0" x2="641.3" y2="222.0" stroke="#A8A8A8" stroke-width="10" stroke-linecap="round"/>
+<text x="602.5" y="210.0" font-size="14" text-anchor="middle" fill="#161616">117 ± 29</text>
+<text x="100.0" y="268.0" font-size="14" text-anchor="end" font-weight="600" fill="#161616">匹克球</text>
+<text x="100.0" y="284.0" font-size="12" text-anchor="end" fill="#525252">发球</text>
+<rect x="112.0" y="256.0" width="38.4" height="24.0" rx="0" fill="#0F62FE" stroke="none" stroke-width="1" />
+<text x="157.4" y="273.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">113</text>
+<line x1="468.7" y1="268.0" x2="490.1" y2="268.0" stroke="#0F62FE" stroke-width="10" stroke-linecap="round"/>
+<text x="502.1" y="273.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">17–33</text>
+<text x="20.0" y="340.0" font-size="12" text-anchor="start" fill="#525252">球速为吉尼斯世界纪录（男子），羽毛球在非比赛环境下测得。</text>
+<text x="20.0" y="358.0" font-size="12" text-anchor="start" fill="#525252">转速：乒乓球为 7 名受试者正手弧圈球的均值与标准差，网球为 ATP 巡回赛正手平均，</text>
+<text x="20.0" y="376.0" font-size="12" text-anchor="start" fill="#525252">匹克球为实战常见范围。各项测量方法不同，只宜粗略比较。</text>
+</svg>

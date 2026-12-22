@@ -1,510 +1,349 @@
 # Chapter 4 Fitness and Injury Prevention
 
-> **Recommended Level**: 2.0+ · Essential for all players — the scientific foundation for reducing injury risk
+> **Recommended Level**: 2.0+ · Essential for all players — helps reduce injury risk
 
-Sufficient warm-up and reasonable relaxation help reduce sports injury risk and maintain long-term health. At the same time, sufficient physical fitness is a prerequisite for high-level competition. Although pickleball is renowned as a low-impact, easy-to-learn sport, it can still lead to sports injuries without proper scientific training and body protection.
+Pickleball is often called a low-impact sport, but injuries are common. [U.S. emergency department data](https://doi.org/10.1177/19417381251350671) suggest that pickleball injury visits rose from about 1,300 in 2014 to about 24,000 in 2023, a period when participation also grew sharply. Most of those hurt were 60-79 years old. In [a separate analysis](https://doi.org/10.1080/00913847.2025.2539062), slips, trips, falls, and dives caused about 64% of the injuries.
 
-Therefore, both amateurs and professional athletes should pay attention to warm-up, relaxation, physical training, and injury prevention.
+This chapter covers warming up, cooling down, and training first, then common injuries, recovery, when to seek care, and how to return to play.
 
 ## 4.1 Warm Up
 
-The purpose of a warm-up is to bring heart rate, body temperature, and sport-specific movement gradually toward the demands of play. It cannot guarantee that an injury will not occur. Before casual play, spend 5-10 minutes moving from low-intensity aerobic activity to controlled dynamic movements, then perform a few low-speed swings and court movements. Before a structured training session or a match, use the full 10-15 minute program in 4.6.
+A warm-up brings heart rate, body temperature, and sport-specific movement gradually toward the demands of play. It cannot guarantee that you will not get hurt. Before casual play, spend 5-10 minutes on low-intensity aerobic activity, then controlled dynamic movements, then a few low-speed swings and court movements. Before a structured training session or a match, use the full 10-15 minute program in Section 4.6.
 
 ![Warm-up Stretch](../_images/warmup-stretch.png)
 
-Common options include:
+Common options are listed below. Do about 10 repetitions per side or direction, within a comfortable range:
 
-* Gentle trunk turns within a comfortable range;
-* Shoulder circles and controlled arm reaches;
-* Leg swings and short-range lunges with support if needed;
-* Wrist and ankle circles;
-* Brisk walking or marching for 1-2 minutes, followed by controlled side steps. Hopping and jump rope are not default beginner warm-ups; add them only after meeting the high-impact prerequisites below.
+* Movement: walk briskly or march in place for 1-2 minutes, then take controlled side steps;
+* Trunk: turn left and right;
+* Shoulders and arms: circle the shoulders forward and backward, then open and close the arms across the chest;
+* Legs: swing each leg forward and backward and take short lunges, holding a support if needed;
+* Wrists and ankles: circle in both directions.
+
+Hopping and jump rope are not default beginner warm-ups. Add them only after meeting the high-impact prerequisites in Section 4.3.
 
 ## 4.2 Cool Down
 
-After play, use 5-10 minutes of walking or easy movement to let breathing and heart rate settle gradually. Static stretching can help maintain or improve flexibility, but it is not a guarantee against delayed-onset muscle soreness or every type of injury.
+After play, walk or move easily for 5-10 minutes to let breathing and heart rate settle, then stretch the calves, thighs, hips, chest, and shoulders. Hold each stretch for 15-30 seconds with only mild tension, and do not bounce. Section 4.6 describes each stretch. Foam rolling and self-massage are optional and should not be painful.
 
-Stretch only to mild tension, never sharp pain, and avoid bouncing. A short calf, thigh, hip, chest, and shoulder sequence is enough; choose positions you can enter and leave with control. Foam rolling or self-massage is optional and should not be painful.
+Static stretching can maintain or improve flexibility, but [a review of 11 randomized trials](https://doi.org/10.3389/fphys.2021.677581) did not find that stretching after exercise reduces delayed-onset muscle soreness more than rest alone.
 
 ## 4.3 Physical Training
 
-Pickleball uses strength, movement control, and hand-eye coordination. The options below are adjustable starting points, not a fixed prescription that every player should complete.
+Pickleball uses strength, movement control, and hand-eye coordination. The options below are adjustable starting points, not a fixed prescription for every player.
 
 ### Choose Intensity First
 
+RPE, or rating of perceived exertion, is scored here from 0 to 10: sitting still is 0 and an all-out effort is 10.
+
 - **Light**: RPE 2-4/10; breathing is a little faster and conversation is easy. Start here after a long period of inactivity.
 - **Moderate**: RPE 5-6/10. Calibrate with the [CDC talk test](https://www.cdc.gov/physical-activity-basics/measuring/index.html): you can talk but not sing.
-- **Higher intensity**: RPE 7-8/10 is for players with a consistent base, good recovery, and stable technique. It is not the default intensity for this book's beginner plan.
+- **Higher intensity**: RPE 7-8/10 is only for players with a consistent base, good recovery, and stable technique. It is not the default intensity for this book's beginner plan.
 
 ### Strength Training
 
-Two nonconsecutive strength sessions per week can be a useful starting structure. A beginner can choose 4-5 movements below, perform 1-2 sets of 6-10 controlled repetitions, and stop with 2-3 good-form repetitions still in reserve.
+Schedule two nonconsecutive strength sessions per week. In each session, beginners can choose 4-5 of the movements below and do 1-2 sets of [8-12 repetitions](https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf), stopping with 2-3 good-form repetitions still in reserve.
 
 - Supported squat or sit-to-stand
-- Supported split squat or a short-range reverse step
+- Supported split squat or short-range reverse step
 - Two-leg calf raise
 - Resistance-band row or shoulder-blade squeeze
 - Wall push-up
 - Short elevated plank or dead bug
 
+Once the movements are stable, build up to 2-3 sets and add resistance gradually. The [2026 ACSM position stand](https://doi.org/10.1249/MSS.0000000000003897) found that at least two sessions per week and 2-3 sets per exercise favor strength gains, while training to failure gave no consistent added benefit.
+
 ### Movement-Speed Training
 
-Beginners should first practice low-impact acceleration and deceleration: brisk walking, controlled side shuffles, and short forward-backward movements for 10-20 seconds with full recovery between sets. End the set when posture or foot placement becomes difficult to control.
+Beginners should first practice low-impact acceleration and deceleration: brisk walking, controlled side shuffles, and short forward-backward movements for 10-20 seconds, with full recovery between sets. End the set as soon as you start to lose control of your posture.
 
 ### Accuracy Training
 
-- Trace a slow figure eight with a paddle or water bottle, staying within a comfortable range
-- Bounce a ball on the paddle with forehand, backhand, and alternating sides
-- Toss balls into a target bucket
-- Toss a ball to a marked wall target and catch the rebound
+* Trace a slow figure eight with the paddle: 3 sets of 20
+* Bounce the ball on the paddle with a correct grip: one set each of forehand, backhand, and alternating sides, with the counts in [Chapter 3](03_hold_paddle.md)
+* Toss balls into a bucket: 3 sets of 20
+* Toss a ball to a marked wall target and catch the rebound: 3 sets of 20
+
+Stop if your forearm or wrist becomes sore or your form breaks down.
 
 ### Progression and Regression Rules
 
-- **Progress** only after two consecutive sessions with stable technique and no increase in symptoms during, after, or the next day. Make the smallest practical change and change only one variable - duration, frequency, resistance, or speed - at a time.
-- **Hold** the current level when the session is tolerable but technique becomes less stable near the end.
+- **Progress** only after two consecutive sessions with stable technique and no increase in symptoms during the session, after it, or the next day. Make the smallest practical change, and change only one variable at a time: duration, frequency, resistance, or speed.
+- **Hold** the current level if you can finish the session but technique becomes less stable near the end.
 - **Regress** if new pain, unusual fatigue, loss of control, or worse next-day symptoms appear. Stop the progression and return to the previous tolerated level.
-- **Recover** with at least one full recovery day each week. Do not schedule high-intensity or strength sessions on consecutive days when the same tissues are heavily loaded.
+- **Recover** with at least one full recovery day each week. Do not schedule high-intensity or strength sessions on consecutive days.
 
 ### Prerequisites for High-Impact Work
 
-Hops, jump lunges, fast shuttle runs, and all-out changes of direction are not default beginner movements. First confirm that you can complete sit-to-stands, two-leg calf raises, supported split squats, and side steps pain-free while keeping the knees aligned, trunk stable, and landings controlled. Until then, use low-impact alternatives such as brisk walking, supported lateral steps, and calf raises. Seek professional assessment before adding impact if you have osteoporosis, balance problems, joint pain, a recent injury or illness, or a history of falls.
+Hops, jump lunges, fast shuttle runs, and all-out changes of direction are not default beginner movements. First confirm that you can complete sit-to-stands, two-leg calf raises, supported split squats, and side steps pain-free, with your knees aligned, trunk stable, and landings controlled. Until then, use low-impact alternatives such as brisk walking, supported lateral steps, and calf raises. If you have osteoporosis, balance problems, joint pain, a recent injury or illness, or a history of falls, get a professional assessment before adding impact.
 
 ### Stop Immediately and Seek Help
 
-- Stop immediately for [warning signs listed by Newcastle Hospitals NHS Foundation Trust](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/) such as chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
+- Stop immediately for [warning signs](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/) such as chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
+- Dizziness, nausea, heavy sweating, or cramps in hot conditions may be heat exhaustion. Stop playing, move to a cool place, drink fluids, and cool the skin. Call emergency services if there is [no improvement after 30 minutes](https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/), or for confusion, a seizure, or loss of consciousness.
 - Stop the session and seek prompt medical assessment for sudden sharp pain, new marked swelling or redness, inability to bear weight, obvious joint instability, or deformity.
-- Normal effort is not a reason to push through pain. When uncertain, stop and record the symptoms; consult a health professional if they persist, worsen, or recur.
+- Feeling tired after effort is normal, but do not push through pain. When uncertain, stop and record the symptoms; consult a health professional if they persist, worsen, or recur.
 
 ## 4.4 Level-Based Training Recommendations
 
-Different skill levels require different training priorities. The frequencies below are planning ranges, not medical prescriptions; total duration must follow the player's baseline, response, and recovery.
+The frequencies below are planning ranges, not medical prescriptions. Set total duration by your own baseline, training response, and recovery.
 
-### Beginner (2.0-2.5 Level)
-
-* **Weekly Training**: 2-4 sessions, 30-60 minutes each; start shorter after a long period of inactivity
-* **Key Focus**: Serve consistency, return of serve, basic footwork
-* **Training Ratio**: Technical practice 70%, Match play 30%
-* **Special Note**: Establish controlled movement habits and keep at least one full recovery day
-
-### Intermediate (3.0-3.5 Level)
-
-* **Weekly Training**: 3-5 sessions, extending only when symptoms do not worsen
-* **Key Focus**: Drop shots, dinks, volleys, spin control
-* **Training Ratio**: Technical practice 50%, Tactical drills 30%, Matches 20%
-* **Special Note**: Separate demanding days with easier practice or recovery
-
-### Advanced (4.0-4.5 Level)
-
-* **Weekly Training**: 4-6 sessions with high-, moderate-, and low-intensity days plus recovery
-* **Key Focus**: Advanced techniques (ATP, Erne), match strategy, mental training
-* **Training Ratio**: Technical refinement 30%, Tactical drills 40%, Match simulation 30%
-* **Special Note**: Adjust load to the competition calendar and individual response
-
-### Professional/Elite (5.0+ Level)
-
-* **Weekly Training**: Individualized around the competition calendar by coaching, conditioning, and medical staff; no universal hourly prescription
-* **Key Focus**: Technical fine-tuning, fitness, match analysis, mental conditioning
-* **Training Ratio**: Adjust based on competition schedule
-* **Special Note**: Planned recovery and injury management are part of training
+| Level | Weekly Practice | Key Focus | Time Split | Notes |
+|-------|-----------------|-----------|------------|-------|
+| **Beginner** (2.0-2.5) | 2-4 sessions of 30-60 minutes; start shorter after a long period of inactivity | Serve consistency, return of serve, basic footwork | Technique 70%, match play 30% | Correct movement first; at least one full recovery day each week |
+| **Intermediate** (3.0-3.5) | 3-5 sessions; extend only when symptoms do not worsen | Drops, dinks, volleys, spin control | Technique 50%, tactics 30%, matches 20% | Put easy practice or rest between demanding days |
+| **Advanced** (4.0-4.5) | 4-6 sessions, mixing high-, moderate-, and low-intensity days with recovery days | Advanced techniques such as the ATP and Erne, match strategy, mental training | Technique 30%, tactics 40%, match simulation 30% | Target weaknesses; adjust load to the match calendar and your response |
+| **Professional/Elite** (5.0+) | Set around the competition calendar by coaching, conditioning, and medical staff | Technical fine-tuning, conditioning, match analysis, mental preparation | Varies with the competition cycle | Include recovery and injury management in the training plan |
 
 ## 4.5 Common Pickleball Injuries
 
+Use this section to recognize and prevent problems, not to diagnose them. Section 4.9 lists when to seek care.
+
+### Falls and Wrist Fractures
+
+Putting a hand out to break a fall can easily fracture the wrist (distal radius). In U.S. emergency department data, [women had about three times the odds of a fracture](https://doi.org/10.1177/19417381251350671) that men did, and players aged 60-79 also had higher odds of falls and fractures.
+
+**Prevention:**
+- To chase a ball over your head, turn first, then run sideways or facing forward; do not backpedal
+- Let unreachable balls go instead of diving for them
+- Clear balls, water, and debris from the court promptly
+- Wear court shoes with good lateral support (see [Appendix VI](appendix_equipment.md)), and practice balance as described in Section 4.7
+
 ### Rotator Cuff Injuries
 
-The rotator cuff consists of four muscles (supraspinatus, infraspinatus, teres minor, and subscapularis) that are responsible for maintaining shoulder joint stability and enabling rotation. In pickleball, serving, hitting hard shots, and volleying all involve large-amplitude shoulder rotation and acceleration, making the rotator cuff susceptible to fatigue and injury.
+The rotator cuff consists of the supraspinatus, infraspinatus, teres minor, and subscapularis, which stabilize and rotate the shoulder. Overheads and hard drives accelerate and decelerate the shoulder again and again, so the cuff is prone to overuse when practice volume rises too fast.
 
 **Symptoms:**
-- Pain on the side or front of the shoulder, particularly when raising the arm or throwing
-- Shoulder pain at night that affects sleep
-- Decreased shoulder strength, making everyday movements difficult
+- Pain on the side or front of the shoulder, especially when raising the arm or swinging overhead
+- Shoulder pain at night that disturbs sleep
+- Weakness when raising the arm
 
-**Common Causes:**
-- Inadequate warm-up before performing high-intensity striking
-- Repetitive shoulder movements leading to overuse
-- Insufficient shoulder core stability
-- Incorrect grip position or striking technique
-
-**Prevention Methods:**
-- Thoroughly warm up the shoulder joint and rotator muscles, emphasizing shoulder circles and T-Y-W series movements
-- Strengthen shoulder stability through exercises like push-up holds and dead bugs
-- Promote balanced development of back and chest muscles to prevent anterior-posterior imbalance
-- Perform 2-3 shoulder strength sessions weekly, such as pull-ups and reverse flyes
-- Avoid consecutive high-intensity serves during matches, allowing adequate shoulder rest
+**Prevention:**
+- Include shoulder circles and Y, T, and W arm raises in your warm-up
+- Do shoulder and upper-back strength work 2-3 times a week, such as resistance-band rows, external rotations, and reverse flyes
+- Increase the number of overheads and hard drives gradually
+- Turn your trunk to drive the arm instead of relying on the shoulder alone
 
 ### Tennis Elbow and Golfer's Elbow
 
-Tennis elbow (lateral epicondylitis) is inflammation of the lateral epicondyle of the humerus, primarily affecting the attachment point of muscles on the outer forearm. Golfer's elbow (medial epicondylitis) is inflammation of the medial epicondyle. Both injuries result from repetitive gripping and swinging motions with incorrect force application.
+Tennis elbow affects the extensor tendons on the outside of the elbow, and golfer's elbow affects the flexor tendons on the inside. Both are now usually classed as tendinopathies, and both are linked to repeated gripping and twisting of the wrist and forearm.
 
 **Symptoms:**
-- Pain on the outer (tennis elbow) or inner (golfer's elbow) side of the elbow, particularly during gripping, swinging, or squeezing
-- Pain that may radiate to the forearm and wrist
-- Weakened grip strength, making it difficult to make a fist or grip objects tightly
+- Pain on the outside (tennis elbow) or inside (golfer's elbow) of the elbow that worsens when you grip a paddle, wring a towel, or lift something
+- Pain that may spread into the forearm
+- Weaker grip
 
-**Common Causes:**
-- Prolonged repetitive hitting with accumulated forearm muscle fatigue
-- Striking with the elbow positioned too low, causing excessive forearm force
-- Incorrect grip (too tight or improper technique)
-- Paddle weight too heavy, excessive swing weight, or improper grip size
-- Lack of forearm strength training
+**Prevention:**
+- Hold the paddle at about 3 out of 10 in the ready position and firm up only enough at contact (see [Chapter 3](03_hold_paddle.md))
+- Choose a paddle with a suitable weight and grip size (see [Appendix VI](appendix_equipment.md))
+- Increase practice volume gradually, and do not use the wrist in place of trunk rotation
+- Do forearm strength work 2-3 times a week, such as wrist curls, wrist extensions, and forearm rotations
 
-**Prevention Methods:**
-- Regularly stretch forearm muscles, including static stretching of flexor and extensor muscles
-- Build forearm muscle strength using grip balls and resistance bands
-- Maintain a relaxed grip, following the "30% grip pressure" principle
-- Use an appropriately weighted paddle (typically 7-9 ounces)
-- Include adequate rest and recovery periods during training
-- Perform targeted forearm training 2-3 times weekly, such as wrist curls/extensions and pronation/supination exercises
+If the elbow already hurts, first cut back on the movements that trigger the pain. [Exercise therapy works better overall](https://doi.org/10.1136/bjsports-2020-102525) than passive treatment, though the difference is small. See a doctor if rest and self-care for [at least 2 weeks](https://www.nhs.uk/conditions/tennis-elbow/) do not help.
 
-### Achilles Tendinitis
+### Achilles Tendinopathy and Rupture
 
-The Achilles tendon is the strongest tendon in the human body, connecting the calf muscles to the heel. The frequent forward and backward movements and rapid starts and stops in pickleball create repetitive stretching and stress on the Achilles tendon.
+The Achilles tendon connects the calf muscles to the heel and carries high loads when you stop, start, and push off. Repeated overload can cause tendinopathy (formerly called tendinitis), and a sudden push can rupture the tendon. [One study](https://doi.org/10.5435/JAAOS-D-25-00809) reached 28 players who had ruptured an Achilles tendon playing pickleball: 68% were hurt within their first month of play, and 32% were playing for the first time. New players, and middle-aged and older players returning after a long break, should be especially careful with playing time and sudden starts and stops in the first few weeks.
 
 **Symptoms:**
-- Pain behind the heel or in the lower calf, especially at the beginning or end of exercise
-- Heel pain upon waking that may ease after a few steps
-- Increased pain with jumping or rapid movement
-- Obvious tenderness when touching the Achilles tendon
+- Pain at the back of the heel or lower calf, most noticeable in the morning or at the start of activity
+- A tender or thickened tendon
+- With a rupture, possibly an audible pop, followed by severe pain near the heel and inability to rise onto the toes or walk; stop at once and get medical care
 
-**Common Causes:**
-- Rapid increase in training volume without allowing the Achilles tendon to adapt
-- Excessive tightness in calf muscles, creating high tension in the Achilles tendon
-- Extended training on hard courts
-- Inadequate warm-up before high-intensity exercise
-- Insufficient shoe support or improper heel height
+**Prevention:**
+- Start with brisk walking and two-leg calf raises, then gradually add playing time and changes of direction
+- Do calf raises twice a week, and move to single-leg raises only when they are pain-free and stable
+- Stretch the calves as described in Section 4.6, without causing pain in the tendon
+- Wear well-cushioned court shoes whose soles are not worn smooth
 
-**Prevention Methods:**
-- Thoroughly stretch calf muscles (gastrocnemius and soleus), holding each stretch for 30-60 seconds, 2-3 times daily
-- Use a foam roller for self-massage of the calf, releasing muscle tension
-- Gradually increase training intensity, avoiding sudden increases in volume
-- Wear appropriate athletic shoes providing adequate arch support and cushioning
-- Build calf muscle strength through single-leg calf raises
-- Wear athletic socks on the court for additional support and cushioning
+### Knee Problems
 
-### Knee Issues
-
-The knee bears much of the body's weight while requiring frequent directional changes, acceleration, and deceleration during pickleball. Common knee problems include patellofemoral pain syndrome and meniscal injuries.
+Changes of direction, squatting, and sudden stops add to the load on the knee. Common problems include patellofemoral pain (pain at the front of the knee) and meniscus injuries.
 
 **Symptoms:**
-- Pain in the front of the knee, especially when climbing stairs, squatting, or after prolonged running
-- Pain on the inner or outer side of the knee
-- Knee swelling or feeling of instability
-- Popping sounds or catching sensations in the knee
+- Pain at the front of the knee, especially on stairs, when squatting, or after long sitting
+- Pain on the inner or outer side of the knee, sometimes with swelling
+- Locking or giving way, which may indicate a meniscus or ligament injury and needs medical care
 
-**Common Causes:**
-- Imbalance between quadriceps and hip muscles, causing knee misalignment
-- Incorrect landing form, with knee valgus or varus
-- Excessive or rapidly increased training intensity
-- Insufficient leg flexibility and strength
-- Worn shoe soles causing unstable landings
+**Prevention:**
+- Strengthen the quadriceps and hip muscles, starting with sit-to-stands and supported split squats and moving to single-leg work once you are stable
+- Keep your knees in line with your toes when you squat, change direction, and land; do not let them cave inward
+- Increase time and intensity on hard courts gradually
+- Replace shoes once the soles are worn smooth
 
-**Prevention Methods:**
-- Strengthen quadriceps and hip muscles, particularly hip abductors for lateral stability
-- Perform functional exercises like single-leg squats, lunges, and single-leg deadlifts
-- Improve landing technique, ensuring knee alignment with toes while avoiding knee valgus
-- Regularly stretch and massage muscles around the thigh and knee
-- Choose supportive athletic shoes and regularly check for sole wear
-- Gradually increase training time and intensity on hard courts
+### Eye Injuries
+
+A ball, a paddle, or a fall can injure the eyes. [U.S. emergency department data](https://doi.org/10.1001/jamaophthalmol.2025.3577) include severe cases such as retinal detachment and orbital fracture, with more injuries among players 50 and older. Sports eye protection is recommended; [Appendix VI](appendix_equipment.md) explains how to choose it. Get medical care right away for [changes in vision, severe pain, or bleeding](https://www.nhs.uk/conditions/eye-injuries/) after an eye injury, or for sudden flashes, many new floaters, or a dark shadow in your vision.
 
 ## 4.6 Scientific Warm-up and Stretching
 
 ### Pre-Exercise Warm-up (Dynamic Stretching)
 
-The goal of dynamic warm-up is to elevate core body temperature, activate muscles, improve neuromuscular coordination and joint range of motion, and prepare the body for high-intensity exercise. A warm-up may help reduce injury risk, but it cannot guarantee that an injury will not occur.
+A dynamic warm-up raises body temperature, increases joint range of motion, and prepares the body for the movements to come. In soccer, the FIFA 11+ warm-up, which includes strength, balance, and change-of-direction exercises, [reduced injuries by about 39%](https://doi.org/10.1136/bjsports-2016-097066). That figure cannot be applied directly to pickleball.
 
-**Key Principles of Scientific Warm-up:**
+Build intensity gradually, work through the shoulders, trunk, hips, knees, and ankles, and finish with movements close to those used in play. Go on court soon after warming up. If you have to wait long, move for a few more minutes first.
 
-1. **Progressive Principle**: Start with low intensity and gradually increase, allowing the body time to adapt
-2. **Comprehensive Activation Principle**: Activate all major muscle groups and joints that will be involved in exercise
-3. **Specificity Principle**: Warm-up movements should resemble the primary activities, activating similar neuromuscular pathways
-4. **Timing Principle**: Begin exercise immediately after warm-up, typically within 5 minutes
+**Complete Warm-up Program (10-15 minutes in total):**
 
-**Recommended Warm-up Program (before a structured training session or a match, 10-15 minutes total):**
+Phase 1: Aerobic activity (2-3 minutes)
+- Walk briskly, march in place, or jog lightly, raising your heart rate gradually
+- Add hops or jump rope only after meeting the high-impact prerequisites in Section 4.3
 
-Phase One: General Aerobic Warm-up (2-3 minutes)
-- Light jogging or brisk walking on the spot, gradually raising heart rate
-- Simple jumping or jump rope to activate lower limb muscles (only after meeting the high-impact prerequisites in 4.3)
+Phase 2: Joint mobility (3-4 minutes)
+- Shoulder circles: 10 forward and 10 backward
+- Trunk turns: 10 to each side
+- Hip circles: 10 clockwise and 10 counterclockwise
+- Ankle circles: 10 in each direction on each side
 
-Phase Two: Joint Mobilization (3-4 minutes)
-- Shoulder circles: 10 forward, 10 backward
-- Trunk rotations: 10 on each side
-- Hip circles: 10 clockwise, 10 counterclockwise
-- Knee rotations: In place, lifting knees high with rotation movements
+Phase 3: Dynamic stretching (3-5 minutes)
+- Forward-backward and side-to-side leg swings: hold a support, 10-12 of each per leg
+- Walking lunges: 10-12 steps per side, lowering the back knee without touching the ground
+- Walking high knees: 10-12 steps per side, raising the knees gradually higher
+- Y, T, and W arm raises: stand or bend forward, and move the shoulder blades
 
-Phase Three: Dynamic Stretching (3-5 minutes)
-- Forward leg stretches: 10-12 per leg, keeping knees slightly bent
-- Side leg stretches: 10-12 per side, maintaining upright posture
-- Walking lunges: 10-12 per side, keeping knee no lower than ground level
-- Walking high knees: 10-12 per side, progressively raising leg height
-- Hip circles: Large steps with forward trunk lean, feeling hip stretch
-- T-Y-W shoulder movements: Performed standing or bent over, activating scapular and shoulder stabilizers
-
-Phase Four: Sport-Specific Movements (2-3 minutes)
-- Slow swing motions: Simulating forehand and backhand strikes, gradually increasing speed
-- Easy movement: Lateral shuffles and forward-backward movement, progressively increasing pace
-- Light hitting: Easy practice at 70-80% intensity
+Phase 4: Sport-specific movement (2-3 minutes)
+- Shadow forehands and backhands, from slow to fast
+- Side shuffles and forward-backward movement, gradually speeding up
+- A few rallies at 70-80% effort
 
 ### Post-Exercise Stretching (Static Stretching)
 
-The goal of static stretching is to release muscle tension, restore joint range of motion, promote blood circulation, and facilitate waste metabolism. Static stretching after exercise can help maintain flexibility, but it is not a guarantee against delayed-onset muscle soreness.
+Do static stretches after an easy walk, while your muscles are still warm. Stretch to mild tension, not pain, breathe normally, and do not bounce. To improve flexibility, follow [ACSM's stretching advice](https://pubmed.ncbi.nlm.nih.gov/21694556/): about 60 seconds in total per stretch, at least 2 days a week.
 
-**Key Principles of Scientific Stretching:**
+**Complete Stretching Program (15-20 minutes in total):** Hold each stretch for 30 seconds and do it twice. Do single-side stretches on both sides.
 
-1. **Timing Principle**: Perform after adequate cool-down when heart rate has returned near resting level
-2. **Gentleness Principle**: Stretch until feeling gentle muscle tension, but without pain
-3. **Duration Principle**: Aim for [about 60 seconds per stretch](https://pubmed.ncbi.nlm.nih.gov/21694556/) as recommended by the ACSM. You can split this into 2-3 holds.
-4. **Completeness Principle**: Stretch all major muscle groups used during exercise
+- **Gastrocnemius** (back of the calf): lunge facing a wall with your hands on it, back leg straight and back heel down, and shift your body forward.
+- **Soleus** (deep calf): same position, but bend the back knee slightly and keep the back heel down.
+- **Quadriceps** (front of the thigh): stand with support and pull one heel toward your buttocks, knees together.
+- **Hamstrings** (back of the thigh): sit with one leg straight, keep your back straight, and lean forward from the hips.
+- **Gluteus maximus**: sit on a chair, rest one ankle on the opposite thigh, and lean forward with a straight back.
+- **Iliopsoas** (front of the hip): kneel in a lunge with the back knee down, keep your trunk upright, and move your hips forward.
+- **Chest**: clasp your hands behind your back, or hold the ends of a towel, and slowly raise your arms.
+- **Back of the shoulder**: bring one arm across your chest and press gently on the upper arm with the other hand.
+- **Trunk rotation**: lie on your back and let one knee fall to the opposite side, keeping both shoulders on the floor.
 
-**Recommended Post-Exercise Stretching Program (15-20 minutes total):**
-
-- **Gastrocnemius Stretch** (back of calf): Lunge position with back heel on ground, body leaning forward. Hold 30 seconds per side, 2 sets.
-- **Soleus Stretch** (deep calf): Squat position with heel planted, front leg knee bent. Hold 30 seconds per side, 2 sets.
-- **Quadriceps Stretch** (front thigh): Standing, pulling heel toward buttocks, keeping knee aligned. Hold 30 seconds per side, 2 sets.
-- **Hamstring Stretch** (back thigh): Seated or standing forward fold, feeling posterior thigh stretch. Hold 30 seconds, 2 sets.
-- **Gluteus Maximus Stretch**: Seated, one leg crossed over the other, trunk leaning forward. Hold 30 seconds per side, 2 sets.
-- **Hip Flexor Stretch** (front hip): Lunge position with back knee down, hips shifted forward. Hold 30 seconds per side, 2 sets.
-- **Chest Stretch**: Hands clasped behind back or holding towel ends, smoothly raising arms. Hold 30 seconds, 2 sets.
-- **Shoulder Stretch**: One arm crossing body, other hand gently pressing elbow, stretching outer shoulder. Hold 30 seconds per side, 2 sets.
-- **Spinal Rotation Stretch**: Lying on back, one leg crossed over to opposite side, gently rotating to stretch spine and glutes. Hold 30 seconds per side, 2 sets.
+People with osteoporosis should [avoid bending the spine deeply](https://doi.org/10.1136/bjsports-2021-104634). If you have back pain or osteoporosis, ask a doctor or physical therapist to adapt these stretches first.
 
 ## 4.7 Age-Specific Protection Recommendations
 
 ### Youth Athletes (12-18 years)
 
-Adolescents are in the physical development stage, with bones still growing, particularly growth plates at the ends of long bones that are especially vulnerable to injury. Additionally, this age group may experience decreased muscle flexibility and imbalanced strength growth.
+Young players' bones are still growing, so growth plates and tendon attachments are vulnerable to repeated stress.
 
-**Protection Focus:**
-- **Growth Plate Protection**: Avoid excessive repetitive or high-impact movements, limiting training to no more than 4 times weekly
-- **Flexible Training Schedule**: Each training method (serving, lobbing, hitting hard) should be performed no more than 2-3 times weekly, avoiding overuse of single muscle groups
-- **Strength and Flexibility Balance**: Perform strength training 2-3 times weekly while ensuring adequate stretching time
-- **Adequate Recovery**: Ensure at least 1-2 complete rest days weekly and 7-9 hours of sleep nightly
-
-**Special Considerations:**
-- Avoid adult-level high-intensity training; progressively build training foundation
-- Watch for growth pain symptoms (knee and Achilles tendon pain); discontinue training and seek medical care if persistent
-- Emphasize technical correctness over power, avoiding improper form to increase strength
+- **Practice volume**: Rotate the skills you practice and take 1-2 full rest days each week. The American Academy of Pediatrics advises [2-3 months off from any one sport each year](https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx)
+- **Strength training**: 2-3 times a week under adult supervision, learning the movement before adding load
+- **Sleep**: [8-10 hours a night](https://doi.org/10.5664/jcsm.5866) for ages 13-18 and 9-12 hours at age 12
+- **Pain**: Recurring pain below the kneecap, at the heel, or on the inside of the elbow may be [apophysitis](https://pubmed.ncbi.nlm.nih.gov/31083875/). Do not dismiss it as ordinary "growing pains"; stop training and see a doctor
 
 ### Adult Athletes (18-40 years)
 
-Adult bodies are fully developed with the strongest recovery and adaptation capacity. This age group can tolerate high-intensity training, but overtraining and cumulative injuries should still be monitored.
+Players in this age group can handle higher intensity. The main risks are building up too fast and recovering too little.
 
-**Protection Focus:**
-- **Progressive Overload**: Increase weekly training volume by no more than 10%, avoiding rapid intensity increases
-- **Varied Training**: Combine different training types (aerobic, strength, flexibility, skill) to prevent single-pattern injuries
-- **Active Recovery**: Perform easy training, stretching, and massage after high-intensity sessions
-- **Nutritional Support**: Ensure adequate protein, carbohydrates, and antioxidant intake
-
-**Special Considerations:**
-- Monitor overtraining symptoms: persistent fatigue, elevated resting heart rate, sleep problems, decreased immunity
-- Perform a "deload week" monthly, reducing training intensity to 50-70% of normal, allowing recovery
-- Regularly self-assess; if experiencing fatigue or pain for consecutive weeks, reduce training volume
+- **Building up**: Follow the progression rules in Section 4.3. "No more than 10% per week" is only a rule of thumb: [a randomized trial of 532 novice runners](https://doi.org/10.1177/0363546507307505) did not find that it reduced injuries
+- **Balance**: Combine aerobic, strength, flexibility, and technical work instead of only playing matches
+- **Overtraining**: Cut back if you notice lasting fatigue, a higher resting heart rate, poorer sleep, or declining results; see a doctor if things do not improve after 2 weeks
 
 ### Middle-Aged Athletes (40-65 years)
 
-Although recovery speed slows with age, middle-aged individuals can maintain and improve fitness with scientific training. Training focus should shift from power and speed toward strength maintenance, flexibility, and movement control.
+Recovery gradually slows, so training shifts toward maintaining strength, flexibility, and movement control.
 
-**Protection Focus:**
-- **Strength Maintenance**: Perform strength training 2-3 times weekly, emphasizing large muscle groups to prevent falls and injuries
-- **Flexibility and Mobility**: Practice stretching and dynamic movement exercises 3-4 times weekly to maintain joint range of motion
-- **Low-Impact Play**: Emphasize low-impact techniques like lobbing and volleying, reducing frequency of rapid runs and hard hits
-- **Adequate Recovery**: Schedule longer recovery periods with 2-3 easy training or complete rest days weekly
-
-**Special Considerations:**
-- Perform regular physical examinations monitoring bone density, cardiovascular health, and muscle strength
-- If preexisting conditions exist (such as arthritis or hypertension), train under medical supervision
-- Emphasize control and stability, avoiding injury risk for the sake of winning
+- **Strength and balance**: 2-3 times a week, covering the major muscle groups
+- **Playing style**: Use more dinks and placement, with less all-out chasing and hard hitting
+- **Recovery**: Schedule 2-3 days of easy practice or full rest each week
+- **Medical conditions**: If you have heart disease, high blood pressure, diabetes, or arthritis, or have been inactive for a long time, talk to a doctor before raising intensity
 
 ### Senior Athletes (65+ years)
 
-With advancing age, muscle mass and bone density naturally decline, and movement agility and reaction speed decrease. However, pickleball's low-impact nature makes it ideal for this age group.
+Muscle mass, bone density, and reaction speed decline with age, which raises the risk of falls and fractures.
 
-**Protection Focus:**
-- **Fall Prevention**: Practice balance and proprioceptive training to reduce fall risk
-- **Bone Density Maintenance**: Perform weight-bearing exercises, and add moderate high-impact activities (such as light jumping) only when medically appropriate; if you have osteoporosis, joint pain, balance problems, or a fracture history, choose low-impact strength and balance training after medical guidance
-- **Cardiovascular Health**: Perform moderate-intensity aerobic activities, such as light rallying and movement
-- **Independence Maintenance**: Train muscles supporting daily activities (rising, walking, climbing stairs)
-
-**Special Considerations:**
-- Emphasize match control rather than speed, prioritizing the "slow hitting fast" strategy
-- Regularly check vision and hearing to ensure proper ball tracking and understanding opponent instructions
-- Communicate any pain or discomfort with your doctor; do not endure pain silently
+- **Fall prevention**: Practice balance and leg strength every week. [A Cochrane review](https://doi.org/10.1002/14651858.CD012424.pub2) found that exercise lowers the rate of falls by about 23% among older people living in the community
+- **Bone health**: Keep up strength and weight-bearing exercise. If you have osteoporosis, a past fracture, balance problems, or joint pain, have a doctor assess you before you add light hops or other impact
+- **Everyday function**: Practice sit-to-stands, calf raises, and step-ups
+- **Playing style**: Rely on control and placement and let unreachable balls go; have your vision and hearing checked regularly
 
 ## 4.8 Post-Exercise Recovery Strategies
 
-### Acute Phase Recovery (0-48 hours)
+### First Care for Acute Injuries (0-48 Hours After Injury)
 
-**Ice (Cryotherapy)**
-Ice therapy reduces local temperature, decreasing blood flow and inflammatory response, thereby reducing pain and swelling.
-- Timing: Begin as soon as possible after exercise, ideally within 15 minutes
-- Method: Ice pack or ice water, separated by towel to avoid direct skin contact
-- Duration: 15-20 minutes per session, repeating every 2-3 hours, continuing for 48 hours
+You do not need ice after a normal session. For a mild sprain or strain, follow [NHS advice](https://www.nhs.uk/conditions/sprains-and-strains/):
 
-**Compression**
-Compression wrapping limits swelling, maintains joint stability, and reduces secondary injury risk.
-- Method: Use elastic bandages or compression socks, wrapping from bottom to top
-- Pressure: Snug without pain; one finger should fit comfortably
-- Duration: Can be worn throughout the day, but should be relieved at night
+- **Protect and rest**: Stop playing and keep weight off the injured area as much as you can
+- **Ice**: Wrap an ice pack in a towel and apply it for up to 20 minutes every 2-3 hours. Ice can ease pain, but there is [limited evidence](https://blogs.bmj.com/bjsm/2019/04/26/soft-tissue-injuries-simply-need-peace-love/) that it speeds healing
+- **Compress**: Wear an elastic bandage during the day and take it off before bed; loosen it at once if the limb becomes numb, cold, or discolored
+- **Elevate**: Raise the injured area above heart level when resting
+- **Avoid**: No heat, alcohol, or massage of the injured area for the first two days
 
-**Elevation**
-Raising the injured limb uses gravity to promote blood return, reducing swelling.
-- Height: Elevate above heart level
-- Duration: Combine with ice therapy, especially during swelling phase
+Start moving the joint as soon as pain allows, so that it does not stiffen.
 
-**Activity (Movement)**
-Although called "rest," modern sports medicine emphasizes appropriate active movement.
-- Light activity maintains blood circulation and promotes recovery
-- Gentle movement within pain-free range is beneficial
-- Avoid complete bed rest unless medically recommended
+### Returning to Activity (From Day 2)
 
-### Sub-Acute Phase Recovery (2-7 days)
+Restore range of motion first, then add light resistance, and finally running and changes of direction. Progress by symptoms, not by a fixed number of days, and step back if pain or swelling increases. Heat can ease stiffness: apply it for 15-20 minutes at a time and take care not to burn the skin.
 
-**Heat Therapy**
-After acute inflammation subsides, heat therapy increases blood flow and promotes tissue repair.
-- Timing: Begin 48 hours after injury
-- Method: Heating pad, warm water soaking, or hot bath
-- Duration: 15-20 minutes per session, 1-2 times daily
+Most sprains and strains feel better after about 2 weeks, but strenuous exercise such as running may have to wait up to about 8 weeks.
 
-**Massage and Foam Rolling**
-Self-massage and foam rolling relieve muscle tension and improve blood circulation.
-- Foam rolling: Slowly roll along muscle direction, pausing at tender points for 15-30 seconds
-- Manual massage: Use thumbs or knuckles for deep tissue massage, avoiding direct pressure on injury site
+### Nutrition, Hydration, and Sleep
 
-**Progressive Rehabilitation Exercises**
-Gradually restore normal range of motion and strength.
-- Week One: Passive and active movement within pain-free range
-- Week Two: Add light resistance exercises
-- Week Three: Progressively increase intensity and difficulty
-
-### Long-term Recovery and Prevention (1 week and beyond)
-
-**Nutritional Support**
-Proper nutrition is fundamental for muscle and tissue repair.
-- **Protein**: tiered by training intensity — low-intensity 1.2-1.4, moderate 1.4-1.6, strength/high-intensity 1.6-2.0 grams per kilogram of body weight daily, to support muscle repair. Preferred sources: chicken, fish, eggs, legumes, Greek yogurt
-- **Carbohydrates**: As soon as possible after exercise, consume carbohydrates (about 1.0-1.2 g/kg) with protein (about 0.3 g/kg); a carb-to-protein ratio of about 3:1 is a common rule of thumb, to replenish muscle glycogen and synthesize protein
-- **Antioxidants**: Cherries, berries, and green tea contain antioxidants that reduce exercise-induced inflammation
-- **Hydration**: replace about 1.25-1.5 times the body weight lost during exercise (weigh-back is most accurate), in small frequent sips
-
-**The "Golden Window" of Post-Exercise Recovery (30-120 minutes)**
-
-Nutrition in the 30-120 minutes after exercise helps recovery; for recreational players, however, total daily protein and energy intake matters more than hitting a narrow window — the golden window mainly matters when training fasted or with another session soon after. Recommended approach:
-- Within 30 minutes post-exercise: Consume carbohydrate-protein combinations (such as banana with peanut butter or sports drinks)
-- Within 1-2 hours post-exercise: Eat a complete, nutritionally balanced meal
-
-**The Critical Role of Sleep**
-- Target: 7-9 hours of sleep nightly
-- Timing: Avoid intense training or caffeine consumption within 3 hours of bedtime
-- Quality Optimization: Maintain consistent sleep schedule; create a dark, cool, quiet sleeping environment
+- **Protein**: For people who train regularly, [1.4-2.0 g per kg of body weight per day](https://doi.org/10.1186/s12970-017-0177-8) is usually enough, spread across meals. Anyone with kidney disease should ask a doctor first
+- **Carbohydrate**: Only when two draining sessions are less than 4 hours apart do you need to refuel quickly, at [1.2 g per kg of body weight per hour](https://doi.org/10.1186/s12970-017-0189-4). Recreational players can simply eat normally through the day and need not worry about a "golden window"
+- **Fluids**: Drink small amounts often during play. Avoid [losing more than 2% of your body weight](https://doi.org/10.1249/mss.0b013e31802ca597), and do not drink so much that you gain weight. After heavy sweating, drink [somewhat more than the weight you lost](https://doi.org/10.1097/00005768-199610000-00009) and replace sodium through meals or a drink that contains it
+- **Antioxidant supplements**: A [Cochrane review](https://doi.org/10.1002/14651858.CD009789.pub2) found no meaningful reduction in muscle soreness; get antioxidants from fruit and vegetables instead
+- **Sleep**: Adults need [at least 7 hours a night](https://doi.org/10.5665/sleep.4716). Finish vigorous exercise [at least 1 hour before bed](https://doi.org/10.1007/s40279-018-1015-0), and have your last cup of coffee [about 9 hours before bed](https://doi.org/10.1016/j.smrv.2023.101764) or earlier
 
 ## 4.9 When to Seek Medical Help
 
-The following situations warrant immediate cessation of training and medical attention:
+**Call emergency services or go to the emergency department for:**
 
-1. **Acute Injuries**: Obvious sprains, fractures, joint dislocations, or muscle tears
-   - Symptoms: Sudden severe pain, swelling, deformity, inability to move
+- Chest pain, trouble breathing, fainting, or signs of heatstroke, as listed in Section 4.3
+- A [cracking sound](https://www.nhs.uk/conditions/sprains-and-strains/) at the time of injury; a limb that is deformed, numb, cold, or discolored; or inability to bear weight
+- Loss of consciousness, confusion, or repeated vomiting after a blow to the head. Anyone [taking blood thinners](https://www.nhs.uk/conditions/head-injury-and-concussion/) should get prompt care after a head injury even without symptoms
+- Changes in vision, severe pain, or bleeding after an eye injury
 
-2. **Persistent Pain** (lasting more than 3-5 days)
-   - Especially pain during exercise that doesn't ease with rest
-   - Or pain that worsens daily after exercise
+**Book a doctor's appointment soon for:**
 
-3. **Neurological Symptoms**
-   - Limb numbness or tingling sensation
-   - Muscle weakness or loss of control
-   - Radiating pain (pain following nerve pathways)
+- Pain that lasts more than 5 days without easing, or gets worse day by day
+- Swelling or bruising that is still increasing after 3-5 days, or that clearly limits movement
+- A joint that repeatedly gives way, slips out of place, or locks
+- Numbness, tingling, or weakness in a limb, or pain that shoots down an arm or leg
+- Fever or chills along with the injury
 
-4. **Unrelieved Swelling and Bruising**
-   - Still increasing after 3-5 days
-   - Accompanied by significant movement limitation
-
-5. **Joint Instability**
-   - Joint feels like it's slipping or dislocating
-   - Recurring joint problems
-
-6. **Systemic Symptoms**
-   - Accompanied by fever, chills, or widespread muscle soreness
-   - May indicate infection or systemic illness
-
-**Medical Evaluation Process:**
-
-Initially consult a primary care physician (general practitioner) for preliminary assessment. The doctor may:
-- Inquire about the injury and medical history
-- Perform physical examination
-- Arrange imaging studies as needed (X-ray, ultrasound, MRI, etc.)
-- Provide treatment recommendations or referrals to specialists
-
-If injuries involve joints, muscles, or bones, referral to specialists may be necessary:
-- **Orthopedic Surgeon**: Treats bone and joint injuries
-- **Sports Medicine Physician**: Specializes in sports-related injuries
-- **Physical Therapist**: Assists with rehabilitation and prevention
+You can start with your primary care doctor or go directly to an orthopedic or sports medicine specialist. The doctor will ask how the injury happened, examine it, and order imaging or refer you to physical therapy if needed.
 
 ## 4.10 Creating a Personalized Injury Prevention Plan
 
-Effective injury prevention is not one-size-fits-all and should be tailored to individual circumstances.
+First list your own risks: past injuries, a recent jump in practice volume, limited strength or flexibility, or too little sleep. Then follow three steps:
 
-**Assess Your Risk Factors:**
+1. **Assess**: Record how long you can stand on one leg, whether you can do sit-to-stands and calf raises with control, and any symptoms after play and the next day
+2. **Train**: Work on one or two weak areas 2-3 times a week
+3. **Review**: Retest every 4 weeks and adjust by the rules in Section 4.3
 
-1. **Previous Injury History**: Previously injured areas are more susceptible to reinjury and require special attention
-2. **Sports History**: Transitioning from other sports (tennis, badminton) may bring specific weak points
-3. **Training Methods**: Certain training styles may place greater stress on specific areas
-4. **Physical Characteristics**: Insufficient flexibility, strength, and stability all increase injury risk
-5. **Lifestyle Factors**: Sleep deprivation, poor nutrition, and work stress all affect recovery
+For example, a player with a history of Achilles tendinopathy could do the following, with the approval of a doctor or physical therapist:
 
-**Develop Your Prevention Plan:**
+- Do calf raises twice a week, moving gradually from two legs to one
+- Extend the calf warm-up before play: brisk walking and calf raises first, then sudden starts and stops
+- Stretch the calves gently every day without causing tendon pain
+- Record weekly playing time and intensity, and do not increase both at once
 
-1. **Assessment**: Conduct a fitness evaluation including flexibility tests (sit-and-reach), single-leg stance time, single-leg squat ability, etc.
-2. **Identification**: Identify personal weak points and high-risk areas
-3. **Training**: Perform targeted training on weak areas 2-3 times weekly
-4. **Monitoring**: Assess progress regularly, at least every 4 weeks
-5. **Adjustment**: Modify training plan based on assessment results
-
-**Sample Personalized Plan:**
-
-If you have a history of Achilles tendinitis, your plan should include:
-- Daily calf stretching: Morning and evening, 60 seconds each
-- Weekly calf strength training twice: Single-leg raises, step training
-- 10 additional minutes of calf warm-up before playing
-- Post-exercise cryotherapy: 20 minutes of ice
-- Training volume monitoring: Track weekly training duration and intensity
-- Wearing supportive athletic shoes and athletic socks
-
-Following such a personalized plan can significantly reduce injury risk.
+A plan can reduce the triggers, but it cannot guarantee that the injury will not return.
 
 ## 4.11 Return-to-Play Guide After Injury
 
-After recovering from an injury, do not immediately resume full-intensity training. Premature return is the leading cause of re-injury. Follow a progressive return-to-play protocol.
+Do not go straight back to full-intensity training once symptoms disappear. An [international expert consensus](https://doi.org/10.1136/bjsports-2016-096278) treats return to sport as a process that runs alongside rehabilitation, with decisions shared by clinicians and the player. Coming back too early raises the risk of another injury: in [a study of ACL reconstruction](https://doi.org/10.1136/bjsports-2016-096031), each month that return was delayed, up to 9 months after surgery, cut the reinjury rate by about 51%.
 
 ### Prerequisites for Return
 
-Begin return-to-play training only after meeting ALL of the following conditions:
+Begin return training only when all of these are true:
 
-- No pain at the injury site during daily activities and light exercise
-- Joint range of motion restored to at least 90% of pre-injury levels
-- Muscle strength restored to at least 80% of pre-injury levels
-- Clearance from a doctor or physical therapist
+- Daily activities and light exercise cause no pain and no new swelling
+- Range of motion and strength are close to those of the uninjured side, with exact targets set by a physical therapist for your injury
+- A doctor or physical therapist has cleared you
 
 ### Four-Phase Return Plan
 
-**Phase 1 (Weeks 1-2): Basic Activity Restoration**
-- Light aerobic activity: walking, cycling (50% intensity)
-- Non-weight-bearing or light-weight exercises for the injured area
-- Goal: Verify that basic activities cause no pain
+| Phase | Activity | Move On When |
+|-------|----------|--------------|
+| **1: Basic activity** | Walking and cycling; unloaded or lightly loaded work for the injured area | No pain during activity or the next day |
+| **2: Sport-specific preparation** | Slow fed-ball drills and simple movement without sudden stops or turns; build up to 30-45 minutes | Two sessions in a row with no increase in symptoms |
+| **3: Restricted play** | Easy rallies, gradually adding changes of direction and scoring, but not all-out play | Movement is stable and two sessions in a row cause no increase in symptoms |
+| **4: Full return** | Normal intensity and frequency first, then competitive matches | Continue targeted work for the injured area |
 
-**Phase 2 (Weeks 3-4): Sport-Specific Preparation**
-- Light hitting practice (60-70% intensity), primarily slow multi-ball drills
-- Simple movement drills, avoiding sudden stops and turns
-- Gradually increase training duration (30-45 minutes per session)
-
-**Phase 3 (Weeks 5-6): Restricted Match Play**
-- Participate in casual rallies (75-85% intensity)
-- Gradually incorporate match elements, but avoid full competition
-- Monitor the injured area's response; stop immediately if discomfort occurs
-
-**Phase 4 (Weeks 7-8): Full Recovery**
-- Gradually restore normal training intensity and frequency
-- Participate in official matches
-- Continue preventive training and stretching
-
-### Key Principles
-
-- **Better slow than sorry**: Premature return is the leading cause of re-injury
-- **Pain is a signal**: Stop or reduce intensity immediately if pain occurs during training
-- **Maintain preventive training**: Continue targeted exercises for the injured area even after full recovery
-- **Monitor progress**: Evaluate recovery weekly; extend phases as needed
+How long each phase lasts depends on the injury. Mild sprains and strains usually take weeks; Achilles ruptures and ligament reconstructions take months. If pain or swelling increases in any phase, go back to the previous one, and see a doctor if it still does not settle.

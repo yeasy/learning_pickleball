@@ -2,100 +2,103 @@
 
 ## Rating and Levels
 
-Based on the [USA Pickleball skill levels](https://usapickleball.org/skill-level/), you can get a quick skill-level estimate (2.0 \~ 5.5) as follows. Skill levels are knowledge/proficiency guidance, while competitive player ratings are results-based. As of 2026, USA Pickleball-owned events use DUPR as the official exclusive rating system; other tours, clubs, or local events may still use UTR-P, self-rating bands, or their own divisions, so always follow the event's entry rules.
+This table is based on the [USA Pickleball skill levels](https://usapickleball.org/skill-level/). Use it to estimate your level; it is not a competitive rating. Competitive ratings come from match results. USA Pickleball uses [DUPR](https://usapickleball.org/skill-level/ratings/) for the events it owns, while other events may use UTR or their own divisions, so follow the entry rules of each event. UTPR, which appears in older materials, is a former tournament rating.
 
-Rating | Level | Definition
---- | --- | ---
-2.5 | Beginner | Can serve to the court; Return the ball but often with low quality; Occasionally have good quality returns.
-3.0 | Advanced Beginner | Knows the basic rules; Knows the importance of moving to the net and the third shot, but makes mistakes sometimes; Moves slowly and doesn't guarantee a reasonable move.
-3.5 | Intermediate | Master basic skills to certain degree; Can hit Dink and Drop shot in good quality consistently; Move quickly and master basic footwork; Begin to recognize one's own inadequacies correctly.
-4.0 | Advanced Intermediate | Master basic skills solidly; Master the variation of rotation and placement, and can hit different shots with the same action; Can attack during Dink and reset the opponent's attack; Observe other players during the game and adjust strategies in real time.
-4.5 | Advanced | Comprehensive and flexible use of techniques; Few unforced errors; Able to return the ball when forced.
-5.0 | Professional | No longer stick to specific skills; Able to control the game rhythm; Naturally control the ball's placement, speed, and rotation.
-5.5+ | Master | Build a systematic understanding of pickleball theory and skills; Often win medals in professional tournaments.
+| Level | Name | Description |
+| --- | --- | --- |
+| 2.5 | Beginner | Limited experience. Sustains short rallies with players of equal ability. Hits medium-paced shots but lacks depth, direction, and consistency. |
+| 3.0 | Advanced Beginner | Gets serves and returns in fairly consistently, with limited depth control. Is learning to use the drop to get to the net. Makes frequent unforced errors. |
+| 3.5 | Intermediate | Has a consistent forehand and an improving backhand. Dinks more consistently, with some control of height and depth. Gets mixed results on third shots. Moves as a team with a partner. |
+| 4.0 | Advanced Intermediate | Varies the speed and spin of serves. Hits third shots consistently. Blocks hard volleys and resets. Adjusts to opponents. Makes few unforced errors. |
+| 4.5 | Advanced | Has a complete set of shots. Moves opponents with placement and pace. Turns defense into offense. Rarely makes unforced errors. |
+| 5.0 | Expert | A top-caliber player who performs consistently in competition and has the tournament results to show it. |
+| 5.5+ | Expert Pro | The highest skill level. |
 
 ## Court Etiquette
 
-Players should actively participate in the competition with a civilized attitude, and enjoy the fun of sports while competing for victory.
-
-The basic courtesy rules include:
-
-* No matter the skill level, respect the opponents, partners and referees, and participate in the game;
-* When serving the ball, report the score aloud. To question the called score, stop play and ask before the return of serve is hit (stopping a rally over a correct score call is a fault);
-* Obey the referee's judgment, and the receiver shall make the line call in the absence of a referee;
-* When the ball is on your side, you should pick up the ball in time, and if the next ball is served by the opponent, you will take the initiative to give the ball to the opponent;
-* When the ball enters other people's field, you should shout to remind, and do not enter other people's field without authorization;
-* When disturbed (if other balls enter the court), you should raise your hand and call for a pause. The score earned before the interference is valid;
-* Participate in the competition with a peaceful mind, and do not make too much noise to interfere with the game except for necessary low-voice communication with partner;
-* When the other side scores, encourage them appropriately; when the other side loses points, it is not advisable to celebrate vigorously;
-* In recreational games, try to avoid hitting to the opponent's head, neck and other vulnerable parts when smashing the ball in front of the net.
+* Respect your opponents, partner, and officials, and take every game seriously;
+* Call the score clearly before you serve. To question it, stop play and ask before the return of serve is hit. If the score was correct, the player who stopped play commits a fault (6.F);
+* When there is a referee, accept the ruling. Without one, the players on the side where the ball lands make the line call. If they did not see the ball clearly or are not sure, the ball is in (8.A, 8.E, 8.F);
+* Pick up balls that stop on your side, and send the ball to your opponents if they serve next;
+* If your ball rolls onto another court, call out a warning. Do not walk onto that court without permission;
+* If a stray ball or something else interferes with play, call it before the ball is dead and replay the rally (9.C.2);
+* Talk with your partner as needed, but avoid sounds and movements that distract others;
+* Do not celebrate your opponents' errors loudly;
+* In recreational play, do not aim smashes at an opponent's head or neck.
 
 ## Common Misconceptions About Pickleball
 
 ### Pickleball Is a Newly Invented Sport
 
-Pickleball was actually invented in 1965 and has over 60 years of history, which is much longer than many people think.
+Pickleball was invented in 1965 and is more than 60 years old (see [Chapter 1](01_background.md)).
 
 ### Pickleball Is Mainly Played by Older People
 
-In fact, the average age of pickleball's mainstream players is decreasing year by year, now around 35 (it was above 40 around 2020). More and more young people are joining this sport, enjoying the fun of competition and entertainment.
+People of all ages play. In a 2025 US survey, players aged 13 \~ 24 had the highest participation rate (see [Chapter 1](01_background.md)).
 
 ### You Can't Get Injured Playing Pickleball
 
-Like any sport, pickleball carries a risk of injury, with people suffering from joint injuries, eye injuries, etc., every year. Necessary warm-ups, proper techniques, and appropriate equipment can reduce the risk of injury, but it should never be taken lightly.
+Common injuries include muscle and joint injuries, fractures from falls, and eye injuries. Warming up, good technique, proper shoes, and eye protection lower the risk but cannot remove it (see [Chapter 4](04_fitness.md)).
 
 ### Pickleball Is Slow
 
-In fact, although absolute ball speeds in pickleball are generally lower than the fastest shots in tennis or badminton, the small court and close net-front exchanges leave players an extremely short reaction window. In high-level matches, especially during quick attacks near the net, extremely fast reactions and refined skills are required.
+The ball is usually slower than the fastest shots in tennis and badminton, but players at the net stand close together and have very little time to react (see [Section 20.14](20_faq.md)).
 
 ### Pickleball Is Easy to Learn
 
-Indeed, the basic rules of pickleball are relatively simple, but to play well, one needs to learn a lot of techniques, strategies, and undergo long-term training. It's easy to learn but hard to master.
+The basic rules are simple, and most people can start quickly. To improve, you still need systematic practice in technique and tactics.
 
 ### Pickleball Does Not Require High Physical Fitness
 
-This view is completely wrong. Although recreational pickleball does not require much physical strength, professional matches, especially singles, require players to have good physical fitness, quick mobility, and sharp reaction speed, making it a sport with high physical demands.
+You can control the intensity of recreational doubles, but high-level play, especially singles, demands a lot of endurance, movement, and quick reactions.
 
 ### Playing Pickleball Is Inexpensive
 
-Entry-level pickleball equipment is indeed relatively cheap, but pursuing professional-level gear can be costly, especially high-quality paddles and shoes. Additionally, considering the costs of professional courts, training, and participating in competitions, there is no end to the money one can spend.
+Entry-level equipment is fairly cheap. High-end paddles, shoes, court fees, lessons, and tournaments add up quickly. See the budgets in [Appendix VI](appendix_equipment.md).
 
 ### Pickleball Can Only Be Played Outdoors
 
-Pickleball can be played both indoors and outdoors, and many places have specially designed indoor pickleball courts. It's important to note that there are different balls for outdoor and indoor play.
+You can play indoors or outdoors. There are indoor and outdoor balls, so choose one that suits the venue.
 
 ### Equipment Used by Professional Athletes Is the Best
 
-The paddles used by professional athletes are not necessarily suitable for everyone. The choice of paddle depends on personal style. Moreover, the equipment used by professionals is often determined by their sponsors.
+A professional's paddle suits that player's style and strength, and sponsorship contracts often influence the choice. It may not suit you.
 
 ### You Must Wait for the Ball to Bounce Before Entering the Non-Volley Zone
 
-In fact, this rule means that in the Non-Volley Zone, also known as the "kitchen," players cannot hit the ball before it bounces (volley). However, players can enter the Non-Volley Zone at any time.
+You may enter the non-volley zone at any time, but you may not volley while in it. If you are standing in the zone, let the ball bounce before you hit it. Your momentum after a volley must not carry you into the zone either (11.A).
 
-## Key 2026 Rule Points
+## Key Points of the 2027 Rulebook
 
-As pickleball evolves, rules continue to be refined. The first group below lists rules that actually changed according to USA Pickleball's official *2026 Rulebook Change Document* (published December 17, 2025; edited January 30, 2026). The second group covers long-standing rules that beginners often ask about; they are not new for 2026. Numbers in parentheses are 2026 rule numbers: **the 2026 rulebook renumbered the entire book**, so the older 4.x, 6.x, and 11.x numbers still circulating online no longer match. Actual officiating should always follow the formal rule text adopted by the event.
+The 2027 rulebook was published on December 22, 2026, and does not state an effective date. For a tournament, follow the edition the event uses. Numbers in parentheses are 2027 rule numbers. Some, including those in Sections 3 and 8, differ from 2026, and most older numbers still found online no longer apply.
 
-### New or Revised in 2026
+### Main Changes in 2027
 
-1.  **Partner Disagreement** (8.H): In doubles, when partners disagree on a line call, conflict exists and the team's call is **IN**. The 2026 edition removed the old wording about appealing this call to the referee; a player who wants the opponent to decide can still ask under Rule 8.I.
-2.  **Extra Ball Visible or Dropped Fault** (24.B, 24.B.1): An extra ball carried by a player during a live rally must not be visible to the opponent and must remain in the player's possession. If the extra ball is visible to an opponent or falls onto the playing surface, it is a **Fault** against that player.
-3.  **"Clearly" Added to the Volley Serve** (7.C.1 – 7.C.3): At contact, the paddle must be moving in a clear upward arc, the highest point of the paddle head must clearly be no higher than the wrist, and the ball must clearly be no higher than the waist. USA Pickleball's stated reason is that "clearly" makes the rule stronger and more enforceable.
-4.  **Spin May Be Applied at Paddle Contact on the Serve** (7.B.2): No spin may be imparted by hand or paddle during the release, but **spin applied by the paddle at the moment of contact is legal** — a sentence now written into the rule itself. USA Pickleball calls this one of the most misunderstood rules.
-5.  **"Out" Calls Must Be Prompt** (8.F.3): If you return the ball, your "out" call must come before the opponent hits it and before the ball becomes dead. If you do not return it, a **prompt** call counts even after the ball is dead. The old rule allowed waiting until the next serve; 2026 removed that delay.
-6.  **Ball Hitting a Permanent Object After Bouncing** (10.C.5): When a ball bounces in your court, you fail to return it, and it then contacts a permanent object such as the net post, the fault is against you — the rally goes to the player who hit the shot. This matters most for [around-the-post shots](15_atp.md).
-7.  **Ball Hit by Two Players** (10.D.2): If both a player and their partner strike the ball while attempting one return, it is a fault against that team.
-8.  **Wheelchair Rules in Their Own Section** (25.A): The 2026 edition collected the previously scattered wheelchair rules into a dedicated section. Among them, a wheelchair player may let the ball bounce twice before returning it; the second bounce may be anywhere on the playing surface, and failure to return before a third bounce is a fault (25.A.9, 25.A.9.a).
+1.  **Coaching between rallies** (20.G): Coaching used to be limited to time-outs and the breaks between games. It is now also allowed after a rally ends and before the next score call starts, if it does not delay play and the coach stays off the court.
+2.  **A late serve is no longer an immediate fault** (6.D, 22.B.10): You must still serve within 10 seconds of the score call. In a refereed match, the first violation brings a verbal warning and a new score call, and later ones bring a technical warning.
+3.  **Position and server errors must be raised in time** (5.C.1, 5.C.1.d): There used to be no time limit. You must now stop play before the return of serve is hit, and stopping it later is a fault against you. The same limit applies when no score was called (6.G).
+4.  **Earlier deadline for calls and appeals** (8.J, 9.B.3.a, 19.D.1): You could once ask for the opponents' opinion on a line call, call a fault on them, or appeal a line call until the next serve was hit. The deadline is now the start of the next score call.
+5.  **No blowing or waving at the ball** (10.C.6): This rule is new. Within the non-volley zone or its imaginary extension beyond the sidelines, it is a fault to blow toward the ball or wave a paddle, hat, or anything else at it.
+6.  **You may pick up your partner's paddle** (12.A, 12.A.1): Holding two paddles during a rally used to be a fault. You may now pick up a paddle your partner dropped and hand it back, but you may not hit the ball while holding both.
+7.  **Changing the starting server requires notice** (21.F.3, 24.A): The rule used to say teams "should" give notice. They must now tell the referee, or the opponents if there is no referee, before the score call that begins the next game. Otherwise the change is not allowed.
 
-### Long-Standing Rules Players Often Ask About
+### Other Rules Still in Force
 
-* **Junior and Adult Age Events** (15.A.4, 15.A.3.c): Junior events are for players age 18 and younger. In adult age-qualified doubles, the younger partner determines the team's age classification.
-* **Line Judges and Challenges** (19.C – 19.D, 20.J.2): With line judges, they make the line and foot-fault calls for their assigned lines; players keep only their service-court centerline call and may override an official only in favor of the opponent. Only rally-ending shots can be appealed. An officiating-decision challenge goes to the Head Referee or Tournament Director; if the ruling is upheld, the player or team is charged a technical warning and a standard time-out. The rulebook defines a Video Replay Referee as part of the officiating team, but it does not create a universal player video-review right for ordinary matches.
+* **Line calls** (8.G.3, 8.I): If you return the ball, call "out" before the opponent hits it and before the ball becomes dead. If you do not return it, a prompt call counts. When partners disagree, the ball is in.
+* **Serving** (7.B.2, 7.C.1 \~ 7.C.3): A volley serve must "clearly" meet the requirements for the upward swing, the paddle head, and the height of the ball. You may not add spin as you release the ball, but spin created when the paddle hits it is legal (see [Chapter 5](05_serve.md)).
+* **Extra ball** (24.B, 24.B.1): In tournament play without a referee, it is a fault against you if an extra ball you carry is visible to an opponent or falls onto the playing surface while the ball is live.
+* **Ball hits a permanent object after landing** (10.C.5): If the ball lands in your court and you fail to return it before it touches a permanent object, such as the net post or a fence, it is a fault against you. For the exception, see [Chapter 15](15_atp.md).
+* **Both partners hit the ball** (10.D.2): If both partners' paddles strike the ball on the same return, it is a fault against their team.
+* **Wheelchair rules** (25.A.9, 25.A.9.a): A wheelchair player may let the ball bounce twice before returning it, and the second bounce may be anywhere on the playing surface. Failing to return it before a third bounce is a fault.
+* **Age events** (15.A.4, 15.A.3.c): Junior events are for players age 18 and younger. In adult age-group doubles, the younger partner determines the team's age group.
+* **Line judges and appeals** (19.C, 19.D): When there are line judges, players call only the service-court centerline on their own end, and may otherwise override an official only in the opponents' favor. Only rally-ending shots can be appealed.
+* **Challenging a referee's ruling** (20.J.2): The Head Referee or Tournament Director decides. If the ruling stands, the challenger is charged a standard time-out and receives a technical warning. If no time-out is left, the penalty is a technical foul.
 
 ## References
 
-* [USA Pickleball Rules](https://usapickleball.org/rules/);
-* [2026 USA Pickleball Rulebook Change Document](https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf);
+* [USA Pickleball rules page](https://usapickleball.org/rules/);
+* [2027 Official Rulebook](https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf);
+* [2027 Rulebook Change Document](https://usapickleball.org/docs/rules/USAP-Rulebook-Change-Document.pdf);
 * [Book rules and equipment provenance](https://github.com/yeasy/learning_pickleball/blob/main/sources/provenance.json);
 * [USA Pickleball Association](https://usapickleball.org);
 * [International Padel Federation: Rules of Padel](https://www.padelfip.com/wp-content/uploads/2025/12/FIP_Rules-of-Padel.pdf);
@@ -104,5 +107,5 @@ As pickleball evolves, rules continue to be refined. The first group below lists
 * [Global Pickleball Federation (GPF)](https://globalpickleballfederation.org/);
 * [Association of Pickleball Players (APP)](https://www.theapp.global);
 * [Professional Pickleball Association (PPA)](https://www.ppatour.com);
-* [Major League Pickleball](https://www.majorleaguepickleball.co);
+* [Major League Pickleball](https://majorleaguepickleball.com/);
 * [PickleballCN (Chinese Pickleball Community)](https://bbs.pickleballcn.com/).

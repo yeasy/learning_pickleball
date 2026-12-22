@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="476" viewBox="0 0 720 476" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Non-volley zone: legal or fault?</title>
+<desc id="d">Legal: volleying above the zone while standing outside it; stepping in to play a ball that has bounced. Fault: touching the zone line while volleying; being carried into the zone by momentum after a volley.</desc>
+<rect width="720" height="476" fill="#FFFFFF"/>
+<rect x="14.0" y="14.0" width="340.0" height="206.0" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1" />
+<rect x="15.0" y="206.0" width="338.0" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="183.0" y="206.0" width="147.0" height="8.0" rx="0" fill="#A7D8B4" stroke="none" stroke-width="1" />
+<line x1="15.0" y1="206.0" x2="353.0" y2="206.0" stroke="#4D5358" stroke-width="1.6" />
+<rect x="183.0" y="204.0" width="5.0" height="10.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<line x1="330.0" y1="206.0" x2="330.0" y2="145.1" stroke="#161616" stroke-width="3.5" />
+<line x1="325.0" y1="145.1" x2="335.0" y2="145.1" stroke="#161616" stroke-width="3" />
+<circle cx="34.0" cy="36.0" r="9.5" fill="#DEFBE6" stroke="#198038" stroke-width="1.4" />
+<path d="M29.5 36l3.4 4l6 -7.6" fill="none" stroke="#198038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="52.0" y="41.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Volley a ball above the zone from outside</text>
+<text x="52.0" y="60.0" font-size="12" text-anchor="start" fill="#525252">Feet clear of the zone and its line</text>
+<path d="M156.8 148.2L169.3 174.5L164.1 201.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156.8 148.2L146.2 174.5L141.0 201.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156.8 148.2L163.1 113.6" fill="none" stroke="#0F62FE" stroke-width="15.435" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.1 113.6L180.9 124.1L198.8 122.0" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.1 113.6L174.6 134.6L187.2 130.4" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="165.2" cy="98.9" r="8.8" fill="#0F62FE" stroke="none" stroke-width="1" />
+<line x1="198.8" y1="122.0" x2="204.8" y2="114.8" stroke="#161616" stroke-width="2.73" />
+<ellipse cx="211.2" cy="107.1" rx="12.3" ry="2.7" transform="rotate(-50 211.2 107.1)" fill="#161616"/>
+<circle cx="235.5" cy="98.9" r="6" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M311 86Q280 82 245 96" fill="none" stroke="#6F6F6F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="256.5" y="200.0" font-size="12" text-anchor="middle" fill="#525252">Non-volley zone</text>
+<rect x="366.0" y="14.0" width="340.0" height="206.0" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1" />
+<rect x="367.0" y="206.0" width="338.0" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="535.0" y="206.0" width="147.0" height="8.0" rx="0" fill="#A7D8B4" stroke="none" stroke-width="1" />
+<line x1="367.0" y1="206.0" x2="705.0" y2="206.0" stroke="#4D5358" stroke-width="1.6" />
+<rect x="535.0" y="204.0" width="5.0" height="10.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<line x1="682.0" y1="206.0" x2="682.0" y2="145.1" stroke="#161616" stroke-width="3.5" />
+<line x1="677.0" y1="145.1" x2="687.0" y2="145.1" stroke="#161616" stroke-width="3" />
+<circle cx="386.0" cy="36.0" r="9.5" fill="#DEFBE6" stroke="#198038" stroke-width="1.4" />
+<path d="M381.5 36l3.4 4l6 -7.6" fill="none" stroke="#198038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="404.0" y="41.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Step in after the bounce</text>
+<text x="404.0" y="60.0" font-size="12" text-anchor="start" fill="#525252">Balls that have bounced are fine</text>
+<path d="M569.6 157.7L591.7 172.4L592.8 201.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M569.6 157.7L557.0 178.7L551.8 201.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M569.6 157.7L586.5 128.3" fill="none" stroke="#0F62FE" stroke-width="15.435" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M586.5 128.3L600.1 149.3L614.8 161.9" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M586.5 128.3L591.7 149.3L581.2 157.7" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="592.8" cy="115.7" r="8.8" fill="#0F62FE" stroke="none" stroke-width="1" />
+<line x1="614.8" y1="161.9" x2="623.9" y2="159.5" stroke="#161616" stroke-width="2.73" />
+<ellipse cx="633.6" cy="156.9" rx="12.3" ry="2.7" transform="rotate(-15 633.6 156.9)" fill="#161616"/>
+<circle cx="648.4" cy="156.7" r="6" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<path d="M675 128Q646 139 634 200Q638 172 644 164" fill="none" stroke="#6F6F6F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="14.0" y="232.0" width="340.0" height="206.0" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1" />
+<rect x="15.0" y="424.0" width="338.0" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="183.0" y="424.0" width="147.0" height="8.0" rx="0" fill="#A7D8B4" stroke="none" stroke-width="1" />
+<line x1="15.0" y1="424.0" x2="353.0" y2="424.0" stroke="#4D5358" stroke-width="1.6" />
+<rect x="183.0" y="422.0" width="5.0" height="10.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<line x1="330.0" y1="424.0" x2="330.0" y2="363.1" stroke="#161616" stroke-width="3.5" />
+<line x1="325.0" y1="363.1" x2="335.0" y2="363.1" stroke="#161616" stroke-width="3" />
+<circle cx="34.0" cy="254.0" r="9.5" fill="#FFF1F1" stroke="#DA1E28" stroke-width="1.4" />
+<path d="M30 250l8 8M38 250l-8 8" fill="none" stroke="#DA1E28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="52.0" y="259.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Touch the line while volleying</text>
+<text x="52.0" y="278.0" font-size="12" text-anchor="start" fill="#525252">The line is part of the zone</text>
+<path d="M178.8 366.2L191.4 392.5L186.1 419.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178.8 366.2L168.3 392.5L163.0 419.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178.8 366.2L185.1 331.6" fill="none" stroke="#0F62FE" stroke-width="15.435" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M185.1 331.6L202.9 342.1L220.8 340.0" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M185.1 331.6L196.6 352.6L209.2 348.4" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="187.2" cy="316.9" r="8.8" fill="#0F62FE" stroke="none" stroke-width="1" />
+<line x1="220.8" y1="340.0" x2="226.9" y2="332.8" stroke="#161616" stroke-width="2.73" />
+<ellipse cx="233.3" cy="325.1" rx="12.3" ry="2.7" transform="rotate(-50 233.3 325.1)" fill="#161616"/>
+<circle cx="258.6" cy="316.9" r="6" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<circle cx="188.2" cy="422.0" r="13" fill="none" stroke="#DA1E28" stroke-width="2" />
+<text x="256.5" y="418.0" font-size="12" text-anchor="middle" fill="#525252">Non-volley zone</text>
+<rect x="366.0" y="232.0" width="340.0" height="206.0" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1" />
+<rect x="367.0" y="424.0" width="338.0" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="535.0" y="424.0" width="147.0" height="8.0" rx="0" fill="#A7D8B4" stroke="none" stroke-width="1" />
+<line x1="367.0" y1="424.0" x2="705.0" y2="424.0" stroke="#4D5358" stroke-width="1.6" />
+<rect x="535.0" y="422.0" width="5.0" height="10.0" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<line x1="682.0" y1="424.0" x2="682.0" y2="363.1" stroke="#161616" stroke-width="3.5" />
+<line x1="677.0" y1="363.1" x2="687.0" y2="363.1" stroke="#161616" stroke-width="3" />
+<circle cx="386.0" cy="254.0" r="9.5" fill="#FFF1F1" stroke="#DA1E28" stroke-width="1.4" />
+<path d="M382 250l8 8M390 250l-8 8" fill="none" stroke="#DA1E28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="404.0" y="259.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Momentum carries you in</text>
+<text x="404.0" y="278.0" font-size="12" text-anchor="start" fill="#525252">A fault even after the ball is dead</text>
+<path d="M483.6 366.2L496.2 392.5L490.9 419.8" fill="none" stroke="#A6C8FF" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M483.6 366.2L473.1 392.5L467.8 419.8" fill="none" stroke="#A6C8FF" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M483.6 366.2L489.9 331.6" fill="none" stroke="#A6C8FF" stroke-width="15.435" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M489.9 331.6L507.7 342.1L525.5 340.0" fill="none" stroke="#A6C8FF" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M489.9 331.6L501.4 352.6L514.0 348.4" fill="none" stroke="#A6C8FF" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="491.9" cy="316.9" r="8.8" fill="#A6C8FF" stroke="none" stroke-width="1" />
+<line x1="525.5" y1="340.0" x2="531.6" y2="332.8" stroke="#A8A8A8" stroke-width="2.73" />
+<ellipse cx="538.0" cy="325.1" rx="12.3" ry="2.7" transform="rotate(-50 538.0 325.1)" fill="#A8A8A8"/>
+<path d="M549.7 369.4L570.7 384.1L583.3 419.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549.7 369.4L532.9 392.5L518.2 418.8" fill="none" stroke="#0F62FE" stroke-width="8.82" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549.7 369.4L567.6 340.0" fill="none" stroke="#0F62FE" stroke-width="15.435" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M567.6 340.0L583.3 352.6L600.1 352.6" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M567.6 340.0L564.4 361.0L553.9 373.6" fill="none" stroke="#0F62FE" stroke-width="7.497" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="576.0" cy="327.4" r="8.8" fill="#0F62FE" stroke="none" stroke-width="1" />
+<line x1="600.1" y1="352.6" x2="608.7" y2="356.6" stroke="#161616" stroke-width="2.73" />
+<ellipse cx="617.7" cy="360.8" rx="12.3" ry="2.7" transform="rotate(25 617.7 360.8)" fill="#161616"/>
+<circle cx="585.4" cy="422.0" r="13" fill="none" stroke="#DA1E28" stroke-width="2" />
+<path d="M486.7 299.1Q522.4 285.4 557.5 305.6" fill="none" stroke="#DA1E28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564.4 309.6L557.7 301.1L553.7 308.0Z" fill="#DA1E28"/>
+<text x="360.0" y="464.0" font-size="13" text-anchor="middle" fill="#161616">After touching the zone, both feet must touch the court outside it before you volley again.</text>
+</svg>

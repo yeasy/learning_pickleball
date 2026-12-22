@@ -27,7 +27,9 @@ except ImportError as exc:  # pragma: no cover - exercised by the CLI environmen
 ROOT = Path(__file__).resolve().parents[1]
 DOCX_TOOLS = Path(__file__).resolve().parent / "docx"
 sys.path.insert(0, str(DOCX_TOOLS))
+sys.path.insert(0, str(DOCX_TOOLS.parent))
 from build_reference_doc import create_reference_doc  # noqa: E402
+from svg_to_png import RenderError, render as render_svg  # noqa: E402
 
 
 SUMMARY_RE = re.compile(r"^\s*[-*]\s+\[[^]]+\]\(([^)#?]+\.md)(?:#[^)]*)?\)")
@@ -35,6 +37,7 @@ REMOTE_BADGE_RE = re.compile(r"\[!\[[^]]*\]\(https?://[^)]*\)\]\([^)]*\)")
 REMOTE_IMAGE_RE = re.compile(r"!\[[^]]*\]\(https?://[^)]*\)")
 LANGUAGE_SWITCH_RE = re.compile(r"\A\[(?:English Version|中文版)\]\([^)]+\)\s*")
 H1_RE = re.compile(r"^#\s+(.+?)\s*$", re.MULTILINE)
+SVG_IMAGE_RE = re.compile(r"""(?<=\]\()[^)\s]+\.svg(?=\))|(?<=src=")[^"]+\.svg(?=")""")
 
 
 class BuildError(RuntimeError):
@@ -94,6 +97,13 @@ def normalize_markdown(source: Path) -> str:
     text = re.sub(r"!\[([^]]*)\]\(([^)]+)\)", replace_markdown_image, text)
     text = re.sub(r'<img\s+[^>]*src="([^"]+)"[^>]*>', replace_html_image, text)
     return text.strip() + "\n"
+
+
+def rasterize_figures(markdown: str, output: Path) -> str:
+    """Render the SVG figures under output and point the Markdown at the PNG files."""
+    figures = sorted(set(SVG_IMAGE_RE.findall(markdown)))
+    render_svg([ROOT / name for name in figures], [output / f"{name}.png" for name in figures])
+    return SVG_IMAGE_RE.sub(lambda match: f"{match.group(0)}.png", markdown)
 
 
 def _fixed_datetime() -> datetime:
@@ -278,7 +288,8 @@ def build_language(language: str, output_dir: Path, pandoc: str) -> Path:
     with tempfile.TemporaryDirectory(prefix=f"learning-pickleball-{language}-") as tmp:
         temp = Path(tmp)
         combined = temp / "book.md"
-        combined.write_text("\n\n".join(normalize_markdown(path) for path in sources), encoding="utf-8")
+        markdown = "\n\n".join(normalize_markdown(path) for path in sources)
+        combined.write_text(rasterize_figures(markdown, temp), encoding="utf-8")
         reference = temp / "reference.docx"
         create_reference_doc(language, reference)
         cover = ROOT / ("_images/cover-cn.png" if language == "cn" else "en/cover.png")
@@ -291,7 +302,7 @@ def build_language(language: str, output_dir: Path, pandoc: str) -> Path:
             "--toc",
             "--toc-depth=3",
             f"--reference-doc={reference}",
-            f"--resource-path={ROOT / language}{os.pathsep}{ROOT}",
+            f"--resource-path={temp}{os.pathsep}{ROOT / language}{os.pathsep}{ROOT}",
             f"--output={body_docx}",
         ]
         result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, check=False)
@@ -317,7 +328,7 @@ def main() -> int:
     try:
         for language in languages:
             build_language(language, args.output_dir.resolve(), args.pandoc)
-    except (BuildError, OSError, ValueError) as exc:
+    except (BuildError, RenderError, OSError, ValueError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     return 0

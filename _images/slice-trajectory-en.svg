@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="474" viewBox="0 0 720 474" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Three slices: contact point and trajectory (schematic)</title>
+<desc id="d">The high slice brushes the bottom of the ball: high arc, slow, landing in the non-volley zone. The medium slice brushes the lower middle. The flat slice brushes the middle: flat, fast and deep.</desc>
+<rect width="720" height="474" fill="#FFFFFF"/>
+<rect x="19.6" y="210.0" width="680.0" height="8.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="218.0" y="210.0" width="224.0" height="8.0" rx="0" fill="#BFE3C7" stroke="none" stroke-width="1" />
+<line x1="19.6" y1="210.0" x2="699.6" y2="210.0" stroke="#4D5358" stroke-width="2" />
+<line x1="330.0" y1="210.0" x2="330.0" y2="163.6" stroke="#161616" stroke-width="3.5" />
+<line x1="325.0" y1="163.6" x2="335.0" y2="163.6" stroke="#161616" stroke-width="3" />
+<path d="M106.0 174.8L111.6 166.6L117.1 158.8L122.5 151.3L127.8 144.1L133.1 137.2L138.3 130.6L143.4 124.4L148.4 118.4L153.5 112.8L158.4 107.5L163.3 102.4L168.1 97.7L173.0 93.3L177.7 89.2L182.4 85.4L187.1 81.9L191.8 78.6L196.4 75.7L201.0 73.1L205.6 70.7L210.1 68.7L214.7 66.9L219.2 65.4L223.6 64.3L228.1 63.4L232.5 62.8L237.0 62.4L241.4 62.4L245.8 62.7L250.2 63.2L254.5 64.0L258.9 65.1L263.2 66.5L267.5 68.1L271.9 70.1L276.2 72.3L280.5 74.8L284.7 77.5L289.0 80.6L293.3 83.9L297.6 87.4L301.8 91.3L306.1 95.4L310.3 99.7L314.6 104.3L318.8 109.2L323.0 114.3L327.3 119.7L331.5 125.4L335.7 131.2L340.0 137.3L344.2 143.7L348.4 150.3L352.7 157.1L356.9 164.2L361.2 171.5L365.5 179.0L369.7 186.7L374.0 194.7L378.3 202.8L381.2 208.4" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M381.2 208.4L380.1 197.7L373.0 201.4Z" fill="#0F62FE"/>
+<path d="M106.0 174.8L114.0 169.1L122.0 163.7L129.9 158.6L137.7 153.8L145.4 149.3L153.0 145.0L160.6 141.1L168.1 137.5L175.6 134.2L183.0 131.1L190.3 128.3L197.6 125.9L204.8 123.7L212.0 121.8L219.1 120.1L226.1 118.8L233.2 117.7L240.2 116.9L247.1 116.4L254.0 116.2L260.9 116.2L267.7 116.5L274.5 117.1L281.3 117.9L288.0 119.1L294.7 120.4L301.4 122.1L308.0 124.0L314.6 126.2L321.2 128.6L327.7 131.3L334.2 134.3L340.7 137.5L347.2 141.0L353.6 144.7L360.1 148.7L366.4 152.9L372.8 157.4L379.2 162.1L385.5 167.1L391.8 172.3L398.1 177.7L404.3 183.4L410.6 189.3L416.8 195.4L423.0 201.8L429.2 208.3L429.2 208.3" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M429.2 208.3L425.2 198.3L419.4 203.9Z" fill="#007D79"/>
+<path d="M106.0 174.8L122.8 170.9L139.3 167.3L155.6 163.9L171.7 160.9L187.6 158.1L203.2 155.5L218.7 153.3L233.9 151.3L249.0 149.6L263.9 148.1L278.6 146.9L293.1 145.9L307.4 145.3L321.6 144.8L335.6 144.6L349.5 144.7L363.2 145.0L376.8 145.6L390.2 146.4L403.5 147.4L416.7 148.7L429.7 150.3L442.6 152.0L455.3 154.0L468.0 156.3L480.5 158.8L492.9 161.5L505.1 164.4L517.3 167.6L529.4 171.0L541.3 174.6L553.1 178.5L564.9 182.5L576.5 186.8L588.0 191.3L599.5 196.1L610.8 201.0L622.0 206.2L627.6 208.8" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M627.6 208.8L620.1 201.1L616.8 208.3Z" fill="#8A3FFC"/>
+<circle cx="106.0" cy="174.8" r="7" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<text x="239.9" y="52.8" font-size="14" text-anchor="middle" font-weight="600" fill="#0F62FE">High</text>
+<text x="246.7" y="133.7" font-size="14" text-anchor="middle" font-weight="600" fill="#007D79">Medium</text>
+<text x="512.4" y="150.8" font-size="14" text-anchor="start" font-weight="600" fill="#8A3FFC">Flat</text>
+<text x="330.0" y="236.0" font-size="12" text-anchor="middle" fill="#525252">Net</text>
+<text x="429.2" y="236.0" font-size="12" text-anchor="middle" fill="#525252">Non-volley zone</text>
+<text x="627.6" y="236.0" font-size="12" text-anchor="middle" fill="#525252">Backcourt</text>
+<line x1="20.0" y1="256.0" x2="700.0" y2="256.0" stroke="#DDE1E6" stroke-width="1" />
+<circle cx="120.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<line x1="64.8" y1="347.8" x2="121.3" y2="377.8" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M69.3 364.9L106.4 384.6" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M113.5 388.4L106.5 380.1L102.8 387.2Z" fill="#0F62FE"/>
+<path d="M140.1 312.2L151.3 295.6" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M155.8 288.9L146.9 295.0L153.5 299.5Z" fill="#525252"/>
+<text x="28.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#0F62FE">High: brush the bottom</text>
+<text x="28.0" y="436.0" font-size="12" text-anchor="start" fill="#525252">Strong backspin, high and slow.</text>
+<text x="28.0" y="454.0" font-size="12" text-anchor="start" fill="#525252">Land it in the non-volley zone.</text>
+<circle cx="352.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<line x1="298.2" y1="328.6" x2="341.0" y2="376.1" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M296.6 346.2L324.7 377.4" fill="none" stroke="#007D79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330.0 383.3L326.3 373.2L320.3 378.6Z" fill="#007D79"/>
+<path d="M381.1 320.8L397.3 309.1" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M403.8 304.4L393.3 307.0L398.0 313.5Z" fill="#525252"/>
+<text x="260.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#007D79">Medium: brush lower middle</text>
+<text x="260.0" y="436.0" font-size="12" text-anchor="start" fill="#525252">Balanced spin and pace, most used.</text>
+<text x="260.0" y="454.0" font-size="12" text-anchor="start" fill="#525252">Non-volley zone or open space.</text>
+<circle cx="584.0" cy="342.0" r="28" fill="#FFE14D" stroke="#8E6A00" stroke-width="1" />
+<line x1="542.8" y1="304.9" x2="558.3" y2="367.0" stroke="#161616" stroke-width="5" stroke-linecap="round"/>
+<path d="M533.1 319.7L543.2 360.4" fill="none" stroke="#8A3FFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M545.2 368.2L546.6 357.5L538.9 359.4Z" fill="#8A3FFC"/>
+<path d="M619.1 333.9L638.6 329.4" fill="none" stroke="#525252" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M646.4 327.6L635.7 326.0L637.5 333.8Z" fill="#525252"/>
+<text x="492.0" y="416.0" font-size="14" text-anchor="start" font-weight="600" fill="#8A3FFC">Flat: brush the middle</text>
+<text x="492.0" y="436.0" font-size="12" text-anchor="start" fill="#525252">Less backspin, more pace.</text>
+<text x="492.0" y="454.0" font-size="12" text-anchor="start" fill="#525252">Used to apply pressure.</text>
+<text x="28.0" y="278.0" font-size="12" text-anchor="start" fill="#525252">Black: paddle face. Colored arrow: brushing direction. Dashed arrow: ball direction.</text>
+</svg>

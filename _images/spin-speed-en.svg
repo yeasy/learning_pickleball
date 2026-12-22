@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Record ball speed and typical topspin in five sports</title>
+<desc id="d">Record speeds: badminton 351 mph, tennis 163, baseball 106, table tennis 93, pickleball 70. Topspin: table tennis forehand 117 plus or minus 29 rps, ATP Tour forehand average about 45, pickleball 17 to 33.</desc>
+<rect width="720" height="396" fill="#FFFFFF"/>
+<text x="112.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Record ball speed</text>
+<text x="112.0" y="46.0" font-size="12" text-anchor="start" fill="#525252">mph</text>
+<text x="446.0" y="26.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Typical topspin rate</text>
+<text x="446.0" y="46.0" font-size="12" text-anchor="start" fill="#525252">revolutions per second</text>
+<line x1="112.0" y1="60.0" x2="112.0" y2="292.0" stroke="#A8A8A8" stroke-width="1" />
+<line x1="446.0" y1="60.0" x2="446.0" y2="292.0" stroke="#A8A8A8" stroke-width="1" />
+<text x="100.0" y="84.0" font-size="14" text-anchor="end" fill="#161616">Badminton</text>
+<text x="100.0" y="100.0" font-size="12" text-anchor="end" fill="#525252">smash</text>
+<rect x="112.0" y="72.0" width="192.0" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="311.0" y="89.0" font-size="14" text-anchor="start" fill="#161616">351</text>
+<text x="456.0" y="89.0" font-size="12" text-anchor="start" fill="#525252">— no comparable topspin</text>
+<text x="100.0" y="130.0" font-size="14" text-anchor="end" fill="#161616">Tennis</text>
+<text x="100.0" y="146.0" font-size="12" text-anchor="end" fill="#525252">serve</text>
+<rect x="112.0" y="118.0" width="89.2" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="208.2" y="135.0" font-size="14" text-anchor="start" fill="#161616">163</text>
+<circle cx="506.2" cy="130.0" r="6" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="518.2" y="135.0" font-size="14" text-anchor="start" fill="#161616">about 45 (average)</text>
+<text x="100.0" y="176.0" font-size="14" text-anchor="end" fill="#161616">Baseball</text>
+<text x="100.0" y="192.0" font-size="12" text-anchor="end" fill="#525252">pitch</text>
+<rect x="112.0" y="164.0" width="58.0" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="177.0" y="181.0" font-size="14" text-anchor="start" fill="#161616">106</text>
+<text x="456.0" y="181.0" font-size="12" text-anchor="start" fill="#525252">— no comparable topspin</text>
+<text x="100.0" y="222.0" font-size="14" text-anchor="end" fill="#161616">Table tennis</text>
+<text x="100.0" y="238.0" font-size="12" text-anchor="end" fill="#525252">hit</text>
+<rect x="112.0" y="210.0" width="50.9" height="24.0" rx="0" fill="#A8A8A8" stroke="none" stroke-width="1" />
+<text x="169.9" y="227.0" font-size="14" text-anchor="start" fill="#161616">93</text>
+<line x1="563.7" y1="222.0" x2="641.3" y2="222.0" stroke="#A8A8A8" stroke-width="10" stroke-linecap="round"/>
+<text x="602.5" y="210.0" font-size="14" text-anchor="middle" fill="#161616">117 ± 29</text>
+<text x="100.0" y="268.0" font-size="14" text-anchor="end" font-weight="600" fill="#161616">Pickleball</text>
+<text x="100.0" y="284.0" font-size="12" text-anchor="end" fill="#525252">serve</text>
+<rect x="112.0" y="256.0" width="38.3" height="24.0" rx="0" fill="#0F62FE" stroke="none" stroke-width="1" />
+<text x="157.3" y="273.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">70</text>
+<line x1="468.7" y1="268.0" x2="490.1" y2="268.0" stroke="#0F62FE" stroke-width="10" stroke-linecap="round"/>
+<text x="502.1" y="273.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">17–33</text>
+<text x="20.0" y="340.0" font-size="12" text-anchor="start" fill="#525252">Speeds are Guinness World Records (men); the badminton smash was measured outside competition.</text>
+<text x="20.0" y="358.0" font-size="12" text-anchor="start" fill="#525252">Spin: table tennis is the mean ± SD of topspin forehands by 7 players, tennis is the ATP Tour forehand</text>
+<text x="20.0" y="376.0" font-size="12" text-anchor="start" fill="#525252">average, pickleball is the usual range in play. Methods differ, so compare only roughly.</text>
+</svg>

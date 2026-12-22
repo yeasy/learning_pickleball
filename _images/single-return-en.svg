@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Singles return: target and approach</title>
+<desc id="d">B returns deep to the open side, so A has to run across. After a high-quality return B follows the ball to the net.</desc>
+<rect width="720" height="612" fill="#FFFFFF"/>
+<rect x="92.0" y="42.0" width="240.0" height="528.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="92.0" y="222.0" width="240.0" height="168.0" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<rect x="96.8" y="504.0" width="84.0" height="61.2" rx="6" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<rect x="93.0" y="43.0" width="238.0" height="526.0" rx="0" fill="none" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="223.0" x2="332.0" y2="223.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="222.0" x2="212.0" y2="42.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="92.0" y1="389.0" x2="332.0" y2="389.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="212.0" y1="390.0" x2="212.0" y2="570.0" stroke="#4D5358" stroke-width="2.0" />
+<line x1="80.0" y1="306.0" x2="344.0" y2="306.0" stroke="#161616" stroke-width="3.0" />
+<rect x="74.6" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="342.2" y="302.4" width="7.2" height="7.2" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<text x="70.0" y="261.0" font-size="12" text-anchor="end" fill="#525252">Non-volley</text>
+<text x="70.0" y="276.0" font-size="12" text-anchor="end" fill="#525252">zone</text>
+<text x="70.0" y="345.0" font-size="12" text-anchor="end" fill="#525252">Non-volley</text>
+<text x="70.0" y="360.0" font-size="12" text-anchor="end" fill="#525252">zone</text>
+<text x="70.0" y="310.0" font-size="12" text-anchor="end" fill="#525252">Net</text>
+<path d="M142.4 32.4L133.0 521.2" fill="none" stroke="#6F6F6F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M132.8 529.2L137.0 519.3L129.0 519.1Z" fill="#6F6F6F"/>
+<path d="M160.4 30.0L182.1 182.9" fill="none" stroke="#6F6F6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M183.2 190.8L185.8 180.3L177.8 181.5Z" fill="#6F6F6F"/>
+<path d="M232.4 590.4L161.2 590.4" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M153.2 590.4L163.2 594.4L163.2 586.4Z" fill="#0F62FE"/>
+<circle cx="248.0" cy="590.4" r="13" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="248.0" y="595.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A</text>
+<circle cx="149.6" cy="18.0" r="13" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.8" />
+<text x="149.6" y="22.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B</text>
+<circle cx="185.6" cy="205.2" r="13" fill="#FFFFFF" stroke="#6F6F6F" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="185.6" y="209.8" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">B</text>
+<circle cx="137.6" cy="590.4" r="13" fill="#FFFFFF" stroke="#0F62FE" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="137.6" y="595.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A</text>
+<circle cx="138.2" cy="288.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="138.2" y="292.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<circle cx="191.6" cy="130.8" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="191.6" y="135.2" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<circle cx="197.6" cy="590.4" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="197.6" y="594.8" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
+<circle cx="393.5" cy="125.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="129.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">1</text>
+<text x="411.0" y="130.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">B returns to the open side</text>
+<text x="411.0" y="150.0" font-size="13" text-anchor="start" fill="#525252">Deep and near the baseline,</text>
+<text x="411.0" y="169.0" font-size="13" text-anchor="start" fill="#525252">away from where A served.</text>
+<circle cx="393.5" cy="200.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="204.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">2</text>
+<text x="411.0" y="205.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Come in behind a good return</text>
+<text x="411.0" y="225.0" font-size="13" text-anchor="start" fill="#525252">If it is deep and low, B follows it to the net.</text>
+<text x="411.0" y="244.0" font-size="13" text-anchor="start" fill="#525252">If not, B stays back and rallies.</text>
+<circle cx="393.5" cy="275.0" r="9.5" fill="#FFFFFF" stroke="#161616" stroke-width="1.2" />
+<text x="393.5" y="279.4" font-size="12" text-anchor="middle" font-weight="600" fill="#161616">3</text>
+<text x="411.0" y="280.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">A moves across</text>
+<text x="411.0" y="300.0" font-size="13" text-anchor="start" fill="#525252">A lets the ball bounce, then hits</text>
+<text x="411.0" y="319.0" font-size="13" text-anchor="start" fill="#525252">the third shot.</text>
+<circle cx="396.0" cy="517.0" r="7" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6" />
+<text x="416.0" y="521.3" font-size="12" text-anchor="start" fill="#525252">Your side</text>
+<circle cx="514.0" cy="517.0" r="7" fill="#E4E4E4" stroke="#6F6F6F" stroke-width="1.6" />
+<text x="534.0" y="521.3" font-size="12" text-anchor="start" fill="#525252">Opponents</text>
+<path d="M384.0 540.0L401.0 540.0" fill="none" stroke="#6F6F6F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M409.0 540.0L399.0 536.0L399.0 544.0Z" fill="#6F6F6F"/>
+<text x="416.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">Their shot</text>
+<path d="M502.0 540.0L519.0 540.0" fill="none" stroke="#525252" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M527.0 540.0L517.0 536.0L517.0 544.0Z" fill="#525252"/>
+<text x="534.0" y="544.3" font-size="12" text-anchor="start" fill="#525252">Player moves</text>
+<rect x="385.0" y="556.0" width="23.0" height="14.0" rx="3" fill="#FFF1B8" stroke="#B28600" stroke-width="1.2" />
+<text x="416.0" y="567.3" font-size="12" text-anchor="start" fill="#525252">Target area</text>
+</svg>

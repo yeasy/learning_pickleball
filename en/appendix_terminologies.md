@@ -1,62 +1,62 @@
 # Appendix IV Pickleball Terminologies
 
-* **Around The Post**: ATP, the player hits the ball from outside of the court (left side or right side), and let the ball land into the opponent court around the net post (not above the net).
-* **Backhand Roll**: A backhand shot where the wrist is rolled over the ball to impart spin and control.
-* **Back Spin**: Making the ball spin backward by chopping its bottom with the paddle.
-* **Baseline**: The line at the back of the court.
-* **Bert**: Similar to an Erne, but the player crosses over to the partner's side of the court and makes the jumping volley in front of the partner (i.e., an Erne played on the partner's side).
-* **Block**: Using the paddle to block the opponent's shot, causing it to fall into the opponent's court.
-* **Block Volley**: Using the paddle to lightly block the opponent's aggressive shot in the air, causing it to fall into the opponent's non-volley zone. It is often used for defensive resets.
-* **Body Bag**: A shot aimed directly at the opponent's body, making it difficult for them to return.
-* **Chicken Wing**: A defensive shot where the player uses their elbow in a bent position to block or return a shot, resembling the shape of a chicken wing.
-* **Counter Attack**: Instead of resetting, attacking back when defending opponent's aggressive shot by seizing the right moment.
-* **Crosscourt**: Hitting the ball diagonally into the opponent's opposite side.
-* **Dink**: Hit a ball to let it fall down to the opponent's front court area, from our front court area.
-* **Doubles**: A format where each team consists of two players.
-* **Drip**: It's a shot that falls between a drive and a drop shot. It's slower than a regular drive but faster than a drop shot, crossing the net and dropping down, often with strong spin and lands within the NVZ, forcing the opponent to return the ball from a low position.
-* **Drive**: By hitting the ball hard, let the ball fly quickly to the opponent's court. Usually hit from the mid court of back court.
-* **Drop**: Hit a ball to let it fall down to the opponent's front court area, from our middle or back court area.
-* **Erne**: Hit (usually volley) a ball by jumping over the Non-Volley Zone to the side of it.
-* **Fault**: Violation of rules and results the end of the rally.
-* **Firefight**: Intense exchange of rapid volleys at the net between both sides, also called Hand Battle.
-* **Game Point**: The last point needed by one side to win a game.
-* **Groundstroke**: After the ball bounces from the ground, hit the ball.
-* **Half-Volley**: Hitting the ball immediately after it bounces, usually used in the dinking play.
-* **Hand Battle**: Synonym for Firefight, emphasizing the reaction speed competition.
-* **Inside Out**: Swing the paddle inwards, but face the paddle outwards to hit the ball outwards.
-* **Let**: An old term for a serve that touched the net and was replayed. Under the 2026 USA Pickleball official rules, a served ball that touches the net and lands in the correct service court remains live; it is not replayed merely because it touched the net.
-* **Lob**: Hit the ball to let it fly high and land to the back court, usually near the baseline.
-* **Match Point**: The last point needed by one side to win the entire match.
-* **Mixed Doubles**: A doubles format with one male and one female player on each team.
-* **Foam Core (Gen-4)**: Fourth-generation paddle core technology that replaces the traditional honeycomb structure with a solid foam core (typically Expanded Polypropylene / EPP), providing a larger sweet spot, better vibration absorption, and improved durability. The most significant paddle innovation of 2025-2026.
-* **Nasty Nelson**: When serving in doubles, serve the ball to hit the opponent's non-receiving player.
-* **Non-Volley Zone**: NVZ, also known as the Kitchen. Refers to the area between the net and the first line (included). It is considered a violation if the athlete's body or paddle touches the area (including the line) before and after a volley because of the volley action.
-* **Overhead**: A hit made when the ball is above the head, often used for a smash.
-* **Pickle**: The opponent did not score any points during the game. If the opponent doesn't even get a chance to serve, it's called a "Golden Pickle".
-* **Poach**: A player speeds up his movement to hit the ball on the partner's side.
-* **Punch Volley**: A volley shot performed with a short, punching motion, providing quick and controlled returns.
-* **Rally**: After serving, players continue to hit the ball to the opponent until there's a fault to end.
-* **Rally Scoring**: A scoring system where points can be won by either the serving or receiving side.
-* **Raw Carbon**: Unmilled carbon fiber surface texture that increases friction with the ball, enhancing spin capability.
-* **Reset**: Gently hitting the ball into the non-volley zone, preventing the opponent from attacking.
-* **Return**: Returning a serve or generally hitting the ball back into the opponent's court.
-* **Roll Volley**: A volley shot executed with a rolling motion of the wrist to create spin and keep the ball low over the net.
-* **Sandbagging**: Players (deliberately) to play at a lower level game than they really are.
-* **Scorpion**: An attacking overhead played from a quick squat, the paddle raised above the head to return a ball aimed at the head or neck area (used in place of a defensive backhand). The motion resembles a scorpion's curved tail.
-* **Serve**: Starting a rally by hitting the ball into the opponent's court.
-* **Shake and Bake**: In doubles, one player hits the third shot by driving the ball, and his partner attacks the return after moving to the net quickly.
-* **Sideline**: The line at the side of the court.
-* **Side Out**: A team has finished all the serving opportunities, and switch to the opponent team to begin to serve.
-* **Sideout Scoring**: A scoring system where only the serving side can score points. The receiving side gains the right to serve but not a point if they win the rally.
-* **Side Spin**: Making the ball spin sideways by brushing its side with the paddle, including left spin and right spin.
-* **Singles**: A format where each team has only one player.
-* **Smash**: Forcefully hitting a high ball into the opponent's court, usually during a volley.
-* **Speed Up**: Suddenly accelerating the shot during dinking rallies to attack the opponent.
-* **Stacking**: In doubles, regardless of the initial position, after serving or receiving, players move to form a fixed divisional position. For example, a player serves from the right half, but quickly run to the left of the court after serving.
-* **Supercritical Foam**: An emerging paddle core material created by injecting gas into molten polymer to form uniform micro-bubbles, achieving a lighter weight-to-strength ratio than traditional EPP. A rising trend in 2026.
-* **Thermoforming**: High-heat and high-pressure paddle manufacturing technology that molds components into a single integrated piece, providing larger sweet spot and better durability.
-* **Top Spin**: Making the ball spin forward by brushing it up with the paddle.
-* **Transition Zone**: The middle part of the court, which the players need to transit when he comes to the NVZ from the back court.
-* **Tweener**: Hit the ball between the legs, usually with the back facing the opponent.
-* **Two-Bounce Rule**: After the serve, the receiving team must let the served ball bounce before returning it (first bounce), and the serving team must let the return of serve bounce before hitting the third shot (second bounce). From the fourth shot onward, either team may volley or play after a bounce.
-* **Volley**: Hit the ball in the air before it touches the ground.
+* **Around The Post (ATP)**: A shot hit from outside the sideline that travels around the outside of the net post and lands in the opponents' court. The ball does not have to pass over the net.
+* **Backhand Roll**: A backhand that brushes up the back of the ball to create topspin, often used to speed up suddenly at the net.
+* **Back Spin**: Backward rotation created by brushing down on the ball at contact.
+* **Baseline**: The boundary line at each end of the court.
+* **Bert**: An Erne hit on your partner's side: you cross in front of your partner and volley near the net from outside that sideline.
+* **Block**: A shot that uses the ball's own pace to send it back into the opponents' court.
+* **Block Volley**: A soft volley, hit with a relaxed grip, that drops an attacking ball into the opponents' non-volley zone.
+* **Body Bag**: A shot aimed at an opponent's body so that it is hard to avoid or return.
+* **Chicken Wing**: An awkward return with a raised, bent elbow, forced by a ball aimed at the shoulder or hip on the paddle side.
+* **Counter Attack**: Hitting an attacking ball back with pace instead of resetting it.
+* **Crosscourt**: A shot hit diagonally to the opposite half of the court.
+* **Dink**: A soft shot hit from near your NVZ line into the opponents' non-volley zone.
+* **Doubles**: A format with two players on each side.
+* **Drip**: A shot between a drive and a drop in speed. It usually has heavy topspin and dips into the opponents' non-volley zone after crossing the net.
+* **Drive**: A fast, fairly flat shot hit with power, usually from the midcourt or backcourt.
+* **Drop**: A soft shot hit from the midcourt or backcourt into the opponents' non-volley zone.
+* **Erne**: A volley hit near the net from outside your own sideline, after you jump over the corner of the non-volley zone or go around it.
+* **Fault**: A rule violation that ends the rally.
+* **Firefight**: A rapid exchange of volleys at the net, also called a hand battle.
+* **Foam Core**: A paddle core made of solid foam, usually expanded polypropylene (EPP), instead of a honeycomb. Often marketed as a fourth-generation (Gen-4) paddle.
+* **Game Point**: A point that wins the game if the leading side takes it.
+* **Groundstroke**: A shot hit after the ball bounces.
+* **Half-Volley**: A shot hit immediately after the bounce, often used for balls at your feet in the midcourt.
+* **Hand Battle**: See Firefight.
+* **Inside Out**: A shot in which the paddle swings from close to the body outward, sending the ball toward the paddle-hand side.
+* **Let**: A replayed serve after the ball touched the net. This rule no longer exists: a serve that touches the net and lands in the correct service court is live.
+* **Lob**: A high shot over the opponents that lands in the backcourt.
+* **Match Point**: A point that wins the match if the leading side takes it.
+* **Mixed Doubles**: Doubles with one man and one woman on each side.
+* **Nasty Nelson**: A serve deliberately hit at the receiver's partner. If a serve hits either opponent before it lands, it is a fault against the receiving side.
+* **Non-Volley Zone (NVZ)**: Also called the kitchen. The area of the court within 7 feet (2.13 m) of the net on each side, including its lines. Touching it while volleying, or through momentum after a volley, is a fault.
+* **Overhead**: A shot hit above the head, often a smash.
+* **Pickle**: A game in which one side scores no points. If that side never gets to serve, it is a Golden Pickle.
+* **Poach**: To cross the centerline and take a ball your partner would normally hit.
+* **Punch Volley**: A volley hit with a short, forward punching motion.
+* **Rally**: The exchange of shots from the serve until a fault.
+* **Rally Scoring**: A scoring system in which the side that wins the rally scores, whichever side served.
+* **Raw Carbon**: A carbon fiber paddle face that keeps the texture of the fabric, which adds friction and helps create spin.
+* **Reset**: A soft shot that returns a fast ball into the opponents' non-volley zone so that they cannot keep attacking.
+* **Return**: The shot that returns the serve, or any shot hit back to the opponents.
+* **Roll Volley**: A volley that brushes up the back of the ball to create topspin.
+* **Sandbagging**: Deliberately entering a division below your true level.
+* **Scorpion**: An attacking overhead hit from a quick squat against a ball coming at or above the neck.
+* **Serve**: The shot that starts a rally.
+* **Shake and Bake**: A doubles play in which one partner drives the third shot and the other rushes the net to attack the return.
+* **Sideline**: The boundary line on each side of the court.
+* **Side Out**: The change of serve to the other side after one side has used its serves.
+* **Side-Out Scoring**: A scoring system in which only the serving side can score. If the receiving side wins the rally, it scores no point.
+* **Side Spin**: Sideways rotation, to the left or right, created by brushing across the ball.
+* **Singles**: A format with one player on each side.
+* **Smash**: A high ball hit down hard into the opponents' court.
+* **Speed Up**: A sudden attack with pace during a dink rally.
+* **Stacking**: A doubles formation in which both partners line up on the same side before the serve or return, then move to their preferred halves after the ball is hit.
+* **Supercritical Foam**: Foam made with gas in a supercritical state, which gives small, even cells. Used in the cores of some newer paddles.
+* **Thermoforming**: A manufacturing process that uses heat and pressure to form the face, core, and edge of a paddle into one piece.
+* **Top Spin**: Forward rotation created by brushing up on the ball at contact.
+* **Transition Zone**: The midcourt area between the baseline and the NVZ line.
+* **Tweener**: A shot hit between the legs, often while chasing a ball with your back to the net.
+* **Two-Bounce Rule**: The receiving side must let the serve bounce before returning it, and the serving side must let the return bounce before hitting the third shot. From the fourth shot on, either side may volley.
+* **Volley**: A shot hit before the ball bounces.

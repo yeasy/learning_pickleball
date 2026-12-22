@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="424" viewBox="0 0 720 424" role="img" aria-labelledby="t d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="t">米字步法的八个方向</title>
+<desc id="d">球员从己方半场中心出发，依次跑向八个点并返回：左前、前、右前、右、右后、后、左后、左。</desc>
+<rect width="720" height="424" fill="#FFFFFF"/>
+<rect x="92.0" y="34.0" width="320.0" height="352.0" rx="0" fill="#E9EFF5" stroke="none" stroke-width="1" />
+<rect x="92.0" y="34.0" width="320.0" height="112.0" rx="0" fill="#D6EEDB" stroke="none" stroke-width="1" />
+<path d="M93.3 34.0V384.7H410.7V34.0" fill="none" stroke="#4D5358" stroke-width="2.6666666666666665" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="92.0" y1="144.7" x2="412.0" y2="144.7" stroke="#4D5358" stroke-width="2.6666666666666665" />
+<line x1="252.0" y1="146.0" x2="252.0" y2="386.0" stroke="#4D5358" stroke-width="2.6666666666666665" />
+<line x1="76.0" y1="34.0" x2="428.0" y2="34.0" stroke="#161616" stroke-width="4.0" />
+<rect x="68.8" y="29.2" width="9.6" height="9.6" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<rect x="425.6" y="29.2" width="9.6" height="9.6" rx="0" fill="#161616" stroke="none" stroke-width="1" />
+<text x="66.0" y="94.0" font-size="12" text-anchor="end" fill="#525252">非截击区</text>
+<text x="66.0" y="38.0" font-size="12" text-anchor="end" fill="#525252">球网</text>
+<line x1="252.0" y1="148.4" x2="252.0" y2="383.6" stroke="#E9EFF5" stroke-width="4" />
+<line x1="252.0" y1="148.4" x2="252.0" y2="383.6" stroke="#A8A8A8" stroke-width="1.4" />
+<path d="M235.0 225.0L136.1 126.1" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M130.4 120.4L134.6 130.3L140.3 124.6Z" fill="#0F62FE"/>
+<text x="130.4" y="111.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">左前</text>
+<path d="M252.0 218.0L252.0 115.6" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M252.0 107.6L248.0 117.6L256.0 117.6Z" fill="#0F62FE"/>
+<text x="263.0" y="113.6" font-size="13" text-anchor="start" font-weight="600" fill="#161616">前</text>
+<path d="M269.0 225.0L367.9 126.1" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M373.6 120.4L363.7 124.6L369.4 130.3Z" fill="#0F62FE"/>
+<text x="373.6" y="111.4" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">右前</text>
+<path d="M276.0 242.0L372.0 242.0" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M380.0 242.0L370.0 238.0L370.0 246.0Z" fill="#0F62FE"/>
+<text x="380.0" y="230.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">右</text>
+<path d="M269.7 258.3L367.7 348.6" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M373.6 354.0L369.0 344.3L363.5 350.2Z" fill="#0F62FE"/>
+<text x="373.6" y="373.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">右后</text>
+<path d="M252.0 266.0L252.0 352.4" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M252.0 360.4L256.0 350.4L248.0 350.4Z" fill="#0F62FE"/>
+<text x="263.0" y="359.4" font-size="13" text-anchor="start" font-weight="600" fill="#161616">后</text>
+<path d="M234.3 258.3L136.3 348.6" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M130.4 354.0L140.5 350.2L135.0 344.3Z" fill="#0F62FE"/>
+<text x="130.4" y="373.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">左后</text>
+<path d="M228.0 242.0L132.0 242.0" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M124.0 242.0L134.0 246.0L134.0 238.0Z" fill="#0F62FE"/>
+<text x="124.0" y="230.0" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">左</text>
+<circle cx="252.0" cy="242.0" r="15" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.8" />
+<text x="252.0" y="246.6" font-size="13" text-anchor="middle" font-weight="600" fill="#161616">A</text>
+<text x="473.0" y="92.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">从中心出发，依次跑向八个点</text>
+<text x="473.0" y="112.0" font-size="13" text-anchor="start" fill="#525252">每到一点就返回中心；</text>
+<text x="473.0" y="131.0" font-size="13" text-anchor="start" fill="#525252">跑向后方时转身跑，不要倒退跑。</text>
+<text x="473.0" y="167.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">左右短距离：侧滑步</text>
+<text x="473.0" y="187.0" font-size="13" text-anchor="start" fill="#525252">两脚不交叉，始终面对球网。</text>
+<text x="473.0" y="223.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">长距离：交叉步</text>
+<text x="473.0" y="243.0" font-size="13" text-anchor="start" fill="#525252">一只脚越过另一只脚，移动更快。</text>
+<text x="473.0" y="279.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">最后一步：跨步</text>
+<text x="473.0" y="299.0" font-size="13" text-anchor="start" fill="#525252">步幅较大，用来稳住重心。</text>
+<circle cx="485.0" cy="394.0" r="7" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6" />
+<text x="505.0" y="398.3" font-size="12" text-anchor="start" fill="#525252">己方</text>
+<path d="M573.0 394.0L590.0 394.0" fill="none" stroke="#525252" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M598.0 394.0L588.0 390.0L588.0 398.0Z" fill="#525252"/>
+<text x="605.0" y="398.3" font-size="12" text-anchor="start" fill="#525252">人员移动</text>
+</svg>
