@@ -125,7 +125,7 @@ Dinking depends on touch, so practice controlling the ball at different tempos.
 
 **Beginner**:
 
-*   **Wall dinks**: Stand about 7 feet from a wall and hit continuously to a target 34 inches high, the height of the net at the center. Aim for 100 consecutive hits.
+*   **Wall dinks**: Stand about 7 feet from a wall and hit continuously to a target 34 inches high, the height of the net at the center. In week 1, do 3 sets of 30 a day; in week 2, 4 sets of 40; and in week 3, 5 sets of 50.
 *   **Paddle bounces**: Bounce the ball on the paddle, controlling height and spin and alternating faces. Start with sets of 30, add 10 each week until you reach 100, and do at least 3 sets a day.
 
 **Intermediate**:
