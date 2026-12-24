@@ -71,7 +71,7 @@ When the opponents lob, turn sideways first and quickly judge whether you can hi
 
 In either case, do not backpedal while facing the net. Lunging and moving backward are [the leading reasons players report for falling](https://doi.org/10.26603/001c.122490). In doubles, when the ball goes over your head, your partner can often run diagonally to take it. Call the ball early.
 
-Near the NVZ line, turn by stepping back with the paddle-side foot. Do not step forward with the other foot, or you may touch the NVZ line. If you then volley the ball, it is a fault (Rule 11.A.1), as shown below.
+Near the NVZ line, turn by stepping back with the paddle-side foot. Do not step forward with the other foot, or you may touch the NVZ line. If you touch the line, volleying before both feet have reestablished contact with the ground outside the NVZ is a fault (Rule 11.A.1), as shown below.
 
 ![Foot at Non-paddle Side Touches the NVZ when Jumping to Attack Lob](../_images/foot-fault.jpg)
 
