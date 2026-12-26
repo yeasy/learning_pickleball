@@ -141,6 +141,16 @@ if not os.getenv("NO_COVER"):
                 self.assertNotEqual(0, result.returncode)
                 self.assertIn("Learning Pickleball", result.stderr)
 
+    def test_inline_svg_titles_do_not_count_as_page_title(self) -> None:
+        html = self.dist / "learning-pickleball-v1.html"
+        html.write_text(
+            f"<!doctype html><html><head><title>{HTML_TITLE}</title></head>"
+            "<body><svg><title>Figure</title><path d='M0 0'/></svg></body></html>",
+            encoding="utf-8",
+        )
+        result = self._run()
+        self.assertEqual(0, result.returncode, result.stderr)
+
     def test_wrong_html_title_fails(self) -> None:
         html = self.dist / "learning-pickleball-v1.html"
         html.write_text(

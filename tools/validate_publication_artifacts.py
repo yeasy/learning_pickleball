@@ -27,14 +27,20 @@ class _TitleParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
         self.in_title = False
+        self.svg_depth = 0
         self.parts: list[str] = []
 
     def handle_starttag(self, tag: str, attrs) -> None:  # noqa: ANN001
-        if tag.casefold() == "title":
+        # Inlined SVG figures carry their own <title>; only the page title counts.
+        if tag.casefold() == "svg":
+            self.svg_depth += 1
+        elif tag.casefold() == "title" and not self.svg_depth:
             self.in_title = True
 
     def handle_endtag(self, tag: str) -> None:
-        if tag.casefold() == "title":
+        if tag.casefold() == "svg":
+            self.svg_depth = max(0, self.svg_depth - 1)
+        elif tag.casefold() == "title":
             self.in_title = False
 
     def handle_data(self, data: str) -> None:
