@@ -77,7 +77,7 @@ If the drop is high, do not rush forward. Stay in the midcourt or backcourt and 
 
 ## 7.6 Training Methods
 
-Start with the no-spin push drop, then add spin. Combine it with footwork: hit, then follow the ball to the net.
+Start with the no-spin push drop, then add spin. Combine it with footwork: follow the ball to the net if it is falling as it crosses, and stay back if it is high.
 
 **Beginner (Weeks 1–2)**:
 
@@ -89,4 +89,4 @@ Start with the no-spin push drop, then add spin. Combine it with footwork: hit, 
 
 **Advanced (Week 5 and beyond)**:
 
-* Moving drill: A partner hits the ball deep. Move into position, drop it, and follow it to the net to start a dink rally. Twice a week, 20 minutes each time.
+* Moving drill: A partner hits the ball deep. Move into position, drop it, read the arc to decide whether to move up or stay back, and keep the rally going. Twice a week, 20 minutes each time.
