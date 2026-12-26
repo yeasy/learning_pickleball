@@ -81,7 +81,7 @@ Start with the no-spin push drop, then add spin. Combine it with footwork: hit, 
 
 **Beginner (Weeks 1–2)**:
 
-* Fixed-position drill: Take one step back from the NVZ line (about 10 feet from the net) and practice drops from there. Do 3 sets of 20 a day. When about 70% land in the target area, take another step back.
+* Fixed-position drill: Take one step back from the NVZ line (about 10 feet from the net) and practice drops from there. Do 3 sets of 20 per session. When about 70% land in the target area, take another step back.
 
 **Intermediate (Weeks 3–4)**:
 

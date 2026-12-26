@@ -81,7 +81,7 @@ Hops, jump lunges, fast shuttle runs, and all-out changes of direction are not d
 
 - Stop immediately for [warning signs](https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/exercise-and-your-health-a-guide-to-getting-started/) such as chest pain or pressure, severe or unexplained shortness of breath, or dizziness or fainting, and follow local emergency-care guidance.
 - Dizziness, nausea, heavy sweating, or cramps in hot conditions may be heat exhaustion. Stop playing, move to a cool place, drink fluids, and cool the skin. Call emergency services if there is [no improvement after 30 minutes](https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/), or for confusion, a seizure, or loss of consciousness.
-- Stop the session and seek prompt medical assessment for sudden sharp pain, new marked swelling or redness, or obvious joint instability. Go to the emergency department for deformity or inability to bear weight (see Section 4.9).
+- Stop the session and seek prompt medical assessment for sudden sharp pain, inability to bear weight, new marked swelling or redness, or obvious joint instability. Go to the emergency department immediately for deformity, numbness, or tingling (see Section 4.9).
 - Feeling tired after effort is normal, but do not push through pain. When uncertain, stop and record the symptoms; consult a health professional if they persist, worsen, or recur.
 
 ## 4.4 Level-Based Training Recommendations
@@ -269,7 +269,7 @@ You do not need ice after a normal session. For a mild sprain or strain, follow 
 
 - **Protect and rest**: Stop playing and keep weight off the injured area as much as you can
 - **Ice**: Wrap an ice pack in a towel and apply it for up to 20 minutes every 2-3 hours. Ice can ease pain, but there is [limited evidence](https://blogs.bmj.com/bjsm/2019/04/26/soft-tissue-injuries-simply-need-peace-love/) that it speeds healing
-- **Compress**: Wear an elastic bandage during the day and take it off before bed; loosen it at once if the limb becomes numb, cold, or discolored
+- **Compress**: Wear an elastic bandage during the day and take it off before bed; loosen it at once and go to the emergency department if the limb becomes numb, cold, or discolored
 - **Elevate**: Raise the injured area above heart level when resting
 - **Avoid**: No heat, alcohol, or massage of the injured area for the first two days
 
@@ -277,7 +277,7 @@ Start moving the joint as soon as pain allows, so that it does not stiffen.
 
 ### Returning to Activity (From Day 2)
 
-Restore range of motion first, then add light resistance, and finally running and changes of direction. Progress by symptoms, not by a fixed number of days, and step back if pain or swelling increases. Heat can ease stiffness: apply it for 15-20 minutes at a time and take care not to burn the skin.
+Restore range of motion first, then add light resistance, and finally running and changes of direction. Let symptoms guide your progress. If pain or swelling increases, stop and seek care as described in Section 4.9. Heat can ease stiffness: apply it for 15-20 minutes at a time and take care not to burn the skin.
 
 Most sprains and strains feel better after about 2 weeks, but strenuous exercise such as running may have to wait up to about 8 weeks. Severe ones can take months.
 
@@ -291,20 +291,24 @@ Most sprains and strains feel better after about 2 weeks, but strenuous exercise
 
 ## 4.9 When to Seek Medical Help
 
-**Call emergency services or go to the emergency department for:**
+**Call emergency services or go to the emergency department**
 
-- Chest pain, trouble breathing, fainting, or signs of heatstroke, as listed in Section 4.3
-- A [cracking sound](https://www.nhs.uk/conditions/sprains-and-strains/) at the time of injury; a limb that is deformed, numb, cold, or discolored; or inability to bear weight
-- Loss of consciousness, confusion, or repeated vomiting after a blow to the head. Anyone [taking blood thinners](https://www.nhs.uk/conditions/head-injury-and-concussion/) should get prompt care after a head injury even without symptoms
+- Chest pain, severe trouble breathing, fainting, or signs of heatstroke (Section 4.3)
+- After a [blow to the head](https://www.nhs.uk/conditions/head-injury-and-concussion/), call emergency services immediately for loss of consciousness, confusion, repeated vomiting, or new numbness or weakness anywhere in the body
+- A [cracking sound](https://www.nhs.uk/conditions/sprains-and-strains/) at the time of injury, or an injured area that is deformed, numb, tingling, cold, or discolored
 - Changes in vision, severe pain, or bleeding after an eye injury
 
-**Book a doctor's appointment soon for:**
+**Seek urgent medical advice**
 
-- Pain that lasts more than 5 days without easing, or gets worse day by day
-- Swelling or bruising that is still increasing after 3-5 days, or that clearly limits movement
+- Severe or worsening pain, inability to bear weight, or very limited movement
+- Extensive or increasing swelling or bruising
+- A high fever or chills after an injury
+- Dizziness, vomiting, or other symptoms after a head injury without the emergency signs above. Anyone taking blood thinners should get urgent advice after a head injury even without symptoms
+
+**Book a doctor's appointment**
+
+- Pain that does not improve with rest and self-care
 - A joint that repeatedly gives way, slips out of place, or locks
-- Numbness, tingling, or weakness in a limb, or pain that shoots down an arm or leg
-- Fever or chills along with the injury
 
 You can start with your primary care doctor or go directly to an orthopedic or sports medicine specialist. The doctor will ask how the injury happened, examine it, and order imaging or refer you to physical therapy if needed.
 
@@ -346,4 +350,4 @@ Begin return training only when all of these are true:
 | **3: Restricted play** | Easy rallies, gradually adding changes of direction and scoring, but not all-out play | Movement is stable and two sessions in a row cause no increase in symptoms |
 | **4: Full return** | Normal intensity and frequency first, then competitive matches | Continue targeted work for the injured area |
 
-How long each phase lasts depends on the injury. Mild sprains and strains usually take weeks; Achilles ruptures and ligament reconstructions take months. If pain or swelling increases in any phase, go back to the previous one, and see a doctor if it still does not settle.
+How long each phase lasts depends on the injury. Mild sprains and strains usually take weeks; Achilles ruptures and ligament reconstructions take months. If pain or swelling increases in any phase, stop training and seek care as described in Section 4.9.

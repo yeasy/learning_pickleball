@@ -39,7 +39,9 @@ Striking well means transferring body power to the ball effectively. Power start
 
 ### Moment Arm and Lever Principles
 
-In a swing, the axes of rotation are joints such as the shoulder, elbow, and wrist. The muscles attach close to those axes while the paddle head is far from them, which makes the system a **third-class lever**. In the lever formula (output force = input force × effort arm / resistance arm), the effort arm runs from the axis to the muscle attachment, and the resistance arm runs from the axis to the contact point. The effort arm is much shorter, so this lever does not multiply force. It **trades force for speed and range of motion**: the larger the swing radius, the more torque the muscles must produce for the same tangential force at the paddle head.
+With the elbow as the pivot, a muscle pulling between the elbow and the paddle head forms a simple model of a **third-class lever**. The moment arm is the perpendicular distance from the pivot to the force’s line of action. Torque magnitude is F × r × sin θ, where r is the distance from the pivot to the point of application and θ is the angle between the radius and the force.
+
+In static equilibrium, output force = input force × effort arm / resistance arm. The muscle usually pulls through a shorter moment arm than that of a tangential force at the paddle head. The lever trades muscular effort for speed and range of motion at the paddle head.
 
 Ball speed depends mainly on **paddle-head speed at contact**. By v = ω × r, a larger radius r gives a faster head as long as the angular velocity ω stays the same, at the cost of more muscular load and more swing weight.
 
@@ -99,7 +101,7 @@ A spinning ball drags along the air near its surface, which deflects the wake be
 
 **The strength of the Magnus effect depends on:**
 
-1. **Spin Rate**: The faster the spin, the stronger the effect
+1. **Spin Rate**: At similar ball speeds in these tests, faster topspin produced more dip. Backspin did not show the same pattern
    - Pickleball: [roughly estimated from online videos](https://pickleballscience.org/how-is-topspin-generated/) at about 1,000-2,000 RPM (17-33 rotations/second)
    - Tennis and table tennis: usually higher, with large differences by shot type, equipment, and measurement method
 
@@ -267,8 +269,10 @@ Pickleball is an intermittent sport. Rallies involve short starts, changes of di
 ### Technical Efficiency Metrics
 
 1. **Shot accuracy**: Shots that hit the target area / total shots
-2. **Unforced error rate**: Errors made without pressure from the opponent / total points lost
+2. **Share of losses due to unforced errors**: Rallies lost to your side’s unforced errors / all rallies your side lost. Count lost rallies even when you give up the serve without conceding a point
 3. **Scoring efficiency**: Rallies won / total rallies
+
+If the denominator is zero, record the metric as N/A. For example, if you won every rally, there are no losses to classify.
 
 These metrics depend on your opponents and on how you count, so there is no universal passing mark. Record your own numbers the same way each time and compare them with previous weeks to see whether training is working.
 

@@ -97,5 +97,5 @@
 <circle cx="585.4" cy="422.0" r="13" fill="none" stroke="#DA1E28" stroke-width="2" />
 <path d="M486.7 299.1Q522.4 285.4 557.5 305.6" fill="none" stroke="#DA1E28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M564.4 309.6L557.7 301.1L553.7 308.0Z" fill="#DA1E28"/>
-<text x="360.0" y="464.0" font-size="13" text-anchor="middle" fill="#161616">After touching the zone, both feet must touch the court outside it before you volley again.</text>
+<text x="360.0" y="464.0" font-size="13" text-anchor="middle" fill="#161616">After touching the zone, both feet must touch the playing surface outside it before a volley.</text>
 </svg>

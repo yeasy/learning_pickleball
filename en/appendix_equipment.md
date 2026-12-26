@@ -161,7 +161,7 @@ Tennis shoes and pickleball shoes are both court shoes, and either works. Tennis
 
 The ball travels fast and players stand close together at the net, so it can hit you directly in the eye (see [Section 4.5](04_fitness.md)). The rules do not require eyewear, but it is recommended for doubles, fast hands battles, and fed-ball drills.
 
-- Choose wraparound sports eyewear with polycarbonate lenses, preferably labeled as meeting [ASTM F3164](https://store.astm.org/f3164-19.html), a standard for racket sports such as racquetball, squash, and tennis
+- Choose wraparound sports eyewear with polycarbonate lenses, preferably labeled as meeting [ASTM F3164-24](https://store.astm.org/f3164-24.html). Check that the product lists pickleball among the sports it covers
 - Regular glasses and sunglasses are no substitute for protective eyewear; if you need vision correction, get prescription sports eyewear
 - Prices are typically $30-95
 

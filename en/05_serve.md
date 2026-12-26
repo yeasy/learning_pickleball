@@ -6,7 +6,7 @@ The serve and return should set up your next shot without giving opponents an ea
 
 ## 5.1 Serve the Ball
 
-Stand behind the baseline and serve to the diagonally opposite service court. The ball may touch the net, but it must clear the non-volley zone, including the NVZ line, and land in the correct service court. Once the score has been called, you must serve within 10 seconds (6.D). In a refereed match, the first violation brings a verbal warning and a new score call, and later ones bring a technical warning (22.B.10).
+Stand behind the baseline and serve to the diagonally opposite service court. The ball may touch the net, but it must clear the non-volley zone, including the NVZ line, and land in the correct service court. Once the score has been called in the order shown in [Section 1.3](01_background.md), you must serve within 10 seconds (6.D). In a refereed match, the first violation brings a verbal warning and a new score call, and later ones bring a technical warning (22.B.10).
 
 When you hit the ball, at least one foot must be on the ground in your serving area. Neither foot may touch the baseline, the court, or the ground outside the imaginary extensions of the centerline and sideline (7.A).
 

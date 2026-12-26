@@ -40,9 +40,9 @@ A pickleball paddle looks like an oversized table tennis paddle without rubber, 
 
 ## 1.3 Basic Rules
 
-A pickleball court is 44 feet long and 20 feet wide (about 13.41 × 6.10 m), the same size as a doubles badminton court, with lines 2 inches (5.08 cm) wide. The net is 34 inches (about 86.36 cm) high at the center and 36 inches (about 91.44 cm) high at the sidelines. Including the area around the court, the playing surface must be at least 30 × 60 feet; 34 × 64 feet is recommended for new construction and tournaments.
+Measured to the outside edges of the baselines and sidelines, a pickleball court is 44 feet long and 20 feet wide (about 13.41 × 6.10 m), the same size as a doubles badminton court, with lines 2 inches (5.08 cm) wide. The net is 34 inches (about 86.36 cm) high at the center and 36 inches (about 91.44 cm) high at the sidelines. Including the area around the court, the playing surface must be at least 30 × 60 feet; 34 × 64 feet is recommended for new construction and tournaments.
 
-The non-volley zone (NVZ), or kitchen, extends 7 feet (2.13 meters) from the net on each side and includes its boundary lines. You may enter it at any time except when volleying; while in it, let the ball bounce before you hit it. If you touch the zone, both feet must touch the court completely outside it before you volley again. You may volley a ball above the zone, but during the volley and the momentum that follows, neither you nor anything in contact with you while volleying, including your partner, may touch the zone. See [Section 16.1](16_erne.md).
+The non-volley zone (NVZ), or kitchen, extends from the net to the outside edge of the NVZ line, 7 feet (2.13 meters) on each side. The boundary lines are part of the zone. You may enter it at any time except when volleying; while in it, let the ball bounce before you hit it. If you touch the zone, both feet must touch the playing surface completely outside the zone before you volley again. You can do this beyond the sideline. You may volley a ball above the zone, but during the volley and the momentum that follows, neither you nor anything in contact with you while volleying, including your partner, may touch the zone. See [Section 16.1](16_erne.md).
 
 ![Pickleball Court](../_images/pickleball-court-en.svg)
 
@@ -54,6 +54,8 @@ Pickleball traditionally uses side-out scoring: only the serving side can score 
 
 **Service order**: In doubles, both partners serve in turn before the serve passes to the other team. When the serving team wins a rally, it scores a point, the server switches sides with their partner, and the same player serves again. When the first server loses a rally, the second server takes over; when the second server loses a rally, the serve goes to the opponents. The team that serves first in a game has only one server, treated as the second server, so the serve passes to the opponents as soon as that player loses a rally.
 
+**Calling the score**: In doubles, call the serving team’s score, the receiving team’s score, and the server number, in that order. The opening call is 0-0-2. The 2 means second server. In singles, call just the two scores, starting at 0-0 (6.B).
+
 The example below starts at a score of 4 with A1 serving and shows what changes after a point and after a lost rally:
 
 ![Doubles Service Rotation](../_images/double-rotation-en.svg)
@@ -62,7 +64,7 @@ The example below starts at a score of 4 with A1 serving and shows what changes 
 
 **Scoring and winning**: A game is usually played to 11 points, and the winner must lead by at least 2. If the score reaches 10:10, play continues until one side is 2 points ahead. Tournaments may also use a single game to 15 or 21, which likewise must be won by 2; team play may allow a 1-point margin.
 
-**Rally scoring**: The winner of every rally scores, whichever side served. The [official rulebook](https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf#page=33) lists it as an option (14.A). A tournament director may choose it, except for double-elimination doubles events, Golden Ticket events, and the National Championships (15.C.2). In the MLP team league, the [four doubles games](https://majorleaguepickleball.com/how-it-works) use side-out scoring, and the DreamBreaker, a singles relay that settles a 2-2 tie, uses rally scoring to 21.
+**Rally scoring**: The winner of every rally scores, whichever side served. In both singles and doubles, call only the serving side’s score and the receiving side’s score, starting at 0-0. In doubles, only one partner serves per turn. A lost rally gives the serve to the other team. The [official rulebook](https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf#page=33) lists it as an option (14.A). A tournament director may choose it, except for double-elimination doubles events, Golden Ticket events, and the National Championships (15.C.2). In the MLP team league, the [four doubles games](https://majorleaguepickleball.com/how-it-works) use side-out scoring, and the DreamBreaker, a singles relay that settles a 2-2 tie, uses rally scoring to 21.
 
 ## 1.4 Pickleball Features
 

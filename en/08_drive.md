@@ -67,19 +67,19 @@ In singles, aim mainly for open court and keep the motion compact so the opponen
 
 **Beginner (Weeks 1–2)**:
 
-* Multi-ball drill: A partner tosses balls to a fixed spot. Let each one bounce and drive it from in front of your body, low over the net. Do 3 sets of 30 a day, focusing on contact point and body turn.
+* Multi-ball drill: A partner tosses balls to a fixed spot. Let each one bounce and drive it from in front of your body, low over the net. Do 3 sets of 30 per session, focusing on contact point and body turn.
 
 **Intermediate (Weeks 3–4)**:
 
-* Varied feeds: The partner tosses balls to different spots (front and side, straight ahead, behind and side). Adjust your position and drive to a target area. Do 4 sets of 40 a day.
+* Varied feeds: The partner tosses balls to different spots (front and side, straight ahead, behind and side). Adjust your position and drive to a target area. Do 4 sets of 40 per session.
 
 **Advanced (Week 5 and beyond)**:
 
-* Drive rally: Two players drive back and forth, first to a fixed spot and then anywhere. Do 2 sets of 50 a day. Play one practice match a week to work on timing.
+* Drive rally: Two players drive back and forth, first to a fixed spot and then anywhere. Do 2 sets of 50 per session. Play one practice match a week to work on timing.
 
 **Match-play drills**:
 
-* **Drive on the move**: A partner feeds balls randomly to the left and right. Get into position before you hit instead of hitting on the run. Do 3 sets of 20 a day.
+* **Drive on the move**: A partner feeds balls randomly to the left and right. Get into position before you hit instead of hitting on the run. Do 3 sets of 20 per session.
 * **Power steps**: Hit to the same target at 50%, 70%, and 90% power and feel how control changes.
 * **Drive and follow**: After a baseline drive, move 2–3 steps toward the net at once, as you would in a match.
 * **Attack and defend**: Two players rally drives from the baseline, one attacking and one defending, and switch every 5 balls. The defender works on resetting fast drives into drops or lobs.

@@ -106,6 +106,33 @@ class TrainingPlanTests(unittest.TestCase):
         self.assertIn("chest pain", en.lower())
         self.assertIn("dizziness or fainting", en.lower())
 
+    def test_acute_symptoms_do_not_wait_for_a_routine_appointment(self) -> None:
+        for lang, sensory, swelling in (
+            ("cn", r"麻木|针刺感", r"肿胀|淤青"),
+            ("en", r"numb|tingling", r"swelling|bruising"),
+        ):
+            with self.subTest(lang=lang):
+                text = (ROOT / lang / "04_fitness.md").read_text(encoding="utf-8")
+                section = text.split("## 4.9 ", 1)[1].split("## 4.10 ", 1)[0].lower()
+                lists = re.split(r"^\*\*[^\n]+\*\*$", section, flags=re.M)[1:]
+                self.assertEqual(3, len(lists), "Separate emergency, urgent and routine care")
+                emergency, urgent, routine = lists
+                self.assertRegex(emergency, sensory)
+                self.assertNotRegex(urgent + routine, sensory)
+                self.assertRegex(urgent, swelling)
+                self.assertNotRegex(urgent, r"3\s*[-–至]\s*5")
+                self.assertNotRegex(routine, swelling)
+
+    def test_drills_leave_room_for_the_weekly_recovery_day(self) -> None:
+        for lang in ("cn", "en"):
+            for chapter in ("06_dink", "07_drop", "08_drive"):
+                with self.subTest(lang=lang, chapter=chapter):
+                    text = (ROOT / lang / f"{chapter}.md").read_text(encoding="utf-8")
+                    self.assertNotRegex(
+                        text.lower(), r"(?:每天|每日)[^。\n]{0,12}组|sets?[^.\n]{0,16}(?:daily|a day|each day|per day)",
+                        "Give practice volume per session so recovery days remain free",
+                    )
+
     def test_both_languages_gate_high_impact_work(self) -> None:
         cn = (ROOT / "cn/04_fitness.md").read_text(encoding="utf-8")
         en = (ROOT / "en/04_fitness.md").read_text(encoding="utf-8")
