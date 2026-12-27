@@ -67,7 +67,7 @@ When you lob:
 When the opponents lob, turn sideways first and quickly judge whether you can hit an overhead:
 
 * **If you can**: Use side steps or crossover steps to get behind and under the ball. Jump if necessary, and use the arm, wrist, and fingers to hit down at the opponents' feet or into open space.
-* **If you cannot**: Turn and run to a spot behind the landing point (on the baseline side), let the ball bounce, and hit it in front of you. A drop is usually the best reply. Then move to the net.
+* **If you cannot**: Turn and run to a spot behind the landing point (on the baseline side), let the ball bounce, and hit it in front of you. A drop is usually the best reply. Move in if you expect the opponents to hit up from a low position. If the drop is too high, stay back and defend.
 
 In either case, do not backpedal while facing the net. Lunging and moving backward are [the leading reasons players report for falling](https://doi.org/10.26603/001c.122490). In doubles, when the ball goes over your head, your partner can often run diagonally to take it. Call the ball early.
 

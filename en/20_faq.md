@@ -104,7 +104,7 @@ In mixed doubles, divide the court by actual ability too. The man does not have 
 * **Court gap**: Far from the opponent. This is the most common gap in singles.
 * **Technical gap**: A place where the opponent is weak, often the backhand side or the feet. In recreational play, do not aim above the shoulders.
 * **Awareness gap**: A direction the opponent does not expect. For example, if they move early to cover the backhand, the forehand side opens up.
-* **Cooperation gap**: In doubles, the area between the two opponents, or any area both could cover.
+* **Cooperation gap**: In doubles, both opponents may be able to reach a ball down the middle, yet each may wait for the other to take it.
 * **Rhythm gap**: A moment when the opponent is not ready, such as when you speed up suddenly after several slow balls.
 * **Tactical gap**: An area that opens after you pull the opponent out of position.
 

@@ -44,7 +44,7 @@ Typical situations in singles:
 The standard sequence for moving up behind a third-shot drop in doubles:
 
 1. **After the serve**: Both players on the serving side stay near the baseline and let the return bounce before hitting the third shot.
-2. **After the drop**: Read the arc. If the ball is falling as it crosses the net, move forward quickly with crossover steps. If it is high, stay back and defend.
+2. **After the drop**: If the ball is dropping as it crosses the net and your opponent will have to hit up, move forward with crossover steps. If the drop is high, stay back and defend.
 3. **As the opponent is about to hit**: Stop and split step, wherever you are.
 4. **Near the NVZ line**: Slow down with adjustment steps, lower your center of gravity, and get into the ready position.
 

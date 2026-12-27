@@ -62,7 +62,7 @@ Ball speed depends mainly on **paddle-head speed at contact**. By v = ω × r, a
 
 ### Momentum and Energy Transfer
 
-A ball of mass m moving at speed v has momentum p = m × v. A strike changes its velocity by Δv and its momentum by Δp = m × Δv. If the contact time between paddle and ball is Δt, the average striking force is F = Δp / Δt. For example, if a 24-gram ball arrives at 10 m/s, is sent back at 20 m/s, and stays in contact for 4 milliseconds, the average force is about 0.024 × 30 / 0.004 = 180 newtons.
+A ball of mass m moving with velocity v has momentum p = m × v. A strike changes its velocity by Δv and its momentum by Δp = m × Δv. If the contact time between paddle and ball is Δt, the average striking force is F = Δp / Δt. For example, a 24-gram ball arrives at 10 m/s and travels back in the opposite direction at 20 m/s. Taking the return direction as positive, Δv = 20 − (−10) = 30 m/s. With a contact time of 4 milliseconds, the average force is about 0.024 × 30 / 0.004 = 180 newtons.
 
 **Applications in pickleball:**
 
@@ -249,7 +249,7 @@ The dink depends on control, not power.
 A volley is hit before the ball bounces. It is a key attacking technique.
 
 1. **Short reaction time**
-   - After the opponent strikes, the ball often reaches you in under 0.5 second, and a fast ball in under 0.3 second (see [Chapter 9](09_volley.md)), so have the paddle up in front of you in advance
+   - In a fast, straight exchange at the net, the ball can travel from one NVZ line to the other in under 0.3 seconds (see [Chapter 9](09_volley.md)), so keep your paddle up in front of you
 
 2. **More direct ball path**
    - Without a bounce, the flight path is easier to judge

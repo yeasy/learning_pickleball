@@ -6,7 +6,7 @@ The **volley** is the most common way to finish a point in pickleball, especiall
 
 ## 9.1 What is a Volley?
 
-A volley is a shot hit out of the air, before the ball bounces. It gives the opponent little time to respond. The two NVZ lines are 14 feet apart, so a ball traveling at 50 feet per second leaves less than 0.3 seconds to react and hit.
+A volley is a shot hit out of the air, before the ball bounces. It gives the opponent little time to respond. The NVZ lines are 14 feet apart. At an average speed of 50 feet per second, a ball hit straight ahead covers that distance in less than 0.3 seconds.
 
 ![Volley Shot](../_images/volley-shot.png)
 

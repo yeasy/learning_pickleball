@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import os
+import runpy
 import subprocess
 import sys
 import tempfile
@@ -15,6 +16,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "tools/validate_publication_artifacts.py"
 HTML_TITLE = "Learning Pickleball | 学打匹克球"
+
+
+class OfflineReaderTests(unittest.TestCase):
+    def test_both_covers_open_the_bundled_introductions(self):
+        reader = runpy.run_path(str(ROOT / "tools/build_html_reader.py"))
+        intro = (ROOT / "README.md").read_text(encoding="utf-8")
+        pages = {"cn/README.md": "p1", "en/README.md": "p2"}
+        output = reader["localize_gitbook_links"](intro, pages, "learning_pickleball")
+        for path, page in pages.items():
+            with self.subTest(path=path):
+                self.assertIn(f'href="#{page}"><img', output)
+                self.assertNotIn(f'href="{path}"', output)
 
 
 def _write_executable(path: Path, body: str) -> None:

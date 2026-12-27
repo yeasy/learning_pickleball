@@ -6,7 +6,7 @@ The drop is one of the core shots in pickleball. It is how players move safely f
 
 ## 7.1 What is a Drop?
 
-A drop is a soft shot hit from midcourt or the backcourt into the opponents' NVZ. It makes them hit up from a low position and gives your side time to move toward the net.
+A drop is a soft shot from midcourt or the backcourt aimed at the opponents' NVZ. The goal is to make them hit up from a low position and give your side time to move toward the net.
 
 ![Three Types of Drop Targets](../_images/drop-target-en.svg)
 
@@ -71,13 +71,13 @@ If the drop is high, do not rush forward. Stay in the midcourt or backcourt and 
 |---|---|---|
 | Contact too high or too low | High contact tends to push the ball up; low contact tends to hit the net | Get into position early, contact the ball in front between knee and waist height, and hit its lower-middle part |
 | Swing too short | The ball does not reach the opponents' NVZ | Swing low to high, extend the arm through the shot, and raise the arc |
-| Rushing forward | You run in behind a high drop and get volleyed at the feet | Read the arc: if the ball is falling as it crosses the net, move up and split step before the opponent hits; if it is high, stay back and defend |
+| Rushing forward | You run in behind a high drop and get volleyed at the feet | If the ball is dropping as it crosses the net and your opponent will have to hit up, move forward and split step before contact. If the drop is high, stay back and defend. |
 | Unstable balance | The body sways and placement varies | Set the feet shoulder-width apart before hitting and do not lean the upper body forward |
 | Wrist flip | The launch angle changes and placement suffers | Keep the wrist firm and move the paddle with the shoulder and elbow |
 
 ## 7.6 Training Methods
 
-Start with the no-spin push drop, then add spin. Combine it with footwork: follow the ball to the net if it is falling as it crosses, and stay back if it is high.
+Start with the no-spin push drop, then add spin. Practice your footwork with each shot. Move up if your opponent will have to hit up. Stay back if the drop is high.
 
 **Beginner (Weeks 1–2)**:
 

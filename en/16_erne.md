@@ -43,7 +43,7 @@ Ernes are fast and sharply angled, which makes them hard to defend. In [PPA figu
 **Defensive strategies (in order of priority):**
 
 1. **Change your dink placement (prevention)**: When you see an opponent setting up an Erne, dink to the middle of the court or away from their side to disrupt the timing of the jump;
-2. **Lower the net clearance (prevention)**: Keep dinks close to the net, so that even a completed Erne has to be hit upward and is hard to attack with;
+2. **Lower the net clearance (prevention)**: Keep your dinks low over the net to give the opponent fewer chances to hit down on an Erne;
 3. **Block volley (reaction)**: Against an Erne, use a block volley to absorb the pace and guide the ball to the backcourt or open space;
 4. **Lob to the backcourt**: If the opponent has already left their position and run off the court, lob into the space they left behind;
 5. **Choose safe targets**: If the opponent is in mid-jump, aim for the open court or their feet, or reset with a soft block or lob. In recreational play, avoid aiming at the head, neck, shoulders, or an airborne player's body.

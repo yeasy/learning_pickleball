@@ -52,7 +52,7 @@ Whether it is a fault depends on where your feet are and whether the ball has bo
 
 Pickleball traditionally uses side-out scoring: only the serving side can score a point by winning a rally.
 
-**Service order**: In doubles, both partners serve in turn before the serve passes to the other team. When the serving team wins a rally, it scores a point, the server switches sides with their partner, and the same player serves again. When the first server loses a rally, the second server takes over; when the second server loses a rally, the serve goes to the opponents. The team that serves first in a game has only one server, treated as the second server, so the serve passes to the opponents as soon as that player loses a rally.
+**Service order**: In doubles, only one player serves in the opening service rotation of each game. That player counts as the second server. After the first side out, both partners serve in turn. When the serving team wins a rally, it scores a point, the server switches sides with their partner, and the same player serves again. When the first server loses a rally, the second server takes over; when the second server loses a rally, the serve goes to the opponents.
 
 **Calling the score**: In doubles, call the serving team’s score, the receiving team’s score, and the server number, in that order. The opening call is 0-0-2. The 2 means second server. In singles, call just the two scores, starting at 0-0 (6.B).
 

@@ -63,7 +63,7 @@ When both sides volley rapidly at each other from the net, the exchange is calle
 
 * You have been on the defensive for two or more shots in a row.
 * You cannot keep up with the opponent's rhythm.
-* The opponent keeps the ball below net height, so you can only hit up while they keep hitting down.
+* You keep making contact below net height and have to hit up, giving the opponents a chance to hit down.
 
 Reset the ball softly into the opponents' NVZ and return to the dink rally.
 

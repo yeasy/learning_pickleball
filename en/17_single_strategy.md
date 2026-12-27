@@ -65,7 +65,7 @@ The third shot in singles often sets the direction of the rally. Weigh the **hei
 
 ### Third Shot Decision Framework
 
-The return of serve must bounce before you hit it, so height in the table means the height at which you would strike the ball after the bounce.
+Let the return of serve bounce before you hit your third shot. The table uses the height the ball reaches after the bounce. You can let it drop lower before making contact. Use the first four rows to choose a shot and the last row to choose a target. For example, if a short, sharply angled return bounces above your waist, you can drive it down the middle.
 
 | Incoming Height | Incoming Depth | Incoming Speed | Suggested Third Shot | Reason |
 |---------|---------|---------|-----------|------|

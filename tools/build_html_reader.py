@@ -40,6 +40,12 @@ def fix_inline_dollar(text):
 
 def localize_gitbook_links(page_html, path_to_id, site):
     """Point same-book chapter links at the pages bundled in this reader."""
+    # Raw HTML links around the covers bypass the Markdown link pass.
+    def local_page(match):
+        page_id = path_to_id.get(posixpath.normpath(match.group(1)))
+        return f' href="#{page_id}"' if page_id else match.group(0)
+
+    page_html = re.sub(r' href="([^"?#:]+\.md)"', local_page, page_html)
     prefix = "https://yeasy.gitbook.io/" + site + "/"
     routes = {}
     for path, page_id in path_to_id.items():

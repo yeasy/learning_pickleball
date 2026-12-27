@@ -56,6 +56,12 @@ def _scheduled_range(block: str, language: str) -> tuple[float, float]:
 
 
 class TrainingPlanTests(unittest.TestCase):
+    def test_hundred_shots_belongs_only_to_intermediate(self) -> None:
+        cn = (ROOT / "cn/02_learning_pathways.md").read_text(encoding="utf-8")
+        en = (ROOT / "en/02_learning_pathways.md").read_text(encoding="utf-8")
+        self.assertIn("| 少于 20 拍 | 20-100 拍 | 超过 100 拍 |", cn)
+        self.assertIn("| Under 20 | 20-100 | Over 100 |", en)
+
     def test_beginner_schedule_matches_declared_weekly_range(self) -> None:
         for language in ("cn", "en"):
             with self.subTest(language=language):
