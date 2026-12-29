@@ -178,3 +178,27 @@ Poaching means one player suddenly crosses the centerline to intercept a ball th
 * **Communicate**: Signal your partner before poaching (for example, with a hand signal behind your back) so they can prepare to cover;
 * **Target selection**: Hit poached balls at the opponents' feet or into open court, not high enough to be counterattacked;
 * **Partner coverage**: After the poacher moves, the partner must immediately shift to cover the vacated position.
+
+## 18.7 Reading a Rally Through Time, Space, and Cues
+
+Every shot changes how hard the ball is for the opponents and how ready your side is for the next one. Weigh both when you choose a shot, along with your own risk of missing. Three factors help you compare the options:
+
+| Factor | Make it hard for the opponents | Make the next ball easier for you |
+|---|---|---|
+| Time | Volley early to cut their preparation time | Recover quickly and stop before they make contact |
+| Space | Hit to open court, the feet, or the paddle-side hip | Move together with the ball and cover their most likely shots |
+| Cues | Hit different directions from a similar preparation | Watch their position, backswing, and paddle face to read the shot early |
+
+These factors can work against each other:
+
+* **A faster ball gives you less time too**: If you drive from the baseline at opponents who are set at the net, a simple block can come back before you have recovered. A good drop stays in the air longer and gives your side time to move up.
+* **A wider ball opens wider angles for the opponents**: Pulling an opponent past the sideline gives them a chance to hit a sharp crosscourt shot. Your partner has to move with the ball so that no gap opens between you.
+* **Hiding your shot for too long lowers the contact point**: If you let a ball you could have volleyed in front of you drop below the knees, you have fewer shots to choose from.
+
+### How to Move When Your Partner Hits
+
+As soon as your partner hits, judge the quality of the shot and decide where to go next:
+
+* **Your partner's drive stays low, and the opponents can probably only block it**: Move forward and get ready to volley (see Section 18.3);
+* **The ball goes to an opponent's comfortable forehand**: Stop and defend. Do not rush forward;
+* **Your partner is pulled past the sideline**: Shift toward the middle, then adjust to the opponent's body position. If the opponent is balanced, cover both the line and the middle. If the opponent is stretching for the ball, focus on the middle.

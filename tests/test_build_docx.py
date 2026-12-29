@@ -269,7 +269,7 @@ class DocxBuildTests(unittest.TestCase):
                             for node in document.iter(PIC + "cNvPr")
                             if node.get("descr")
                         ]
-                        self.assertEqual(42, len(descriptions))
+                        self.assertEqual(43, len(descriptions))
                         self.assertTrue(
                             all(value.startswith("_images/") for value in descriptions),
                             descriptions,

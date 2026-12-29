@@ -11,7 +11,7 @@ Better dinks also prevent good lobs: keep them low and hit them at an angle. For
 
 ## 20.2 [Q2] Third shot: move up or wait?
 
-**Answer**: It depends on the quality of your partner's third shot.
+**Answer**: It depends on the quality of your partner's third shot. [Section 7.4](07_drop.md) explains how to judge it.
 
 As your partner hits, you can take one step forward while you watch the height and depth of the ball:
 
@@ -95,7 +95,7 @@ In mixed doubles, divide the court by actual ability too. The man does not have 
 * **Only playing games**: Without drills, you repeat the same mistakes until they become hard to fix. Practice a weakness at least once a week.
 * **No clear focus**: Players at different levels need to work on different things. Use [Chapter 2](02_learning_pathways.md) to find your current focus.
 * **Too much intensity**: Fatigue lowers the quality of practice and raises the risk of injury. Schedule rest days and strength training (see [Chapter 4](04_fitness.md)).
-* **No review**: You do not know why you win or lose points. Use video to count your errors by type (see Section 20.22), or ask a coach.
+* **No review**: You do not know why you win or lose points. Use video to count your errors by type and trace their causes (see Section 20.22), or ask a coach.
 
 ## 20.11 [Q11] Where are the gaps?
 
@@ -160,13 +160,17 @@ If your shot is not good enough, staying at the baseline is safer than forcing y
 
 ![Training Focus by Level](../_images/skills-level-en.svg)
 
-* **2.5-3.0**: Serve and return;
-* **3.0-3.5**: Drives, volleys, and blocks;
-* **3.5-4.0**: Third-shot drops;
-* **4.0-4.5**: Dinks and volleys;
-* **4.5-5.0**: Attacks and resets in net exchanges;
-* **5.0-5.5**: Efficient footwork;
-* **5.5 and above**: Mindset, reading the game, and adjusting during matches.
+| Level | Training focus | What it looks like in a match |
+|---|---|---|
+| 2.5-3.0 | Serve and return | Serves land in consistently, and returns go deep |
+| 3.0-3.5 | Drives, volleys, and blocks | Drives cross the net low, and blocks of fast balls do not pop up |
+| 3.5-4.0 | Third-shot drops | Opponents have to hit up |
+| 4.0-4.5 | Dinks and volleys | Dinks stay low, and high balls are volleyed down |
+| 4.5-5.0 | Attacks and resets in net exchanges | Under repeated attack, you can absorb the pace and block the ball back into the NVZ |
+| 5.0-5.5 | Efficient footwork | You still recover in time after being moved around |
+| 5.5 and above | Mindset, reading the game, and adjusting during matches | When opponents read your patterns, you stay calm and change them |
+
+Use this table to plan training, not to rate yourself. Footwork, ball control, and judgment need practice from the start. If one skill clearly lags behind, work on it first.
 
 For training plans, see [Chapter 2](02_learning_pathways.md). Before you enter a tournament, check its scoring format (side-out or rally scoring), paddle certification requirements, and rating or division system.
 
@@ -221,7 +225,18 @@ Everyone also needs to adjust to the grip (see [Chapter 3](03_hold_paddle.md)), 
 * **Filming**: Fix your phone 7-10 feet (2-3 m) high. Film from the side to study strokes, and from behind the baseline to study position and movement.
 * **Check one thing at a time**: Use slow motion to look at the backswing, contact point, follow-through, and whether you stopped before hitting. Fix one problem per session.
 * **Count errors**: Group them by type, such as net, out, or position. Make the most common type the focus of your next practice.
+* **Trace the cause**: Go back two shots from the error and find where the rally started to turn against you.
 * **Compare**: Watch players slightly above your level, and note their positions and shot choices.
+
+For example, a serving team may block the fifth shot into the net three times for three different reasons:
+
+| Third and fourth shots | Why the fifth shot was hard | What to practice |
+|---|---|---|
+| The third-shot drop was high, and a balanced opponent hit down on it | The ball came fast and low at the feet | Dropping the ball lower over the net (see [Section 7.4](07_drop.md)) |
+| The drop was low and the opponent blocked it softly, but you were still running forward | You ran past a good contact point | Slowing down and split stepping on the way to the net (see [Section 12.3](12_footwork.md)) |
+| The opponent sped up a low ball. You were balanced, but your paddle was down by your leg | You lifted the paddle late and met the ball beside your body | Bringing the paddle back in front after each shot (see [Section 3.2](03_hold_paddle.md)) |
+
+Once you have a likely cause, test it by changing one thing at a time. If you suspect your resets, first stand in the midcourt while a partner feeds balls to your feet. Then move up from the baseline and take similar balls at the same spot. If you are steady when standing but pop the ball up after moving, practice slowing down and stopping. If both are unsteady, check whether your paddle gets back in front in time, and check the paddle angle at contact.
 
 AI pose-analysis tools can help you spot rhythm and balance problems, but they can be wrong and do not replace a coach.
 

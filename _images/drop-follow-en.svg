@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="552" viewBox="0 0 720 552" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Follow the drop or stay back: watch the contact height</title>
+<desc id="d">If nobody volleys them, both drops land in the NVZ. Top: the ball crosses low, the opponent can only reach it below net height, and your side moves up and stops before contact. Bottom: the ball crosses high, the opponent can volley it above net height, and your side stays back to defend.</desc>
+<rect width="720" height="552" fill="#FFFFFF"/>
+<text x="24.0" y="30.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">Low over the net: contact below net height</text>
+<text x="24.0" y="51.0" font-size="13" text-anchor="start" fill="#525252">The opponent has to hit up. Move forward and stop before contact.</text>
+<rect x="24" y="190" width="672" height="8" fill="#E9EFF5"/><rect x="288.0" y="190" width="224.0" height="8" fill="#BFE3C7"/>
+<line x1="24" y1="190" x2="696" y2="190" stroke="#4D5358" stroke-width="2"/>
+<line x1="400.0" y1="190" x2="400.0" y2="144.7" stroke="#161616" stroke-width="3.5"/><line x1="395.0" y1="144.7" x2="405.0" y2="144.7" stroke="#161616" stroke-width="3"/>
+<line x1="408.0" y1="144.7" x2="690" y2="144.7" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="692.0" y="138.7" font-size="12" text-anchor="end" fill="#525252">Net height</text>
+<path d="M544.0 152.4L528.0 166.0L526.4 186.8" fill="none" stroke="#6F6F6F" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544.0 152.4L555.2 168.4L566.4 186.8" fill="none" stroke="#6F6F6F" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544.0 152.4L524.0 130.0" fill="none" stroke="#6F6F6F" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M524.0 130.0L507.2 146.0L492.0 158.0" fill="none" stroke="#6F6F6F" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="513.6" cy="118.8" r="6.8" fill="#6F6F6F"/>
+<path d="M492.0 158.0L476.2 175.9" fill="none" stroke="#6F6F6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="476.2" cy="175.9" rx="10" ry="2.4" transform="rotate(68 476.2 175.9)" fill="#6F6F6F"/>
+<path d="M467.2 174.9L467.7 175.2L475.0 180.1L482.1 185.2L486.4 189.0" fill="none" stroke="#0F62FE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<circle cx="486.4" cy="190" r="3.2" fill="#0F62FE"/>
+<path d="M64.0 164.4L78.1 157.7L92.0 151.6L105.7 145.9L119.3 140.6L132.8 135.9L146.1 131.6L159.2 127.7L172.2 124.3L185.1 121.3L197.8 118.7L210.4 116.6L222.9 114.9L235.3 113.6L247.5 112.8L259.6 112.3L271.6 112.2L283.5 112.6L295.3 113.3L307.0 114.5L318.6 116.0L330.0 117.9L341.4 120.2L352.7 122.9L363.8 126.0L374.9 129.4L385.8 133.2L396.7 137.4L407.4 142.0L418.1 146.9L428.6 152.1L439.1 157.7L449.5 163.7L459.7 170.0L467.2 174.9" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 148.4L49.6 167.6L46.4 186.8" fill="none" stroke="#0F62FE" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 148.4L27.2 167.6L20.8 186.8" fill="none" stroke="#0F62FE" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 148.4L44.8 122.8" fill="none" stroke="#0F62FE" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.8 122.8L54.4 142.0L59.2 154.8" fill="none" stroke="#0F62FE" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48.0" cy="109.2" r="6.8" fill="#0F62FE"/>
+<path d="M59.2 154.8L60.8 158.8" fill="none" stroke="#0F62FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="63.2" cy="164.4" rx="9" ry="2.4" transform="rotate(72 63.2 164.4)" fill="#0F62FE"/>
+<circle cx="467.2" cy="174.9" r="5.5" fill="#FFE14D" stroke="#8E6A00" stroke-width="1.2"/>
+<path d="M192.4 119.8L183.4 125.7L181.8 117.9Z" fill="#0F62FE"/>
+<path d="M73.6 178.0L190.4 178.0" fill="none" stroke="#0F62FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M200.0 178.0L190.0 182.0L190.0 174.0Z" fill="#0F62FE"/>
+<text x="137.6" y="169.0" font-size="12" text-anchor="middle" font-weight="600" fill="#0F62FE">Move up</text>
+<text x="38.4" y="216.0" font-size="12" text-anchor="middle" fill="#525252">You</text>
+<text x="400.0" y="216.0" font-size="12" text-anchor="middle" fill="#525252">Net</text>
+<text x="569.6" y="216.0" font-size="12" text-anchor="middle" fill="#525252">Opponent at the net</text>
+<text x="464.0" y="216.0" font-size="12" text-anchor="middle" fill="#525252">NVZ</text>
+<line x1="24" y1="234" x2="696" y2="234" stroke="#DDE1E6" stroke-width="1"/>
+<text x="24.0" y="264.0" font-size="14" text-anchor="start" font-weight="600" fill="#161616">High over the net: contact above net height</text>
+<text x="24.0" y="285.0" font-size="13" text-anchor="start" fill="#525252">The opponent can volley down. Stay back and get ready to defend.</text>
+<rect x="24" y="492" width="672" height="8" fill="#E9EFF5"/><rect x="288.0" y="492" width="224.0" height="8" fill="#BFE3C7"/>
+<line x1="24" y1="492" x2="696" y2="492" stroke="#4D5358" stroke-width="2"/>
+<line x1="400.0" y1="492" x2="400.0" y2="446.7" stroke="#161616" stroke-width="3.5"/><line x1="395.0" y1="446.7" x2="405.0" y2="446.7" stroke="#161616" stroke-width="3"/>
+<line x1="408.0" y1="446.7" x2="690" y2="446.7" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="692.0" y="440.7" font-size="12" text-anchor="end" fill="#525252">Net height</text>
+<path d="M537.6 446.4L527.2 467.2L526.4 488.8" fill="none" stroke="#6F6F6F" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M537.6 446.4L548.8 467.2L556.8 488.8" fill="none" stroke="#6F6F6F" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M537.6 446.4L526.4 419.2" fill="none" stroke="#6F6F6F" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526.4 419.2L510.4 432.0L492.8 430.4" fill="none" stroke="#6F6F6F" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="521.6" cy="405.6" r="6.8" fill="#6F6F6F"/>
+<path d="M492.8 430.4L476.2 437.9" fill="none" stroke="#6F6F6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="476.2" cy="438.9" rx="10" ry="2.4" transform="rotate(98 476.2 438.9)" fill="#6F6F6F"/>
+<path d="M467.2 437.9L467.3 438.0L472.4 444.0L477.6 450.2L482.7 456.6L487.7 463.1L492.8 469.8L497.8 476.6L502.8 483.6L507.2 491.0" fill="none" stroke="#0F62FE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<circle cx="507.2" cy="492" r="3.2" fill="#0F62FE"/>
+<path d="M64.0 466.4L74.5 455.8L84.8 445.7L95.1 436.1L105.2 427.0L115.2 418.4L125.1 410.3L134.9 402.7L144.6 395.6L154.3 388.9L163.8 382.7L173.3 376.9L182.7 371.6L192.0 366.8L201.2 362.4L210.3 358.4L219.4 354.9L228.4 351.8L237.4 349.1L246.3 346.8L255.1 345.0L263.8 343.5L272.5 342.5L281.2 341.9L289.7 341.7L298.3 341.9L306.7 342.5L315.1 343.5L323.5 344.9L331.8 346.7L340.0 348.9L348.2 351.4L356.3 354.4L364.4 357.7L372.4 361.4L380.4 365.5L388.3 370.0L396.1 374.8L403.9 380.0L411.7 385.6L419.4 391.5L427.0 397.8L434.5 404.4L442.0 411.4L449.5 418.8L456.8 426.4L464.2 434.4L467.2 437.9" fill="none" stroke="#0F62FE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 450.4L49.6 469.6L46.4 488.8" fill="none" stroke="#0F62FE" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 450.4L27.2 469.6L20.8 488.8" fill="none" stroke="#0F62FE" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.4 450.4L44.8 424.8" fill="none" stroke="#0F62FE" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.8 424.8L54.4 444.0L59.2 456.8" fill="none" stroke="#0F62FE" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48.0" cy="411.2" r="6.8" fill="#0F62FE"/>
+<path d="M59.2 456.8L60.8 460.8" fill="none" stroke="#0F62FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="63.2" cy="466.4" rx="9" ry="2.4" transform="rotate(72 63.2 466.4)" fill="#0F62FE"/>
+<circle cx="467.2" cy="437.9" r="5.5" fill="#FFE14D" stroke="#8E6A00" stroke-width="1.2"/>
+<path d="M192.6 366.5L185.5 374.5L181.9 367.4Z" fill="#0F62FE"/>
+<text x="76.8" y="484.0" font-size="12" text-anchor="start" font-weight="600" fill="#0F62FE">Stay and defend</text>
+<text x="38.4" y="518.0" font-size="12" text-anchor="middle" fill="#525252">You</text>
+<text x="400.0" y="518.0" font-size="12" text-anchor="middle" fill="#525252">Net</text>
+<text x="569.6" y="518.0" font-size="12" text-anchor="middle" fill="#525252">Opponent at the net</text>
+<text x="464.0" y="518.0" font-size="12" text-anchor="middle" fill="#525252">NVZ</text>
+<text x="24.0" y="542.0" font-size="12" text-anchor="start" fill="#525252">Dashed: path if nobody volleys</text>
+</svg>

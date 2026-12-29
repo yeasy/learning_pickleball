@@ -63,7 +63,14 @@ Compared with a dink, a drop is contacted farther in front, with a longer swing 
 
 The highest point of the arc should be on your side, before the ball reaches the net, so that the ball is already falling as it crosses. If the arc peaks too early, the ball tends to hit the net. If it peaks too late, the ball is still high after crossing and is easy to volley.
 
-If the drop is high, do not rush forward. Stay in the midcourt or backcourt and prepare to hit another one.
+Once the ball leaves your paddle, use its arc to judge how high the opponent will be able to contact it, then decide whether to move up. The landing spot alone can mislead you. If nobody volleys them, both balls below land in the NVZ, but the opponent meets them at different heights, so your response should differ too.
+
+![Whether to Follow a Drop to the Net](../_images/drop-follow-en.svg)
+
+* **The opponent can only reach the ball below net height**: Both partners move up and stop before the opponent makes contact.
+* **The opponent can reach the ball above net height**: Do not rush forward. Stay in the midcourt or backcourt and prepare to hit another ball. If you have already started, stop and get ready for a ball at your feet.
+
+Net height is a guide, so check the opponent's body position as well. A player at full stretch may only be able to block a ball above the net, while a balanced player can speed up a lower ball with topspin.
 
 ## 7.5 Common Errors and Corrections
 
