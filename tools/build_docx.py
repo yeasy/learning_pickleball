@@ -292,7 +292,7 @@ def build_language(language: str, output_dir: Path, pandoc: str) -> Path:
         combined.write_text(rasterize_figures(markdown, temp), encoding="utf-8")
         reference = temp / "reference.docx"
         create_reference_doc(language, reference)
-        cover = ROOT / ("_images/cover-cn.png" if language == "cn" else "en/cover.png")
+        cover = ROOT / language / "cover.png"
         body_docx = temp / "body.docx"
         command = [
             pandoc,

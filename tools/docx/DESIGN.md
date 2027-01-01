@@ -11,7 +11,7 @@
 
 - `tools/build_docx.py`：解析 SUMMARY、按顺序合并 Markdown、规范化图片路径、调用 Pandoc，注入封面/版权页、物化 28 项目录并设置文档元数据。
 - `tools/docx/build_reference_doc.py`：用 `python-docx` 从代码生成中、英文样式模板，不需要提交二进制 reference DOCX。
-- 中英文版分别使用 `_images/cover-cn.png` 和 `en/cover.png`，与各自的阅读首页一致。
+- 中英文版分别使用 `cn/cover.png` 和 `en/cover.png`，与各自的阅读首页一致。
 - `requirements-docx.txt`：锁定直接 Python 依赖；Pandoc 是唯一系统级构建依赖。
 
 ## 使用

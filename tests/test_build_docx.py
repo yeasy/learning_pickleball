@@ -137,7 +137,7 @@ class DocxBuildTests(unittest.TestCase):
                     self.assertEqual(title, core.findtext(DC + "title"))
                     media = [name for name in names if name.startswith("word/media/")]
                     self.assertGreater(len(media), 1, "cover and chapter images must be embedded")
-                    cover = ROOT / ("_images/cover-cn.png" if language == "cn" else "en/cover.png")
+                    cover = ROOT / language / "cover.png"
                     artwork = cover.read_bytes()
                     self.assertTrue(
                         any(archive.read(name) == artwork for name in media),
